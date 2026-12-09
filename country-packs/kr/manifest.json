@@ -1,0 +1,95 @@
+{
+  "schema_ref": "../../schemas/service.schema.json",
+  "project_version": "2.1.0-mvp",
+  "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+  "country_code": "kr",
+  "country_name": {
+    "en": "South Korea",
+    "ko": "대한민국"
+  },
+  "status": "ACTIVE_MVP",
+  "brand_header": {
+    "primary": "WELCOME TO KOREA",
+    "secondary": "HELLO VOYAGER"
+  },
+  "supported_ui_langs": [
+    "en",
+    "ko"
+  ],
+  "local_script_lang": "ko",
+  "feature_flags": {
+    "before_you_go_enabled": true,
+    "first_24_hours_enabled": true,
+    "explore_maps_enabled": true,
+    "show_go_enabled": true,
+    "transport_enabled": true,
+    "daily_life_enabled": true,
+    "help_sos_enabled": true,
+    "local_address_storage_enabled": true,
+    "allergy_persistent_storage_enabled": false,
+    "payment_system_enabled": false,
+    "user_auth_enabled": false
+  },
+  "offline_status": {
+    "offline_required": true,
+    "offline_implemented": false,
+    "offline_tested": false
+  },
+  "regulatory_rules": {
+    "domestic_map_restriction_notice": "Global map turn-by-turn walking and driving navigation is limited in South Korea; local map services are recommended.",
+    "data_only_esim_voice_restriction": true,
+    "emergency_test_call_prohibited": true
+  },
+  "airports": [
+    {
+      "iata": "ICN",
+      "name_en": "Incheon International Airport",
+      "name_ko": "인천국제공항",
+      "region": "Seoul / Incheon"
+    },
+    {
+      "iata": "GMP",
+      "name_en": "Gimpo International Airport",
+      "name_ko": "김포국제공항",
+      "region": "Seoul"
+    },
+    {
+      "iata": "PUS",
+      "name_en": "Gimhae International Airport",
+      "name_ko": "김해국제공항",
+      "region": "Busan"
+    },
+    {
+      "iata": "CJU",
+      "name_en": "Jeju International Airport",
+      "name_ko": "제주국제공항",
+      "region": "Jeju"
+    },
+    {
+      "iata": "OTHER_AIRPORT",
+      "name_en": "Other Regional Airports (CJJ, TAE, MWX, YNY, etc.)",
+      "name_ko": "기타 지방공항 (청주·대구·무안·양양 등)",
+      "region": "Regional Korea"
+    }
+  ],
+  "allowed_domains": [
+    "www.k-eta.go.kr",
+    "www.e-arrivalcard.go.kr",
+    "www.immigration.go.kr",
+    "www.airport.kr",
+    "www.airport.co.kr",
+    "www.arex.or.kr",
+    "www.letskorail.com",
+    "etk.srail.kr",
+    "www.kobus.co.kr",
+    "www.t-money.co.kr",
+    "map.naver.com",
+    "map.kakao.com",
+    "www.police.go.kr",
+    "www.nfa.go.kr",
+    "english.visitkorea.or.kr",
+    "www.mofa.go.kr",
+    "www.e-gen.or.kr",
+    "papago.naver.com"
+  ]
+}

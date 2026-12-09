@@ -1,0 +1,466 @@
+{
+  "pack_id": "MISSION_08_DISCOVER_KOREA_PART_01_BUSAN",
+  "title": "DISCOVER KOREA — PART 01: BUSAN (부산)",
+  "version": "1.0.0-beta",
+  "updated_at": "2026-12-08T09:50:00+09:00",
+  "owner": "HELLO VOYAGER GLOBAL (JULIE & ROMI)",
+  "researcher": "GEMINI",
+  "priority_sequence": "STEP 1 OF 3 (BUSAN -> JEJU -> GANGWON)",
+  "workflow_gate": "AWAITING_ROMI_REVIEW_DO_NOT_DEPLOY_TO_CLO",
+  "technical_spec": {
+    "max_places_busan": 8,
+    "max_intro_sentences": 2,
+    "max_images_per_place": 1,
+    "recommended_resolution": "640x400",
+    "target_format": "WebP",
+    "max_file_size_kb": 60,
+    "zero_extra_cost": true,
+    "copyright_policy": "STRICT_VERIFIED_ONLY_PENDING_WHEN_UNCONFIRMED"
+  },
+  "region_overview": {
+    "region_id": "REGION_KR_BUSAN",
+    "name_ko": "부산",
+    "name_en": "Busan",
+    "gateway_transit_ko": "서울역에서 KTX 고속열차로 부산역까지 이동 가능하며, 김해국제공항(PUS)에서 부산김해경전철로 도심 지하철 노선과 바로 연결됩니다.",
+    "gateway_transit_en": "Connected from Seoul Station via KTX high-speed rail to Busan Station, and directly linked to the metro network from Gimhae International Airport (PUS) via the Busan-Gimhae Light Rail."
+  },
+  "places": [
+    {
+      "id": "BUSAN_01",
+      "category": "COASTAL_LANDMARK",
+      "name_ko": "해운대해수욕장 & 동백섬",
+      "name_en": "Haeundae Beach & Dongbaekseom Island",
+      "app_display": {
+        "intro_ko": "넓은 백사장과 현대적인 해안 마천루가 어우러진 부산의 대표 해변으로, 서쪽 끝 동백섬 해안 산책로(누리마루 APEC하우스)까지 한 번에 걸으며 바다와 도시 스카이라인을 동시에 감상할 수 있습니다.",
+        "intro_en": "Busan's signature shoreline pairs a wide sandy beach with modern coastal high-rises, leading directly into the forested coastal trail of Dongbaekseom Island and Nurimaru APEC House.",
+        "key_experiences_ko": [
+          "해운대 해변 산책 및 동백섬 해안 순환 데크길 걷기",
+          "누리마루 APEC하우스 전망대에서 광안대교·해운대 해안 조망"
+        ],
+        "key_experiences_en": [
+          "Stroll along Haeundae Beach and the coastal boardwalk circling Dongbaekseom Island",
+          "View Gwangan Bridge and the Haeundae coastline from Nurimaru APEC House"
+        ]
+      },
+      "location_and_transit": {
+        "address_ko": "부산광역시 해운대구 해운대해변로 264 일대",
+        "address_en": "264 Haeundaehaebyeon-ro area, Haeundae-gu, Busan",
+        "nearest_transit_ko": "부산 지하철 2호선 해운대역 3·5번 출구 도보권 (동백섬 방면: 2호선 동백역 도보권 — 세부 도보 시간 PENDING)",
+        "nearest_transit_en": "Walkable from Haeundae Station (Busan Metro Line 2, Exits 3 & 5) or Dongbaek Station (Line 2) — walking times PENDING",
+        "coordinates": {
+          "lat": 35.1587,
+          "lng": 129.1604
+        },
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Haeundae+Beach+Busan",
+          "naver": "https://map.naver.com/p/search/해운대해수욕장",
+          "kakao": "https://map.kakao.com/link/map/해운대해수욕장,35.1587,129.1604"
+        }
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "foreign_appeal_and_access": "Primary international visitor gateway in eastern Busan with direct Metro Line 2 access and flat, stroller/wheelchair-accessible beach and island promenades.",
+        "verified_sources": [
+          {
+            "url": "https://www.visitbusan.net/en/index.do",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.haeundae.go.kr/tour/index.do",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Commercial photo license verification"
+        ]
+      }
+    },
+    {
+      "id": "BUSAN_02",
+      "category": "NIGHT_VIEW_BEACH",
+      "name_ko": "광안리해수욕장 & 광안대교",
+      "name_en": "Gwangalli Beach & Gwangan Bridge",
+      "app_display": {
+        "intro_ko": "바다 위를 가로지르는 광안대교가 정면으로 펼쳐지는 도심 해변으로, 낮에는 여유로운 해변 카페 거리를, 밤에는 다리의 야간 경관 조명과 드론 라이트쇼를 즐길 수 있습니다.",
+        "intro_en": "Framing Gwangan Bridge directly across the bay, Gwangalli Beach pairs lively oceanfront cafes by day with illuminated bridge views and weekend drone light shows at night.",
+        "key_experiences_ko": [
+          "광안리 해변 산책로에서 광안대교 야경 감상",
+          "해변가 오션뷰 카페 거리에서 여유로운 휴식 (주말 드론쇼 일정은 기상·공식 안내 확인 필요)"
+        ],
+        "key_experiences_en": [
+          "Take in evening illuminations of Gwangan Bridge from the beachfront promenade",
+          "Relax at ocean-view cafes along the shore (check official schedule/weather for weekend drone shows)"
+        ]
+      },
+      "location_and_transit": {
+        "address_ko": "부산광역시 수영구 광안해변로 219 일대",
+        "address_en": "219 Gwanganhaebyeon-ro area, Suyeong-gu, Busan",
+        "nearest_transit_ko": "부산 지하철 2호선 광안역 3·5번 출구 또는 금련산역 1·3번 출구 도보권",
+        "nearest_transit_en": "Walkable from Gwangan Station (Line 2, Exits 3 & 5) or Geumnyeonsan Station (Line 2, Exits 1 & 3)",
+        "coordinates": {
+          "lat": 35.1532,
+          "lng": 129.1186
+        },
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Gwangalli+Beach+Busan",
+          "naver": "https://map.naver.com/p/search/광안리해수욕장",
+          "kakao": "https://map.kakao.com/link/map/광안리해수욕장,35.1532,129.1186"
+        }
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "foreign_appeal_and_access": "Top evening gathering spot for both Busan locals and international travelers; flat beachfront walk accessible via Metro Line 2.",
+        "verified_sources": [
+          {
+            "url": "https://www.visitbusan.net/en/index.do",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.suyeong.go.kr/tour/index.do",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "2027 Gwangalli M Drone Light Show seasonal timetable (PENDING)",
+          "Commercial photo license verification"
+        ]
+      }
+    },
+    {
+      "id": "BUSAN_03",
+      "category": "HERITAGE_VILLAGE",
+      "name_ko": "감천문화마을",
+      "name_en": "Gamcheon Culture Village",
+      "app_display": {
+        "intro_ko": "한국전쟁 피란민들의 계단식 산복도로 주거지에서 출발해 파스텔톤 지붕과 골목 벽화, 예술 공방이 어우러진 문화 마을로 재탄생한 곳입니다. 실제 주민들이 거주하는 생활 공간이므로 조용한 관람 에티켓을 지키며 골목 사이로 펼쳐지는 부산항 풍경을 감상할 수 있습니다.",
+        "intro_en": "Born as a hillside settlement for Korean War refugees, Gamcheon Culture Village now weaves pastel terraced roofs, murals, and craft studios overlooking Busan's harbor. As an active residential neighborhood, visitors are asked to explore quietly while taking in the coastal hillside views.",
+        "key_experiences_ko": [
+          "하늘마루 전망대에서 계단식 파스텔 마을과 부산항 전경 조망",
+          "골목 예술 조형물 및 지역 작가 공방 산책 (주민 사생활 보호 에티켓 준수)"
+        ],
+        "key_experiences_en": [
+          "View terraced pastel rooftops and Busan Harbor from Haneul Maru Observatory",
+          "Walk mural-lined stairways and local artisan studios while respecting resident privacy"
+        ]
+      },
+      "location_and_transit": {
+        "address_ko": "부산광역시 사하구 감내2로 203 일대",
+        "address_en": "203 Gamnae 2-ro area, Saha-gu, Busan",
+        "nearest_transit_ko": "부산 지하철 1호선 토성역 6번 출구(또는 괴정역) 하차 후 마을버스(사하1-1, 서구2, 서구2-2번) 환승 — 가파른 언덕·계단 구간 유의",
+        "nearest_transit_en": "Take Busan Metro Line 1 to Toseong Station (Exit 6) and transfer to local village bus (Saha 1-1, Seo-gu 2, or 2-2) — steep hills and stairs",
+        "coordinates": {
+          "lat": 35.0975,
+          "lng": 129.0106
+        },
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Gamcheon+Culture+Village+Busan",
+          "naver": "https://map.naver.com/p/search/감천문화마을",
+          "kakao": "https://map.kakao.com/link/map/감천문화마을,35.0975,129.0106"
+        }
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "foreign_appeal_and_access": "Combines Korean War refugee urban history with visual hillside architecture; high international recognition on Visit Busan and KTO guides.",
+        "verified_sources": [
+          {
+            "url": "https://www.gamcheon.or.kr",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.visitbusan.net/en/index.do",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Commercial photo license verification"
+        ]
+      }
+    },
+    {
+      "id": "BUSAN_04",
+      "category": "COASTAL_SCENIC_RAIL",
+      "name_ko": "해운대 블루라인파크 (해변열차 & 스카이캡슐)",
+      "name_en": "Haeundae Blueline Park (Beach Train & Sky Capsule)",
+      "app_display": {
+        "intro_ko": "옛 동해남부선 폐선 부지를 친환경 해안 철도로 재탄생시킨 코스로, 미포에서 청사포를 거쳐 송정까지 푸른 동해 바다를 바로 옆에 두고 달립니다. 레트로 감성의 해변열차와 공중 레일 스카이캡슐을 타고 부산 동부 해안의 절경을 편안하게 감상할 수 있습니다.",
+        "intro_en": "Built along the former Donghae Nambu coastal railway, Haeundae Blueline Park runs right beside the sea from Mipo through Cheongsapo to Songjeong. Visitors can ride the coastal Beach Train or elevated Sky Capsule for sweeping ocean views.",
+        "key_experiences_ko": [
+          "미포~청사포~송정 구간 해변열차 또는 스카이캡슐 탑승 (사전 온라인 예매 권장)",
+          "청사포 다릿돌전망대 및 해안 산책 데크 연계 산책"
+        ],
+        "key_experiences_en": [
+          "Ride the Beach Train or Sky Capsule between Mipo, Cheongsapo, and Songjeong (advance online booking recommended)",
+          "Pair the ride with Cheongsapo Daritdol Skywalk and the coastal walking trail"
+        ]
+      },
+      "location_and_transit": {
+        "address_ko": "부산광역시 해운대구 청사포로 116 (청사포정거장) / 달맞이길62번길 13 (미포정거장)",
+        "address_en": "13 Dalmaji-gil 62beon-gil (Mipo Station) / 116 Cheongsapo-ro (Cheongsapo Station), Haeundae-gu, Busan",
+        "nearest_transit_ko": "미포정거장: 부산 지하철 2호선 중동역 또는 해운대역 도보권 (탑승 요금 및 회차별 운행시간은 공식 홈페이지 확인 — PENDING)",
+        "nearest_transit_en": "Mipo Station: Walkable from Jung-dong Station or Haeundae Station (Busan Metro Line 2) — ticket fares & seasonal hours PENDING",
+        "coordinates": {
+          "lat": 35.1592,
+          "lng": 129.1715
+        },
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Haeundae+Blueline+Park+Mipo+Station+Busan",
+          "naver": "https://map.naver.com/p/search/해운대블루라인파크미포정거장",
+          "kakao": "https://map.kakao.com/link/map/해운대블루라인파크미포정거장,35.1592,129.1715"
+        }
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "foreign_appeal_and_access": "High international traveler demand; English online reservation portal available at official website; flat coastal wooden walking trail runs parallel for non-riders.",
+        "verified_sources": [
+          {
+            "url": "https://www.bluelinepark.com/eng/",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.visitbusan.net/en/index.do",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Current 2026–2027 Sky Capsule & Beach Train ticket pricing",
+          "Commercial photo license verification"
+        ]
+      }
+    },
+    {
+      "id": "BUSAN_05",
+      "category": "TRADITIONAL_MARKET",
+      "name_ko": "자갈치시장 & 국제시장",
+      "name_en": "Jagalchi Market & Gukje Market",
+      "app_display": {
+        "intro_ko": "대한민국 최대 규모의 수산시장인 자갈치시장과 한국전쟁 이후 피란민들의 삶의 터전에서 시작된 국제시장이 맞닿아 있는 원도심 핵심 상권입니다. 활기찬 해산물 경매·식당 풍경과 더불어 비빔당면·씨앗호떡 등 부산 대표 길거리 음식을 한 동선으로 경험할 수 있습니다.",
+        "intro_en": "Side by side in old downtown Busan, Jagalchi Market—Korea's largest seafood market—meets historic Gukje Market, rooted in postwar refugee commerce. Visitors can experience lively seafood stalls alongside classic Busan street food like seed hotteok and bibim dangmyeon.",
+        "key_experiences_ko": [
+          "자갈치시장 1층 활어·해산물 구경 및 2층 식당가 식사",
+          "인접 BIFF 광장·국제시장 먹거리 골목에서 씨앗호떡·비빔당면 맛보기"
+        ],
+        "key_experiences_en": [
+          "Browse fresh seafood stalls on Jagalchi Market's 1st floor and dine upstairs",
+          "Sample Busan street snacks like ssiat hotteok and bibim dangmyeon in adjacent BIFF Square and Gukje Market"
+        ]
+      },
+      "location_and_transit": {
+        "address_ko": "부산광역시 중구 자갈치해안로 52 (자갈치시장) / 중구 신창동4가 일대 (국제시장)",
+        "address_en": "52 Jagalchihaean-ro (Jagalchi Market) & Sinchang-dong 4-ga area (Gukje Market), Jung-gu, Busan",
+        "nearest_transit_ko": "부산 지하철 1호선 자갈치역 10번 출구(자갈치시장 방면) / 1호선 남포역 도보권 (정기 휴무일 지점별 확인 PENDING)",
+        "nearest_transit_en": "Jagalchi Station (Busan Metro Line 1, Exit 10) or Nampo Station (Line 1) — monthly market closure days PENDING",
+        "coordinates": {
+          "lat": 35.0966,
+          "lng": 129.0306
+        },
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Jagalchi+Market+Busan",
+          "google_gukje": "https://www.google.com/maps/search/?api=1&query=Gukje+Market+Busan",
+          "naver": "https://map.naver.com/p/search/자갈치시장",
+          "naver_gukje": "https://map.naver.com/p/search/국제시장",
+          "kakao": "https://map.kakao.com/link/map/자갈치시장,35.0966,129.0306"
+        }
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "foreign_appeal_and_access": "Direct Metro Line 1 access two stops from KTX Busan Station; note KRW cash recommended for small street-food stalls in Gukje Market.",
+        "verified_sources": [
+          {
+            "url": "https://www.visitbusan.net/en/index.do",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.bsjunggu.go.kr/tour/index.do",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Jagalchi Market 1st/3rd Tuesday regular holiday schedule verification",
+          "Commercial photo license verification"
+        ]
+      }
+    },
+    {
+      "id": "BUSAN_06",
+      "category": "COASTAL_TEMPLE",
+      "name_ko": "해동용궁사",
+      "name_en": "Haedong Yonggungsa Temple",
+      "app_display": {
+        "intro_ko": "깊은 산속이 아닌 동해 바닷가 절벽 위에 세워진 사찰로, 파도가 부서지는 갯바위와 전통 전각이 어우러지는 독보적인 해안 풍경을 자랑합니다. 바다를 향해 열린 석등과 108계단을 따라 걸으며 한국 불교 건축과 동해의 수평선을 함께 만날 수 있습니다.",
+        "intro_en": "Built directly on rocky seaside cliffs rather than deep in the mountains, Haedong Yonggungsa offers a rare setting where traditional Buddhist halls meet crashing ocean waves. Visitors descend the 108 stone steps to take in views of shrines framed against the open sea.",
+        "key_experiences_ko": [
+          "바다 절벽 위 대웅보전과 해수관음대불 참배 및 해안 전경 감상",
+          "입구 십이지신상과 108계단·해안 바위 산책로 걷기 (계단 구간 많음 유의)"
+        ],
+        "key_experiences_en": [
+          "Admire cliffside temple halls overlooking crashing waves and the sea horizon",
+          "Walk past the twelve zodiac statues and down the 108 stone steps (note steep stairways)"
+        ]
+      },
+      "location_and_transit": {
+        "address_ko": "부산광역시 기장군 기장읍 용궁길 86",
+        "address_en": "86 Yonggung-gil, Gijang-eup, Gijang-gun, Busan",
+        "nearest_transit_ko": "동해선 오시리아역 하차 후 시내버스(1001번·181번 등) 또는 택시 환승 (입장료 무료 — 세부 버스 정류장 도보 거리 PENDING)",
+        "nearest_transit_en": "Take Donghae Line to OSIRIA Station and transfer to local bus (e.g., 1001, 181) or taxi — free admission (exact bus stop walk PENDING)",
+        "coordinates": {
+          "lat": 35.1884,
+          "lng": 129.2233
+        },
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Haedong+Yonggungsa+Temple+Busan",
+          "naver": "https://map.naver.com/p/search/해동용궁사",
+          "kakao": "https://map.kakao.com/link/map/해동용궁사,35.1884,129.2233"
+        }
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "foreign_appeal_and_access": "One of the most visited coastal landmarks in Busan by foreign travelers; easily combined with eastern Haeundae/OSIRIA itinerary.",
+        "verified_sources": [
+          {
+            "url": "http://www.yongkungsa.or.kr",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.visitbusan.net/en/index.do",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Commercial photo license verification"
+        ]
+      }
+    },
+    {
+      "id": "BUSAN_07",
+      "category": "COASTAL_VILLAGE_WALK",
+      "name_ko": "흰여울문화마을 & 절영해안산책로",
+      "name_en": "Huinnyeoul Culture Village & Jeoryeong Coastal Trail",
+      "app_display": {
+        "intro_ko": "영도 해안 절벽을 따라 하얀 담벼락과 좁은 골목길이 이어지는 바닷가 마을로, 영화 〈변호인〉 등 여러 작품의 촬영지로도 알려진 곳입니다. 골목 사이로 내려다보이는 남항의 푸른 바다와 해안 절벽 아래 산책로를 걸으며 부산 항구 도시의 정취를 가까이서 느낄 수 있습니다.",
+        "intro_en": "Perched along the sea cliffs of Yeongdo Island, Huinnyeoul Culture Village pairs whitewashed alleys and ocean-view cafes with the coastal trail below. Featured in Korean films such as The Attorney, it offers close-up views of Busan's working harbor and open sea.",
+        "key_experiences_ko": [
+          "바다를 마주한 골목길 산책 및 해안 절벽 카페 휴식 (주민 거주 구역 정숙 유의)",
+          "절영해안산책로와 해안터널을 따라 바닷가 가까이 걷기"
+        ],
+        "key_experiences_en": [
+          "Stroll whitewashed cliffside alleys and oceanfront cafes while keeping noise low for residents",
+          "Walk the seaside Jeoryeong Coastal Trail and coastal tunnel right beside the waves"
+        ]
+      },
+      "location_and_transit": {
+        "address_ko": "부산광역시 영도구 흰여울길 일대 (영선동4가)",
+        "address_en": "Huinnyeoul-gil area, Yeongseon-dong 4-ga, Yeongdo-gu, Busan",
+        "nearest_transit_ko": "부산 지하철 1호선 남포역 6번 출구 인근 버스정류장에서 영도 방면 시내버스(6·7·9·71·82·85·508번 등) 환승",
+        "nearest_transit_en": "Take Busan Metro Line 1 to Nampo Station (Exit 6) and transfer to a Yeongdo-bound city bus (e.g., 6, 7, 9, 71, 82, 85, 508)",
+        "coordinates": {
+          "lat": 35.0785,
+          "lng": 129.0445
+        },
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Huinnyeoul+Culture+Village+Busan",
+          "naver": "https://map.naver.com/p/search/흰여울문화마을",
+          "kakao": "https://map.kakao.com/link/map/흰여울문화마을,35.0785,129.0445"
+        }
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "foreign_appeal_and_access": "Short bus ride across Yeongdo Bridge from Nampo Station; popular for coastal photography and quieter seaside atmosphere than Gamcheon.",
+        "verified_sources": [
+          {
+            "url": "https://www.yeongdo.go.kr/tour/index.do",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.visitbusan.net/en/index.do",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Commercial photo license verification"
+        ]
+      }
+    },
+    {
+      "id": "BUSAN_08",
+      "category": "MODERN_CULTURE_PORT",
+      "name_ko": "전포카페거리 & 서면 도심 상권",
+      "name_en": "Jeonpo Cafe Street & Seomyeon District",
+      "app_display": {
+        "intro_ko": "과거 철물점과 공구 상가가 모여 있던 골목에 개성 있는 로스터리 카페, 베이커리, 로컬 식당과 소품숍이 들어서며 부산 젊은 세대의 중심 문화 거리로 자리 잡은 곳입니다. 지하철 1·2호선 환승 거점인 서면역과 맞닿아 있어 부산 전역 어디로든 이동하며 로컬 라이프스타일을 즐기기에 좋습니다.",
+        "intro_en": "Transformed from a former hardware and tool alley, Jeonpo Cafe Street now buzzes with independent coffee roasters, bakeries, local eateries, and design shops. Right next to Seomyeon Station—Busan's central Metro Line 1 and 2 interchange—it makes exploring local youth culture effortless.",
+        "key_experiences_ko": [
+          "전포동 골목의 스페셜티 로스터리 카페 및 디저트 숍 탐방",
+          "서면 중심 상권에서 부산 로컬 미식(돼지국밥·밀면 등) 경험"
+        ],
+        "key_experiences_en": [
+          "Explore specialty coffee roasters and bakeries tucked into Jeonpo's alleys",
+          "Try Busan local staples such as dwaeji gukbap and milmyeon in nearby Seomyeon"
+        ]
+      },
+      "location_and_transit": {
+        "address_ko": "부산광역시 부산진구 전포대로 일대 (전포동)",
+        "address_en": "Jeonpo-daero area, Jeonpo-dong, Busanjin-gu, Busan",
+        "nearest_transit_ko": "부산 지하철 2호선 전포역 7번 출구 또는 1·2호선 서면역 도보권",
+        "nearest_transit_en": "Walkable from Jeonpo Station (Busan Metro Line 2, Exit 7) or Seomyeon Station (Lines 1 & 2)",
+        "coordinates": {
+          "lat": 35.1558,
+          "lng": 129.0637
+        },
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Jeonpo+Cafe+Street+Busan",
+          "naver": "https://map.naver.com/p/search/전포카페거리",
+          "kakao": "https://map.kakao.com/link/map/전포카페거리,35.1558,129.0637"
+        }
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "foreign_appeal_and_access": "Central geographic hub of Busan subway network; balances coastal sightseeing with contemporary Korean cafe and dining culture.",
+        "verified_sources": [
+          {
+            "url": "https://www.visitbusan.net/en/index.do",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.busanjin.go.kr/tour/index.do",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Commercial photo license verification"
+        ]
+      }
+    }
+  ]
+}

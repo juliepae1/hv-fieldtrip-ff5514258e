@@ -1,0 +1,1021 @@
+{
+  "mission_id": "MISSION_10",
+  "route_name_ko": "남해안·서해안 해안 여행 루트 (남해 → 태안)",
+  "route_name_en": "South & West Coast Road (Namhae to Taean)",
+  "status": "ROMI_PARTIAL_FACT_CHECK_FOR_CLO",
+  "ui_rules_applied": {
+    "hide_pending_in_ui": true,
+    "individual_map_buttons": true,
+    "verified_content_only": true,
+    "unverified_photos_excluded": true
+  },
+  "regions": [
+    {
+      "order": 1,
+      "region_id": "NAMHAE",
+      "region_name_ko": "남해군",
+      "region_name_en": "Namhae",
+      "island_access_note_ko": "남해도는 남해대교·노량대교 및 창선·삼천포대교를 통해 육지와 연륙교로 연결되어 있어 여객선 없이 차량과 버스로 진입할 수 있습니다.",
+      "island_access_note_en": "Namhaedo Island is connected to the mainland via bridges (Namhae/Noryang Bridge and Changseon-Samcheonpo Bridge), allowing direct access by car or bus without a ferry.",
+      "spots": [
+        {
+          "id": "NAMHAE_01",
+          "name_ko": "남해 독일마을",
+          "name_en": "Namhae German Village",
+          "summary_ko": "1960~70년대 독일에 파견된 광부와 간호사 등 교포들의 귀국 정착을 위해 2001년부터 조성된 해안 마을입니다. 주황색 지붕 너머 남해 바다를 바라보며 파독 역사를 만날 수 있습니다.",
+          "summary_en": "Developed from 2001 as a home for returning Korean expatriates, including miners and nurses sent to Germany in the 1960s and 1970s, this coastal village overlooks the South Sea. Its orange-roofed houses reflect the history of Korean migration to Germany.",
+          "key_experiences": [
+            {
+              "ko": "파독전시관 관람 및 언덕 산책로에서 물건항·남해 바다 조망하기",
+              "en": "Visit the German Dispatch Exhibition Hall and walk the hillside lanes overlooking Mulgeon Port and the sea."
+            },
+            {
+              "ko": "마을 내 소시지·베이커리 상점과 전망 카페 둘러보기",
+              "en": "Explore local sausage shops, bakeries, and ocean-view cafes throughout the village."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "남해 독일마을 (파독전시관 일대)",
+              "label_en": "Namhae German Village",
+              "address_ko": "경상남도 남해군 삼동면 독일로 89-7",
+              "address_en": "89-7 Dogil-ro, Samdong-myeon, Namhae-gun, Gyeongsangnam-do",
+              "map_query": "남해 독일마을"
+            }
+          ],
+          "access_car_ko": "남해고속도로 사천IC에서 삼천포대교를 건너 창선·삼동면 방면 해안도로로 진입하거나, 하동IC에서 남해대교·노량대교를 건너 이동합니다.",
+          "access_car_en": "Exit Namhae Expressway at Sacheon IC and cross Changseon-Samcheonpo Bridge toward Samdong-myeon, or exit at Hadong IC and cross Noryang Bridge.",
+          "access_transit_ko": "남해시외버스터미널(남해공용터미널) 하차 후 삼동면·물건리 방면 농어촌버스 또는 택시로 환승해 이동합니다.",
+          "access_transit_en": "Arrive at Namhae Intercity Bus Terminal and transfer to a local rural bus or taxi bound for Samdong-myeon / Mulgeon-ri.",
+          "safety_cautions_ko": "언덕 경사로가 가파르고 주거 지역이 포함되어 있으므로 주민 사생활을 배려하고 도보 이동 시 차량 통행에 주의해야 합니다.",
+          "safety_cautions_en": "Village roads are steep and residential; respect residents' privacy and watch for vehicles on narrow inclines.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "남해 독일마을 공식 홈페이지",
+              "url": "https://german-village.kr/map"
+            },
+            {
+              "name": "남해군 문화관광",
+              "url": "https://www.namhae.go.kr/tour"
+            },
+            {
+              "name": "독일마을 역사",
+              "url": "https://www.german-village.kr/history"
+            }
+          ]
+        },
+        {
+          "id": "NAMHAE_02",
+          "name_ko": "금산 보리암",
+          "name_en": "Geumsan Boriam Hermitage",
+          "summary_ko": "한려해상국립공원 금산 정상 부근 기암절벽 위에 자리한 사찰로, 다도해 섬들이 펼쳐지는 남해 해안 조망으로 잘 알려져 있습니다. 화강암 암봉과 바다가 어우러진 웅장한 절경을 감상할 수 있습니다.",
+          "summary_en": "Perched near the granite summit of Geumsan Mountain inside Hallyeohaesang National Park, Boriam Hermitage is renowned for panoramic views over the South Sea archipelago.",
+          "key_experiences": [
+            {
+              "ko": "해수관음상 앞에서 다도해와 상주은모래비치 해안선 조망하기",
+              "en": "Take in sweeping views of the archipelago and Sangju Silver Sand Beach from the Avalokitesvara statue terrace."
+            },
+            {
+              "ko": "금산 기암괴석 능선을 따라 이어지는 사찰 산책로 걷기",
+              "en": "Walk the stone paths winding among Geumsan's dramatic granite formations."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "금산 보리암",
+              "label_en": "Geumsan Boriam Hermitage",
+              "address_ko": "경상남도 남해군 상주면 보리암로 665",
+              "address_en": "665 Boriam-ro, Sangju-myeon, Namhae-gun, Gyeongsangnam-do",
+              "map_query": "남해 보리암"
+            }
+          ],
+          "access_car_ko": "남해대로를 따라 상주면 방면으로 이동해 복곡제1주차장까지 차량으로 진입한 뒤, 복곡제2주차장 방면 셔틀버스 또는 탐방로를 이용해 도보로 오릅니다.",
+          "access_car_en": "Drive via Namhae-daero toward Sangju-myeon to Bokgok Parking Lot 1, then take the park shuttle bus or hike up to the hermitage.",
+          "access_transit_ko": "남해공용터미널에서 상주·금산 방면 농어촌버스 또는 택시로 복곡 탐방지원센터 입구까지 이동한 후 셔틀버스나 등산로를 이용합니다.",
+          "access_transit_en": "From Namhae Bus Terminal, take a local bus or taxi toward Sangju/Geumsan to the Bokgok trailhead, then connect via shuttle bus or trail.",
+          "safety_cautions_ko": "산 정상부 절벽 지형으로 돌계단이 가파르고 바람이 강하므로 미끄럼 방지 등산화를 착용하고 지정된 안전 난간 안쪽으로 이동해야 합니다.",
+          "safety_cautions_en": "Located on steep mountain cliffs with stone stairs and strong winds; wear non-slip shoes and stay inside safety railings.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "금산 보리암 공식 홈페이지",
+              "url": "http://www.boriam.or.kr"
+            },
+            {
+              "name": "국립공원공단 한려해상국립공원",
+              "url": "https://www.knps.or.kr"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "NH_FOOD_01",
+        "name_ko": "남해 멸치쌈밥",
+        "name_en": "Namhae Braised Anchovy Wraps (Myeolchi Ssambap)",
+        "description_ko": "남해 죽방렴 등에서 잡은 통통한 멸치를 시래기·무와 함께 매콤하게 조려 상추·깻잎 등 쌈 채소에 싸 먹는 남해 대표 향토 요리입니다.",
+        "description_en": "Plump local anchovies braised in a spicy savory sauce with dried radish greens, wrapped in fresh leafy vegetables."
+      }
+    },
+    {
+      "order": 2,
+      "region_id": "YEOSU",
+      "region_name_ko": "여수시",
+      "region_name_en": "Yeosu",
+      "island_access_note_ko": "오동도는 육지와 방파제(보행·동백열차 도로)로 연결되어 있으며, 향일암이 위치한 돌산도는 돌산대교·거북선대교를 통해 차량과 시내버스로 직접 진입합니다.",
+      "island_access_note_en": "Odongdo Island is linked to the mainland by a breakwater causeway, while Dolsando Island (home to Hyangiram) is connected via Dolsandaegyo and Geobukseondaegyo bridges.",
+      "spots": [
+        {
+          "id": "YEOSU_01",
+          "name_ko": "오동도",
+          "name_en": "Odongdo Island",
+          "summary_ko": "한려해상국립공원에 속한 섬으로, 방파제 길을 걸어 들어갈 수 있으며 섬 전체를 뒤덮은 동백나무 군락과 해안 기암절벽이 어우러져 있습니다. 해안 산책로와 등대 전망대에서 여수 앞바다를 한눈에 담을 수 있습니다.",
+          "summary_en": "Accessible on foot via a scenic breakwater inside Hallyeohaesang National Park, Odongdo Island is covered in dense camellia groves ringed by coastal cliffs and sea caves.",
+          "key_experiences": [
+            {
+              "ko": "방파제 산책로를 걸어 입도한 뒤 동백숲 데크길과 용굴 해안 절벽 걷기",
+              "en": "Walk across the breakwater onto the island and explore the camellia forest boardwalk and Yonggul sea cliff."
+            },
+            {
+              "ko": "오동도 등대 전망대에서 여수항과 남해 다도해 조망하기",
+              "en": "View Yeosu Harbor and the surrounding islands from the Odongdo Lighthouse observation deck."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "오동도 입구 (방파제 시작점)",
+              "label_en": "Odongdo Island Entrance",
+              "address_ko": "전라남도 여수시 오동도로 222",
+              "address_en": "222 Odongdo-ro, Yeosu-si, Jeollanam-do",
+              "map_query": "여수 오동도"
+            }
+          ],
+          "access_car_ko": "여수엑스포역 인근 오동도 공영주차장에 주차한 뒤 방파제 보행로를 따라 도보로 입도합니다.",
+          "access_car_en": "Park at the Odongdo public parking area near Yeosu EXPO Station and walk across the breakwater onto the island.",
+          "access_transit_ko": "KTX 여수엑스포역에서 도보로 방파제 입구까지 이동 가능하며, 여수 시내 주요 권역에서 오동도 종점 시내버스로도 접근할 수 있습니다.",
+          "access_transit_en": "Within walking distance of KTX Yeosu EXPO Station, or directly served by city buses terminating at Odongdo.",
+          "safety_cautions_ko": "방파제 구간은 바다 바람이 강하며, 섬 내 해안 절벽 데크와 계단 구간은 우천이나 강풍 시 미끄러울 수 있으므로 안전 난간을 벗어나지 않아야 합니다.",
+          "safety_cautions_en": "Strong sea winds blow across the open breakwater; keep to designated boardwalks and handrails along coastal cliffs.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "여수시 관광문화 오동도",
+              "url": "https://www.yeosu.go.kr/tour/travel/10tour/odongdo_open/map"
+            }
+          ]
+        },
+        {
+          "id": "YEOSU_02",
+          "name_ko": "돌산 향일암",
+          "name_en": "Hyangiram Hermitage (Dolsan)",
+          "summary_ko": "돌산도 남쪽 끝 금오산 해안 절벽에 자리한 암자로, 거북 등껍질 무늬의 기암괴석과 바위 틈 석문을 지나 남해 수평선을 마주하는 곳입니다. 바다 위로 떠오르는 일출 명소로 잘 알려져 있습니다.",
+          "summary_en": "Tucked into coastal cliffs at the southern tip of Dolsando Island, Hyangiram Hermitage winds through narrow stone passages to reveal unobstructed views of the South Sea horizon.",
+          "key_experiences": [
+            {
+              "ko": "거대한 바위 틈 사이로 난 석문을 통과해 대웅전과 관음전 오르기",
+              "en": "Pass through narrow natural rock crevices to reach the cliffside temple halls."
+            },
+            {
+              "ko": "해안 절벽 경내에서 남해 수평선과 다도해 풍경 감상하기",
+              "en": "Take in expansive views of the open South Sea from the cliffside terrace."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "여수 향일암",
+              "label_en": "Yeosu Hyangiram Hermitage",
+              "address_ko": "전라남도 여수시 돌산읍 향일암로 1",
+              "address_en": "1 Hyangiram-ro, Dolsan-eup, Yeosu-si, Jeollanam-do",
+              "map_query": "여수 향일암"
+            }
+          ],
+          "access_car_ko": "여수 시내에서 돌산대교 또는 거북선대교를 건너 돌산로를 따라 남쪽 끝 임포마을 공영주차장까지 이동한 뒤 도보로 오릅니다.",
+          "access_car_en": "Cross Dolsandaegyo or Geobukseondaegyo Bridge onto Dolsando Island, drive south to Impo Village parking, and walk uphill.",
+          "access_transit_ko": "여수엑스포역 또는 여수 시내 정류장에서 돌산 임포(향일암) 방면 시내버스를 타고 종점 하차 후 언덕길을 걸어 올라갑니다.",
+          "access_transit_en": "Take a city bus bound for Impo (Hyangiram) from Yeosu EXPO Station or downtown Yeosu to the terminus, then walk up the slope.",
+          "safety_cautions_ko": "매표소에서 암자까지 가파른 오르막과 돌계단이 이어지므로 편한 운동화를 착용해야 하며, 연말연시 해맞이 기간에는 극심한 혼잡과 교통 통제가 발생합니다.",
+          "safety_cautions_en": "The climb from the ticket gate involves steep inclines and stone stairs; wear sturdy shoes and expect heavy crowds around New Year's sunrise.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "향일암 공식 홈페이지",
+              "url": "http://www.hyangiram.or.kr"
+            },
+            {
+              "name": "여수시 관광문화",
+              "url": "https://www.yeosu.go.kr/tour"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "YS_YEOSU_FOOD_01",
+        "name_ko": "여수 게장백반",
+        "name_en": "Yeosu Marinated Crab Set Meal (Gejang Baekban)",
+        "description_ko": "여수 인근 바다에서 잡은 돌게를 간장과 고춧가루 양념에 각각 숙성해 갓 지은 밥과 함께 즐기는 여수 대표 밥도둑 메뉴입니다.",
+        "description_en": "Local stone crabs cured in both soy sauce and spicy chili marinade, served with steamed rice and regional side dishes."
+      }
+    },
+    {
+      "order": 3,
+      "region_id": "SUNCHEON",
+      "region_name_ko": "순천시",
+      "region_name_en": "Suncheon",
+      "spots": [
+        {
+          "id": "SUNCHEON_01",
+          "name_ko": "순천만습지",
+          "name_en": "Suncheonman Bay Wetland Reserve",
+          "summary_ko": "광활한 갯벌과 끝없이 펼쳐진 갈대밭이 보존된 세계적인 연안 습지로, 물길을 따라 구불구불 이어지는 S자 수로가 특징입니다. 가을 황금빛 갈대 물결과 겨울철 흑두루미 등 철새 도래지 풍경이 인상적입니다.",
+          "summary_en": "One of the world's premier coastal wetlands, Suncheonman Bay features vast tidal mudflats, sweeping reed fields, and an iconic S-shaped waterway.",
+          "key_experiences": [
+            {
+              "ko": "무진교를 건너 갈대밭 사이 나무 데크 탐방로 걷기",
+              "en": "Cross Mujingyo Bridge and walk the wooden boardwalks winding through dense reed beds."
+            },
+            {
+              "ko": "용산전망대에 올라 순천만 S자 수로와 갯벌 전경 조망하기",
+              "en": "Climb to Yongsan Observatory for panoramic views of the S-shaped tidal channel and mudflats."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "순천만습지",
+              "label_en": "Suncheonman Bay Wetland Reserve",
+              "address_ko": "전라남도 순천시 순천만길 513-25",
+              "address_en": "513-25 Suncheonman-gil, Suncheon-si, Jeollanam-do",
+              "map_query": "순천만습지"
+            }
+          ],
+          "access_car_ko": "남해고속도로 순천만IC에서 진출해 순천만길을 따라 순천만습지 주차장으로 진입합니다.",
+          "access_car_en": "Exit Namhae Expressway at Suncheonman IC and follow Suncheonman-gil directly to the wetland parking area.",
+          "access_transit_ko": "KTX 순천역 또는 순천종합버스터미널에서 순천만습지 방면 시내버스를 타고 정문 정류장에 하차합니다.",
+          "access_transit_en": "Take a local city bus bound for Suncheonman Bay Wetland from KTX Suncheon Station or Suncheon Bus Terminal.",
+          "safety_cautions_ko": "갯벌 보호구역이므로 탐방 데크를 벗어나 갯벌에 무단 진입하는 행위는 엄격히 금지되며, 밀물·썰물에 따라 수로 수위가 크게 변하므로 지정된 탐방로만 이용해야 합니다.",
+          "safety_cautions_en": "Entering the protected mudflats off the boardwalk is strictly prohibited; water levels shift rapidly with the tides, so stay on designated paths.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "순천만습지 공식 홈페이지",
+              "url": "https://scbay.suncheon.go.kr/wetland/information/0006/"
+            }
+          ]
+        },
+        {
+          "id": "SUNCHEON_02",
+          "name_ko": "순천만국가정원",
+          "name_en": "Suncheonman Bay National Garden",
+          "summary_ko": "순천만습지의 생태를 보전하기 위해 조성된 대한민국 제1호 국가정원으로, 세계 각국의 테마 정원과 호수정원 언덕이 넓게 펼쳐져 있습니다. 평탄한 산책 동선이 잘 정비되어 있어 여유로운 정원 산책에 적합합니다.",
+          "summary_en": "Created as South Korea's first national garden to buffer Suncheonman Bay, this expansive park showcases themed international gardens and sculpted lakeside hills.",
+          "key_experiences": [
+            {
+              "ko": "호수정원 중심의 봉화언덕 데크길을 오르며 정원 전경 감상하기",
+              "en": "Walk the spiral path up Bonghwa Hill at the center of the Lake Garden for panoramic views."
+            },
+            {
+              "ko": "꿈의다리를 건너 동원·서원 테마 정원 산책하기",
+              "en": "Cross the Bridge of Dreams connecting the East and West themed garden zones."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "순천만국가정원 (서문/동문 일대)",
+              "label_en": "Suncheonman Bay National Garden",
+              "address_ko": "전라남도 순천시 국가정원1호길 47",
+              "address_en": "47 Gukgajeongwon 1ho-gil, Suncheon-si, Jeollanam-do",
+              "map_query": "순천만국가정원"
+            }
+          ],
+          "access_car_ko": "남해고속도로 순천만IC 또는 동순천IC에서 진출해 순천만국가정원 동문 또는 서문 주차장으로 이동합니다.",
+          "access_car_en": "Exit Namhae Expressway at Suncheonman IC or Dongsuncheon IC and follow signs to the East or West Gate parking lots.",
+          "access_transit_ko": "KTX 순천역 또는 순천종합버스터미널에서 시내버스 또는 택시로 정원 입구까지 빠르게 이동할 수 있습니다.",
+          "access_transit_en": "Easily reached by city bus or a short taxi ride from KTX Suncheon Station or Suncheon Bus Terminal.",
+          "safety_cautions_ko": "부지가 매우 넓어 도보 이동량이 많으므로 편한 신발을 착용하고, 야외 개방 구간이 많아 여름 자외선 및 겨울 한기에 대비해야 합니다.",
+          "safety_cautions_en": "The grounds cover a large area requiring substantial walking; wear comfortable shoes and prepare for sun or winter wind.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "순천만국가정원 공식 홈페이지",
+              "url": "https://scbay.suncheon.go.kr/garden/0016/0007/"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "SC_FOOD_01",
+        "name_ko": "순천 꼬막정식",
+        "name_en": "Suncheon Cockle Set Meal (Kkomak Jeongsik)",
+        "description_ko": "순천만 갯벌에서 채취한 제철 꼬막을 삶은 꼬막, 양념 꼬막무침, 꼬막전 등으로 한 상 가득 차려내는 남도 대표 별미입니다.",
+        "description_en": "Fresh cockles harvested from the Suncheonman mudflats served boiled, seasoned in spicy sauce, and pan-fried as savory pancakes."
+      }
+    },
+    {
+      "order": 4,
+      "region_id": "BOSEONG",
+      "region_name_ko": "보성군",
+      "region_name_en": "Boseong",
+      "spots": [
+        {
+          "id": "BOSEONG_01",
+          "name_ko": "대한다원 보성녹차밭",
+          "name_en": "Daehan Dawon Green Tea Plantation",
+          "summary_ko": "산비탈을 따라 계단식으로 펼쳐진 초록빛 차밭과 울창한 삼나무 숲길이 어우러진 한국 대표 녹차 관광농원입니다. 사계절 내내 푸른 차밭 능선을 걸으며 남해 바다 방향 전망대까지 오를 수 있습니다.",
+          "summary_en": "Terraced green tea fields and towering cedar-lined avenues define Daehan Dawon, South Korea's most iconic tea plantation overlooking the southern hills.",
+          "key_experiences": [
+            {
+              "ko": "삼나무 숲길을 지나 계단식 차밭 전망대까지 산책하기",
+              "en": "Walk through the cedar avenue and climb the terraced tea fields to the upper viewpoint."
+            },
+            {
+              "ko": "다원 내 찻집에서 보성 녹차와 녹차 아이스크림 맛보기",
+              "en": "Sample fresh Boseong green tea and green tea ice cream at the plantation teahouse."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "대한다원 보성녹차밭",
+              "label_en": "Daehan Dawon Green Tea Plantation",
+              "address_ko": "전라남도 보성군 보성읍 녹차로 763-67",
+              "address_en": "763-67 Nokcha-ro, Boseong-eup, Boseong-gun, Jeollanam-do",
+              "map_query": "대한다원 보성녹차밭"
+            }
+          ],
+          "access_car_ko": "남해고속도로 보성IC에서 진출해 율포 방면 녹차로를 따라 남쪽으로 이동하면 다원 주차장에 도착합니다.",
+          "access_car_en": "Exit Namhae Expressway at Boseong IC and drive south along Nokcha-ro toward Yulpo to reach the plantation parking lot.",
+          "access_transit_ko": "경전선 보성역 또는 보성시외버스터미널에서 율포 방면 군내버스를 타고 대한다원(녹차밭) 정류장에 하차합니다.",
+          "access_transit_en": "From Boseong Train Station or Boseong Intercity Bus Terminal, take a local bus bound for Yulpo and get off at Daehan Dawon.",
+          "safety_cautions_ko": "차밭 전망대로 올라가는 언덕과 흙계단은 경사가 가파르고 우천·결빙 시 미끄러우므로 운동화를 착용하고 차나무 밭 내부 출입을 삼가야 합니다.",
+          "safety_cautions_en": "Paths climbing to the upper tea viewpoints are steep and can be slippery when wet or icy; wear sturdy shoes and stay off the tea rows.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "대한다원 공식 홈페이지",
+              "url": "http://dhdawon.com"
+            },
+            {
+              "name": "보성군 문화관광",
+              "url": "https://www.boseong.go.kr/tour"
+            }
+          ]
+        },
+        {
+          "id": "BOSEONG_02",
+          "name_ko": "율포솔밭해수욕장",
+          "name_en": "Yulpo Pine Forest Beach",
+          "summary_ko": "보성 녹차밭에서 차로 가까운 득량만 해변에 자리한 백사장으로, 해변을 따라 오래된 해송 숲이 펼쳐져 있습니다. 잔잔한 만의 바다 풍경과 인접한 해수녹차센터를 함께 즐길 수 있습니다.",
+          "summary_en": "Located on Deuknyangman Bay just minutes south of the tea fields, Yulpo Beach pairs calm coastal waters with a mature seaside pine grove.",
+          "key_experiences": [
+            {
+              "ko": "해송 숲 산책로와 득량만 백사장을 따라 바닷바람 맞으며 걷기",
+              "en": "Stroll beneath the coastal pine grove and along the sandy shoreline of Deuknyangman Bay."
+            },
+            {
+              "ko": "인근 율포해수녹차센터에서 바다를 보며 휴식하기",
+              "en": "Unwind with ocean views at the adjacent Yulpo Seawater Green Tea Spa."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "율포솔밭해수욕장",
+              "label_en": "Yulpo Pine Forest Beach",
+              "address_ko": "전라남도 보성군 회천면 우암길 24 일대",
+              "address_en": "Around 24 Uam-gil, Hoecheon-myeon, Boseong-gun, Jeollanam-do",
+              "map_query": "율포솔밭해수욕장"
+            }
+          ],
+          "access_car_ko": "대한다원 보성녹차밭에서 녹차로를 따라 남쪽 해안 방향으로 계속 내려오면 바로 율포 해변에 닿습니다.",
+          "access_car_en": "Continue south along Nokcha-ro from Daehan Dawon Green Tea Plantation directly to the Yulpo shoreline.",
+          "access_transit_ko": "보성역 또는 보성터미널에서 율포 종점행 군내버스를 타면 대한다원을 거쳐 율포해수욕장 앞에 하차합니다.",
+          "access_transit_en": "Take a local bus bound for Yulpo from Boseong Station or Bus Terminal, which stops at Daehan Dawon before terminating at Yulpo Beach.",
+          "safety_cautions_ko": "득량만은 조수간만의 차가 있으므로 썰물 시 갯벌 깊숙이 들어가지 않도록 주의하고 해수욕 개장 기간 외에는 입수를 자제해야 합니다.",
+          "safety_cautions_en": "Deuknyangman Bay experiences noticeable tidal shifts; avoid walking far onto exposed mudflats at low tide.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "보성군 문화관광 율포솔밭해수욕장",
+              "url": "https://www.boseong.go.kr/tour"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "BS_FOOD_01",
+        "name_ko": "보성 녹돈 구이",
+        "name_en": "Boseong Green-Tea Pork BBQ (Nokdon)",
+        "description_ko": "보성 녹차 잎 사료를 먹여 키운 돼지고기를 구워 특유의 담백함과 부드러운 육질을 즐기는 지역 특산 구이 요리입니다.",
+        "description_en": "Locally raised pork fed with Boseong green tea leaves, grilled for a clean, tender, and savory flavor."
+      }
+    },
+    {
+      "order": 5,
+      "region_id": "HAENAM",
+      "region_name_ko": "해남군",
+      "region_name_en": "Haenam",
+      "spots": [
+        {
+          "id": "HAENAM_01",
+          "name_ko": "해남 땅끝마을 (땅끝전망대 & 땅끝탑)",
+          "name_en": "Haenam Ttangkkeut Village (Land's End Observatory & Monument)",
+          "summary_ko": "한반도 육지의 최남단 지점으로, 사자봉 정상 땅끝전망대와 해안 절벽 끝 땅끝탑에서 다도해 바다가 펼쳐지는 곳입니다. 모노레일 또는 해안 산책로를 따라 한반도의 끝자락을 상징하는 풍경을 마주할 수 있습니다.",
+          "summary_en": "Marking the southernmost tip of the Korean Peninsula mainland, Ttangkkeut Village features the hilltop Land's End Observatory and the coastal Land's End Monument overlooking the southern archipelago.",
+          "key_experiences": [
+            {
+              "ko": "땅끝모노레일 또는 숲길을 이용해 사자봉 정상 땅끝전망대 오르기",
+              "en": "Ride the Ttangkkeut Monorail or walk the forest trail up Sajabong Peak to the Land's End Observatory."
+            },
+            {
+              "ko": "해안 데크 산책로를 따라 한반도 육지 최남단 지점인 땅끝탑 방문하기",
+              "en": "Follow the seaside boardwalk to the Land's End Monument marking the tip of the peninsula."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "땅끝모노레일 승강장 / 땅끝관광지",
+              "label_en": "Ttangkkeut Monorail & Land's End Tourist Area",
+              "address_ko": "전라남도 해남군 송지면 땅끝마을길 60-28",
+              "address_en": "60-28 Ttangkkeutmaeul-gil, Songji-myeon, Haenam-gun, Jeollanam-do",
+              "map_query": "해남 땅끝마을"
+            }
+          ],
+          "access_car_ko": "서해안고속도로 목포 방면 또는 남해고속도로 강진·해남 방면에서 국도 77호선을 따라 남쪽 끝 송지면 갈두항(땅끝마을)까지 이동합니다.",
+          "access_car_en": "Follow National Route 77 south through Haenam to Galdu Port (Ttangkkeut Village) in Songji-myeon.",
+          "access_transit_ko": "해남종합버스터미널에서 땅끝(갈두) 방면 군내버스를 타고 종점 정류장에 하차합니다.",
+          "access_transit_en": "Take a local rural bus bound for Ttangkkeut (Galdu) from Haenam Intercity Bus Terminal to the final stop.",
+          "safety_cautions_ko": "해안 절벽 산책로와 전망대는 사방이 트여 있어 바람이 매우 강하며, 계단 구간이 많으므로 편한 신발을 착용해야 합니다.",
+          "safety_cautions_en": "Exposed coastal walkways and cliffside stairs experience strong winds; wear sturdy footwear and use handrails.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "해남군 문화관광 땅끝관광지",
+              "url": "https://www.haenam.go.kr/tour"
+            }
+          ]
+        },
+        {
+          "id": "HAENAM_02",
+          "name_ko": "두륜산 대흥사",
+          "name_en": "Daeheungsa Temple (Duryunsan)",
+          "summary_ko": "유네스코 세계유산 '산사, 한국의 산지승원'에 등재된 천년 고찰로, 두륜산 자락의 울창한 숲과 계곡을 품고 있습니다. 일주문에서 사찰까지 이어지는 십리숲길은 완만하고 고요한 산책 코스로 손꼽힙니다.",
+          "summary_en": "Inscribed as a UNESCO World Heritage mountain monastery at the foot of Duryunsan Mountain, Daeheungsa is approached along a serene, shaded forest trail.",
+          "key_experiences": [
+            {
+              "ko": "울창한 활엽수와 동백나무가 어우러진 대흥사 숲길 걷기",
+              "en": "Walk the shaded forest approach lined with camellias and old-growth trees leading into the temple."
+            },
+            {
+              "ko": "표충사와 대웅보전 등 유네스코 세계유산 사찰 전각 관람하기",
+              "en": "Explore the historic wooden halls and courtyards of this UNESCO World Heritage monastery."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "해남 대흥사",
+              "label_en": "Haenam Daeheungsa Temple",
+              "address_ko": "전라남도 해남군 삼산면 대흥사길 400",
+              "address_en": "400 Daeheungsa-gil, Samsan-myeon, Haenam-gun, Jeollanam-do",
+              "map_query": "해남 대흥사"
+            }
+          ],
+          "access_car_ko": "해남읍에서 삼산면 방면 대흥사길을 따라 이동해 대흥사 주차장에 주차 후 도보로 진입합니다.",
+          "access_car_en": "Drive south from central Haenam along Daeheungsa-gil in Samsan-myeon to the temple parking area and walk in.",
+          "access_transit_ko": "해남종합버스터미널에서 대흥사 방면 군내버스를 타고 종점 주차장 정류장에 하차합니다.",
+          "access_transit_en": "Take a local bus bound for Daeheungsa from Haenam Intercity Bus Terminal to the terminal stop.",
+          "safety_cautions_ko": "산자락 숲길과 사찰 돌계단은 우천이나 겨울철 서리 시 미끄러울 수 있으며, 참배 구역 내 정숙을 지켜야 합니다.",
+          "safety_cautions_en": "Shaded forest paths and stone temple stairs can be slippery when wet or frosty; maintain quiet etiquette on temple grounds.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "해남 대흥사 공식 홈페이지",
+              "url": "http://www.daeheungsa.co.kr"
+            },
+            {
+              "name": "해남군 문화관광",
+              "url": "https://www.haenam.go.kr/tour"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "HN_FOOD_01",
+        "name_ko": "해남 닭코스요리",
+        "name_en": "Haenam Multi-Course Chicken Meal (Dak Course)",
+        "description_ko": "닭불고기, 닭백숙, 닭죽 등으로 구성된 해남의 닭요리 코스입니다. 생닭 요리는 식중독 위험이 있으므로 충분히 익힌 메뉴를 선택하세요.",
+        "description_en": "A Haenam chicken meal featuring grilled chicken, boiled chicken soup and rice porridge. Choose thoroughly cooked dishes rather than raw chicken to reduce foodborne illness risk."
+      }
+    },
+    {
+      "order": 6,
+      "region_id": "MOKPO",
+      "region_name_ko": "목포시",
+      "region_name_en": "Mokpo",
+      "island_access_note_ko": "고하도는 목포대교와 해상케이블카로 연결되어 있으며, 고하도 승강장까지 케이블카 또는 고하도 내 도로를 통해 차량으로 이동할 수 있습니다.",
+      "island_access_note_en": "Gohado Island is linked to mainland Mokpo via Mokpodaegyo Bridge and the Mokpo Marine Cable Car.",
+      "spots": [
+        {
+          "id": "MOKPO_01",
+          "name_ko": "목포 해상케이블카",
+          "name_en": "Mokpo Marine Cable Car",
+          "summary_ko": "북항 승강장에서 출발해 유달산 정상을 거쳐 바다 위를 가로질러 고하도까지 연결되는 해상 케이블카입니다. 다도해 섬들과 목포대교, 유달산 기암괴석을 입체적으로 조망할 수 있습니다.",
+          "summary_en": "Spanning from Bukhang Station over Yudal Mountain and across the sea to Gohado Island, the Mokpo Marine Cable Car offers sweeping aerial views of Mokpo Bridge and the surrounding islands.",
+          "key_experiences": [
+            {
+              "ko": "유달산 능선과 목포 앞바다 위를 가로지르는 케이블카 탑승하기",
+              "en": "Ride the cable car over Yudal Mountain's rocky ridge and high above Mokpo Harbor."
+            },
+            {
+              "ko": "고하도 승강장 하차 후 고하도 해안 데크길 산책하기",
+              "en": "Step off at Gohado Station to walk the island's scenic coastal boardwalk."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "목포 해상케이블카 북항승강장",
+              "label_en": "Mokpo Marine Cable Car (Bukhang Station)",
+              "address_ko": "전라남도 목포시 해양대학로 240",
+              "address_en": "240 Haeyangdaehak-ro, Mokpo-si, Jeollanam-do",
+              "map_query": "목포해상케이블카 북항승강장"
+            },
+            {
+              "label_ko": "목포 해상케이블카 고하도승강장",
+              "label_en": "Mokpo Marine Cable Car (Gohado Station)",
+              "address_ko": null,
+              "address_en": null,
+              "map_query": "목포해상케이블카 고하도승강장",
+              "review_note": "Conflicting address formats; confirm exact entrance with operator before display."
+            }
+          ],
+          "access_car_ko": "서해안고속도로 목포IC에서 진출해 북항 방면 해양대학로를 따라 북항승강장 주차장으로 이동합니다.",
+          "access_car_en": "Exit Seohaean Expressway at Mokpo IC and follow Haeyangdaehak-ro to the Bukhang Station parking lot.",
+          "access_transit_ko": "KTX 목포역에서 북항승강장 방면 시내버스 또는 택시로 짧은 시간 내에 이동할 수 있습니다.",
+          "access_transit_en": "A short city bus or taxi ride from KTX Mokpo Station brings you directly to Bukhang Station.",
+          "safety_cautions_ko": "강풍·낙뢰 등 기상특보 발효 시 안전을 위해 운행이 일시 중단될 수 있으므로 방문 전 공식 홈페이지에서 당일 운행 여부를 확인해야 합니다.",
+          "safety_cautions_en": "Operations may pause during strong winds or lightning; verify daily operating status on the official website before visiting.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "목포해상케이블카 공식 홈페이지",
+              "url": "http://www.mmcablecar.com/utilize/location.html"
+            },
+            {
+              "name": "한국관광공사 목포 여행",
+              "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?con_type=11300&cotid=bc6293d5-0d2c-4908-94d5-e47df8b463c3"
+            }
+          ]
+        },
+        {
+          "id": "MOKPO_02",
+          "name_ko": "목포근대역사관 1관·2관 (근대역사문화공간)",
+          "name_en": "Mokpo Modern History Museum (Buildings 1 & 2)",
+          "summary_ko": "개항기 목포 원도심에 세워진 붉은 벽돌 양식의 구 일본영사관(1관)과 구 동양척식주식회사 목포지점(2관) 건물을 활용한 역사관입니다. 주변 근대 골목과 함께 도보로 목포의 근대 건축과 역사를 살펴볼 수 있습니다.",
+          "summary_en": "Housed in preserved red-brick port-era buildings—the former Japanese Consulate (Building 1) and Oriental Development Company branch (Building 2)—these museums anchor Mokpo's walkable historic quarter.",
+          "key_experiences": [
+            {
+              "ko": "붉은 벽돌 건축물이 돋보이는 1관·2관 전시실 관람하기",
+              "en": "Tour the historic red-brick architecture and exhibition halls of Buildings 1 and 2."
+            },
+            {
+              "ko": "유달산 아래 원도심 근대역사문화거리 골목 산책하기",
+              "en": "Stroll the surrounding old-town heritage lanes beneath Yudal Mountain."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "목포근대역사관 1관",
+              "label_en": "Mokpo Modern History Museum Building 1",
+              "address_ko": "전라남도 목포시 영산로29번길 6",
+              "address_en": "6 Yeongsan-ro 29beon-gil, Mokpo-si, Jeollanam-do",
+              "map_query": "목포근대역사관 1관"
+            },
+            {
+              "label_ko": "목포근대역사관 2관",
+              "label_en": "Mokpo Modern History Museum Building 2",
+              "address_ko": "전라남도 목포시 번화로 18",
+              "address_en": "18 Beonhwa-ro, Mokpo-si, Jeollanam-do",
+              "map_query": "목포근대역사관 2관"
+            }
+          ],
+          "access_car_ko": "목포역 인근 원도심 공영주차장을 이용한 뒤 도보로 1관과 2관을 연계해 둘러봅니다.",
+          "access_car_en": "Park at a public lot in Mokpo's old downtown near Mokpo Station and walk between Buildings 1 and 2.",
+          "access_transit_ko": "KTX 목포역에서 도보로 원도심 근대역사문화공간까지 이동 가능하며 시내버스 노선도 다수 연결됩니다.",
+          "access_transit_en": "Within walking distance of KTX Mokpo Station and served by numerous local city bus routes.",
+          "safety_cautions_ko": "1관 앞 진입로는 계단과 완만한 언덕 지형이며 매주 월요일 정기 휴관일을 확인한 뒤 방문해야 합니다.",
+          "safety_cautions_en": "Building 1 sits on a slight hillside accessed by stairs; confirm weekly Monday closing schedules before visiting.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "목포시 문화관광",
+              "url": "https://www.mokpo.go.kr/tour"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "MP_FOOD_01",
+        "name_ko": "목포 세발낙지",
+        "name_en": "Mokpo Small Octopus (Sebal Nakji)",
+        "description_ko": "서남해 갯벌에서 잡은 발이 가늘고 부드러운 낙지를 탕탕이, 연포탕, 호롱구이 등으로 조리해 담백하고 쫄깃한 식감을 즐기는 목포 대표 별미입니다.",
+        "description_en": "Tender, slender-legged tidal-flat octopus prepared fresh as chopped sashimi (tangtangi), clear soup (yeonpotang), or skewered grill."
+      }
+    },
+    {
+      "order": 7,
+      "region_id": "SINAN",
+      "region_name_ko": "신안군",
+      "region_name_en": "Sinan",
+      "island_access_note_ko": "신안의 주요 섬들은 연륙·연도교 확충으로 차량 및 군내버스 진입이 크게 편리해졌습니다. 퍼플섬은 압해도(압해대교)·암태도(천사대교)·팔금도·안좌도까지 연도교로 차량 이동 후 주차장에서 해상 보행목교(퍼플교)를 걸어 박지도·반월도로 입도합니다. 증도 역시 지도(지도대교)를 거쳐 증도대교로 연륙되어 여객선 없이 차량과 버스로 진입 가능합니다.",
+      "island_access_note_en": "Major Sinan islands are now linked by bridges, eliminating the need for ferries: drive across Aphaedaegyo and Cheonsadaegyo bridges to Anjwado Island and walk across the Purple Bridge pedestrian boardwalk to Bakjido and Banwoldo; Jeungdo Island is similarly connected via Jidodaegyo and Jeungdodaegyo bridges.",
+      "spots": [
+        {
+          "id": "SINAN_01",
+          "name_ko": "신안 퍼플섬 (반월도·박지도)",
+          "name_en": "Sinan Purple Island (Banwoldo & Bakjido)",
+          "summary_ko": "안좌도에서 해상 보행목교인 퍼플교로 연결된 반월도와 박지도 두 섬의 지붕과 다리, 산책로를 보라색으로 단장한 섬 관광지입니다. 갯벌과 바다가 맞닿은 해상 목교 위를 걸으며 신안 다도해의 고요한 풍경을 감상할 수 있습니다.",
+          "summary_en": "Connected to Anjwado Island by the Purple Bridge wooden sea walkway, the twin islands of Banwoldo and Bakjido are painted in vibrant purple hues surrounded by tidal mudflats.",
+          "key_experiences": [
+            {
+              "ko": "안좌도 두리선착장에서 보라색 해상 목교(퍼플교)를 걸어 박지도·반월도 건너기",
+              "en": "Walk across the wooden Purple Bridge over the tidal flats from Anjwado to Bakjido and Banwoldo."
+            },
+            {
+              "ko": "보라색 지붕 마을과 라벤더·아스타 꽃길 해안 산책로 둘러보기",
+              "en": "Explore the purple-roofed coastal villages and seasonal flower trails."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "신안 퍼플섬 입구 (안좌도 두리주차장·매표소)",
+              "label_en": "Sinan Purple Island Entrance (Anjwado Duri Wharf)",
+              "address_ko": "전라남도 신안군 안좌면 소곡두리길 257-35",
+              "address_en": "257-35 Sogokduri-gil, Anjwa-myeon, Sinan-gun, Jeollanam-do",
+              "map_query": "신안 퍼플섬"
+            }
+          ],
+          "access_car_ko": "[교량 접근] 목포에서 압해대교와 천사대교(암태도)를 건너 팔금도·안좌도까지 연도교로 차량 이동한 뒤 두리주차장에 주차하고, 보행 전용 목교(퍼플교)를 걸어 입도합니다.",
+          "access_car_en": "[Bridge Access] Drive from Mokpo across Aphaedaegyo and Cheonsadaegyo bridges through Amtaedo and Palgeumdo to Anjwado Island, park at Duri Parking Lot, and walk across the pedestrian Purple Bridge.",
+          "access_transit_ko": "[버스+보행 접근] 목포역·목포터미널 방면에서 암태·안좌 방면 군내버스(신안군 공영버스)를 이용해 안좌도 퍼플섬 입구 정류장에 하차한 뒤 도보로 다리를 건넙니다.",
+          "access_transit_en": "[Bus + Walk Access] Take a Sinan public rural bus bound for Amtae/Anjwa from Mokpo to the Purple Island entrance stop on Anjwado, then cross on foot.",
+          "safety_cautions_ko": "밀물과 썰물에 따라 퍼플교 아래 풍경이 갯벌에서 바다로 극적으로 바뀌며, 난간을 넘어 갯벌에 내려가는 행위는 금지됩니다. 해상 목교 위는 그늘이 없고 바닷바람이 강하므로 모자·선크림 또는 방풍 외투를 준비해야 합니다.",
+          "safety_cautions_en": "Tidal shifts transform the scenery beneath the bridge from mudflats to open water; climbing down onto the mudflats is strictly prohibited, and the exposed walkway has strong sun and sea winds.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "신안군 문화관광 퍼플섬",
+              "url": "https://tour.shinan.go.kr"
+            }
+          ]
+        },
+        {
+          "id": "SINAN_02",
+          "name_ko": "증도 태평염전 & 소금박물관",
+          "name_en": "Jeungdo Taepyeong Salt Farm & Salt Museum",
+          "summary_ko": "유네스코 생물권보전지역으로 지정된 증도에 자리한 한국 최대 규모의 단일 천일염전과 근대문화유산 소금박물관입니다. 바둑판처럼 펼쳐진 염전과 갯벌 생태를 함께 살펴볼 수 있습니다.",
+          "summary_en": "Situated on UNESCO Biosphere Reserve Jeungdo Island, Taepyeong Salt Farm is South Korea's largest single solar salt field, paired with a heritage stone Salt Museum.",
+          "key_experiences": [
+            {
+              "ko": "석조 소금창고를 개조한 소금박물관 관람 및 천일염 생산 과정 이해하기",
+              "en": "Tour the Salt Museum housed in a historic stone warehouse to learn traditional solar salt harvesting."
+            },
+            {
+              "ko": "염전 전망대와 인근 짱뚱어다리 갯벌 산책로 걷기",
+              "en": "View the grid of salt pans from the observatory and walk the nearby Jjangttungeo Mudflat Bridge."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "태평염전 / 소금박물관",
+              "label_en": "Taepyeong Salt Farm / Salt Museum",
+              "address_ko": "전라남도 신안군 증도면 지도증도로 1058 일대",
+              "address_en": "Around 1058 Jidojeungdo-ro, Jeungdo-myeon, Sinan-gun, Jeollanam-do",
+              "map_query": "증도 소금박물관"
+            }
+          ],
+          "access_car_ko": "[교량 접근] 무안군 해제반도에서 지도대교를 건너 지도를 지나 증도대교를 건너면 여객선 없이 증도 염전까지 차량으로 바로 진입합니다.",
+          "access_car_en": "[Bridge Access] Drive through Muan's Haeje Peninsula across Jidodaegyo and Jeungdodaegyo bridges directly onto Jeungdo Island without a ferry.",
+          "access_transit_ko": "[버스 접근] 무안 또는 지도 방면에서 증도행 농어촌버스(신안군 공영버스)를 타고 소금박물관·태평염전 정류장에 하차합니다.",
+          "access_transit_en": "[Bus Access] Take a Sinan public rural bus bound for Jeungdo from Muan or Jido and get off at the Salt Museum stop.",
+          "safety_cautions_ko": "염전 결정지와 함수 저장고는 미끄럽고 염도가 높으므로 작업 구역에 무단 출입하지 않아야 하며, 인근 짱뚱어다리 주변 갯벌 역시 밀물 시 수위가 빠르게 상승하므로 지정된 목교만 이용해야 합니다.",
+          "safety_cautions_en": "Do not enter working salt evaporation ponds; when visiting nearby mudflat boardwalks, stay on the bridge as incoming tides rise rapidly.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "신안군 문화관광 증도",
+              "url": "https://tour.shinan.go.kr"
+            },
+            {
+              "name": "태평염전 공식 홈페이지",
+              "url": "https://www.taepyungsalt.com"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "SA_FOOD_01",
+        "name_ko": "신안 짱뚱어탕",
+        "name_en": "Sinan Mudskipper Soup (Jjangttungeo-tang)",
+        "description_ko": "청정 신안 갯벌에 서식하는 짱뚱어를 푹 고아 우거지와 들깨가루, 된장을 넣고 끓여낸 구수하고 진한 갯벌 보양식입니다.",
+        "description_en": "A rich, earthy stew made from local mudflat skippers simmered with dried cabbage greens, perilla powder, and soybean paste."
+      }
+    },
+    {
+      "order": 8,
+      "region_id": "BUAN",
+      "region_name_ko": "부안군",
+      "region_name_en": "Buan",
+      "spots": [
+        {
+          "id": "BUAN_01",
+          "name_ko": "변산반도 채석강",
+          "name_en": "Chaeseokgang Cliffs (Byeonsanbando)",
+          "summary_ko": "변산반도 서쪽 끝 격포항 옆에 자리한 해안 절벽으로, 수만 권의 책을 쌓아 올린 듯한 퇴적암 층리와 해식동굴이 장관을 이룹니다. 서해의 붉은 노을과 맞물리는 해안 지질 명소입니다.",
+          "summary_en": "At the western tip of the Byeonsan Peninsula beside Gyeokpo Port, Chaeseokgang features dramatic layered sedimentary sea cliffs resembling stacked books and wave-carved sea caves.",
+          "key_experiences": [
+            {
+              "ko": "지정된 안전 탐방 구역에서 해안 절벽의 퇴적암 층리 관찰하기",
+              "en": "Observe the layered sedimentary cliffs from designated safe viewing areas."
+            },
+            {
+              "ko": "격포항 방파제와 해안 산책로에서 서해 낙조 감상하기",
+              "en": "Watch the West Sea sunset from Gyeokpo Port breakwater and the coastal path."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "부안 채석강 (격포항 입구)",
+              "label_en": "Buan Chaeseokgang Cliffs",
+              "address_ko": "전북특별자치도 부안군 변산면 변산해변로 1 일대",
+              "address_en": "Around 1 Byeonsanhaebyeon-ro, Byeonsan-myeon, Buan-gun, Jeonbuk",
+              "map_query": "부안 채석강"
+            }
+          ],
+          "access_car_ko": "서해안고속도로 부안IC에서 진출해 변산반도 해안도로(국도 30호선)를 따라 격포항·채석강 주차장으로 이동합니다.",
+          "access_car_en": "Exit Seohaean Expressway at Buan IC and follow National Route 30 along the peninsula coast to Gyeokpo Port / Chaeseokgang.",
+          "access_transit_ko": "부안시외버스터미널에서 격포 방면 농어촌버스를 타고 격포터미널(채석강 입구) 정류장에 하차합니다.",
+          "access_transit_en": "Take a local rural bus bound for Gyeokpo from Buan Intercity Bus Terminal and get off at Gyeokpo Terminal.",
+          "safety_cautions_ko": "해식동굴과 절벽 아래는 밀물로 고립될 위험이 있습니다. 물때와 현장 통제 여부를 확인하고 지정된 안전 구역만 이용하며 물이 차오르기 전에 충분히 여유를 두고 돌아오세요.",
+          "safety_cautions_en": "Incoming tides can trap visitors below cliffs and inside sea caves. Check tide tables and local closures, stay in designated safe areas, and return well before the tide rises.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "부안군 문화관광 채석강",
+              "url": "https://www.buan.go.kr/tour"
+            },
+            {
+              "name": "국립공원공단 변산반도국립공원",
+              "url": "https://www.knps.or.kr"
+            }
+          ]
+        },
+        {
+          "id": "BUAN_02",
+          "name_ko": "변산 내소사",
+          "name_en": "Naesosa Temple (Byeonsan)",
+          "summary_ko": "변산반도국립공원 능가산 자락에 자리한 천년 고찰로, 일주문에서 천왕문까지 약 600m 이어지는 전나무 숲길과 정교한 꽃살문으로 유명한 대웅보전이 돋보입니다.",
+          "summary_en": "Nestled beneath Neunggasan Mountain inside Byeonsanbando National Park, Naesosa Temple is celebrated for its tranquil 600-meter fir-tree avenue and intricately carved floral lattice doors.",
+          "key_experiences": [
+            {
+              "ko": "하늘을 향해 뻗은 내소사 전나무 숲길 산책하기",
+              "en": "Walk along the towering fir-tree forest avenue leading from the main gate."
+            },
+            {
+              "ko": "단청이 바랜 나뭇결의 미가 살아있는 대웅보전 꽃살문 감상하기",
+              "en": "Admire the famed wooden floral latticework doors of Daeungbojeon Hall."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "부안 내소사",
+              "label_en": "Buan Naesosa Temple",
+              "address_ko": "전북특별자치도 부안군 진서면 내소사로 191",
+              "address_en": "191 Naesosa-ro, Jinseo-myeon, Buan-gun, Jeonbuk",
+              "map_query": "부안 내소사"
+            }
+          ],
+          "access_car_ko": "서해안고속도로 줄포IC 또는 부안IC에서 진서면 곰소항 방면으로 이동해 내소사로 진입합니다.",
+          "access_car_en": "Exit Seohaean Expressway at Julpo IC or Buan IC toward Gomso Port in Jinseo-myeon and follow signs to Naesosa.",
+          "access_transit_ko": "부안시외버스터미널에서 내소사 방면 농어촌버스를 타고 내소사 입구 주차장 정류장에 하차합니다.",
+          "access_transit_en": "Take a local bus bound for Naesosa from Buan Intercity Bus Terminal to the temple entrance stop.",
+          "safety_cautions_ko": "전나무 숲길은 평탄하나 사찰 경내 돌계단은 경사가 있으므로 우천·동절기 미끄럼에 주의해야 합니다.",
+          "safety_cautions_en": "While the fir avenue is flat, stone stairs inside the temple courtyard can be slippery when wet or frosty.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "내소사 공식 홈페이지",
+              "url": "http://www.naesosa.kr"
+            },
+            {
+              "name": "부안군 문화관광",
+              "url": "https://www.buan.go.kr/tour"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "BA_FOOD_01",
+        "name_ko": "부안 백합죽",
+        "name_en": "Buan Hard Clam Porridge (Baekhap-juk)",
+        "description_ko": "부안 청정 갯벌에서 자란 백합 조개 육수에 쌀을 넣고 부드럽게 끓여내 바다의 감칠맛이 은은하게 배어나는 향토 보양식입니다.",
+        "description_en": "A delicate rice porridge simmered in rich clam broth made with prized hard clams from Buan's tidal flats."
+      }
+    },
+    {
+      "order": 9,
+      "region_id": "GUNSAN",
+      "region_name_ko": "군산시",
+      "region_name_en": "Gunsan",
+      "island_access_note_ko": "고군산군도의 주요 섬(신시도·무녀도·선유도·장자도)은 새만금방조제에서 이어지는 고군산연결도로(신시도~무녀도~선유도~장자도 교량)로 완전 연륙되어 있어 여객선 없이 차량과 시내버스로 직접 진입할 수 있습니다.",
+      "island_access_note_en": "The main islands of the Gogunsan Archipelago (Sinsido, Munyeodo, Seonyudo, Jangjado) are connected to the Saemangeum Seawall via bridges, allowing direct access by car or city bus without a ferry.",
+      "spots": [
+        {
+          "id": "GUNSAN_01",
+          "name_ko": "고군산군도 선유도",
+          "name_en": "Seonyudo Island (Gogunsan Archipelago)",
+          "summary_ko": "신선이 놀았다 할 만큼 빼어난 섬 풍경을 지닌 고군산군도의 중심 섬으로, 고운 백사장 명사십리와 망주봉, 구불구불한 해안 탐방로가 어우러져 있습니다. 새만금방조제와 연도교를 건너 육로로 바로 닿을 수 있는 섬 여행지입니다.",
+          "summary_en": "The centerpiece of the Gogunsan Archipelago, Seonyudo Island pairs the curved Myeongsasimni sandy beach with rocky Mangjubong Peak and coastal trails—all reachable directly by road via the Saemangeum Seawall.",
+          "key_experiences": [
+            {
+              "ko": "선유도 명사십리 해변과 장자교 스카이워크 해안 산책로 걷기",
+              "en": "Walk along Myeongsasimni Beach and across the pedestrian Jangjagyo Skywalk bridge."
+            },
+            {
+              "ko": "고군산연결도로를 따라 신시도·무녀도·선유도·장자도 섬 드라이브하기",
+              "en": "Drive or ride the island bus route linking Sinsido, Munyeodo, Seonyudo, and Jangjado."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "고군산군도 선유도 (고군산관광탐방지원센터 일대)",
+              "label_en": "Seonyudo Island (Gogunsan Visitor Center)",
+              "address_ko": "전북특별자치도 군산시 옥도면 선유북길 127",
+              "address_en": "127 Seonyubuk-gil, Okdo-myeon, Gunsan-si, Jeonbuk",
+              "map_query": "군산 선유도"
+            }
+          ],
+          "access_car_ko": "[교량 접근] 새만금방조제 중간 지점에서 고군산연결도로(신시도·무녀도·선유도 방면 교량)로 진입해 여객선 없이 선유도 공영주차장까지 차량으로 이동합니다.",
+          "access_car_en": "[Bridge Access] Turn off the midpoint of the Saemangeum Seawall onto the Gogunsan Connecting Road bridges through Sinsido and Munyeodo directly to Seonyudo.",
+          "access_transit_ko": "[버스 접근] 군산시외버스터미널 또는 군산 도심 주요 정류장에서 고군산군도(선유도·장자도) 방면 직행·시내버스를 타고 선유도 정류장에 하차합니다.",
+          "access_transit_en": "[Bus Access] Take a city bus bound for Gogunsan Archipelago (Seonyudo/Jangjado) from Gunsan Intercity Bus Terminal directly to Seonyudo.",
+          "safety_cautions_ko": "주말·성수기에는 섬 내 진입 도로가 혼잡해 주차가 제한될 수 있으며, 해안 절벽 데크와 망주봉 등산로는 바람이 강하므로 안전 난간을 준수하고 갯벌 무단 진입을 피해야 합니다.",
+          "safety_cautions_en": "Island roads and parking fill quickly on weekends; follow coastal boardwalk railings in strong winds and avoid stepping onto tidal mudflats.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "군산시 문화관광 선유도",
+              "url": "https://www.gunsan.go.kr/tour/m2201"
+            }
+          ]
+        },
+        {
+          "id": "GUNSAN_02",
+          "name_ko": "군산 시간여행마을 (근대역사박물관 일대)",
+          "name_en": "Gunsan Time Travel Village (Modern History District)",
+          "summary_ko": "근대 항구 도시의 역사가 남아 있는 군산 월명동·장미동 일대의 도보 여행 구역으로, 군산근대역사박물관, 구 군산세관 본관, 동국사, 신흥동 일본식 가옥 등이 도보권에 모여 있습니다.",
+          "summary_en": "Centered around Wolmyeong-dong and Jangmi-dong near the old port, this walkable district preserves early 20th-century customs houses, wooden residences, and the Gunsan Modern History Museum.",
+          "key_experiences": [
+            {
+              "ko": "군산근대역사박물관과 구 군산세관 본관 붉은 벽돌 건축물 관람하기",
+              "en": "Explore the Gunsan Modern History Museum and the adjacent red-brick Former Gunsan Customs House."
+            },
+            {
+              "ko": "월명동 골목을 걸으며 근대 건축물과 로컬 베이커리·카페 둘러보기",
+              "en": "Stroll the heritage lanes of Wolmyeong-dong lined with historic buildings and local bakeries."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "군산근대역사박물관 (시간여행마을 중심)",
+              "label_en": "Gunsan Modern History Museum",
+              "address_ko": "전북특별자치도 군산시 해망로 240",
+              "address_en": "240 Haemang-ro, Gunsan-si, Jeonbuk",
+              "map_query": "군산근대역사박물관"
+            }
+          ],
+          "access_car_ko": "서해안고속도로 군산IC에서 진출해 내항·해망로 방면으로 이동한 뒤 근대역사박물관 인근 공영주차장을 이용합니다.",
+          "access_car_en": "Exit Seohaean Expressway at Gunsan IC and head toward the inner harbor / Haemang-ro to park near the Modern History Museum.",
+          "access_transit_ko": "군산시외버스터미널 또는 장항선 군산역에서 시간여행마을(근대역사박물관·진포해양테마공원) 방면 시내버스나 택시로 이동합니다.",
+          "access_transit_en": "Take a local bus or short taxi ride from Gunsan Intercity Bus Terminal or Gunsan Train Station to the Modern History Museum.",
+          "safety_cautions_ko": "근대 건축물 내부 관람 시 문화유산 보호를 위해 촬영 및 출입 제한 구역을 준수해야 하며, 일부 시설은 월요일 정기 휴관일을 확인해야 합니다.",
+          "safety_cautions_en": "Respect preservation rules inside historic wooden buildings and check Monday closing schedules for indoor museum halls.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "군산시 문화관광 시간여행마을",
+              "url": "https://www.gunsan.go.kr/tour/m2219"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "GS_FOOD_01",
+        "name_ko": "군산 해물짬뽕",
+        "name_en": "Gunsan Seafood Spicy Noodle Soup (Haemul Jjamppong)",
+        "description_ko": "서해에서 잡은 오징어·조개·새우 등 신선한 해산물을 듬뿍 넣고 불향을 살려 볶아낸 군산 대표 면 요리입니다.",
+        "description_en": "Wok-seared noodles loaded with fresh West Sea squid, clams, and shrimp in a rich, smoky chili broth."
+      }
+    },
+    {
+      "order": 10,
+      "region_id": "TAEAN",
+      "region_name_ko": "태안군",
+      "region_name_en": "Taean",
+      "island_access_note_ko": "꽃지해수욕장이 위치한 안면도는 안면대교(연륙교)와 원산안면대교(보령 해저터널 연결)를 통해 육지와 연결되어 있어 여객선 없이 차량과 시외·농어촌버스로 접근할 수 있습니다.",
+      "island_access_note_en": "Anmyeondo Island (home to Kkotji Beach) is linked to the mainland via Anmyeondaegyo Bridge and Wonsan-Anmyeondaegyo Bridge, allowing direct car and bus access without a ferry.",
+      "spots": [
+        {
+          "id": "TAEAN_01",
+          "name_ko": "안면도 꽃지해수욕장 (할미·할아비바위)",
+          "name_en": "Anmyeondo Kkotji Beach (Halmi & Harabi Rocks)",
+          "summary_ko": "넓은 백사장 너머로 나란히 서 있는 두 바위섬 '할미·할아비바위' 사이로 해가 저무는 서해 3대 낙조 명소입니다. 썰물 때는 바위 앞까지 모래갯벌이 열리고 밀물 때는 바다 위 섬으로 변하는 다채로운 해안 풍경을 보여줍니다.",
+          "summary_en": "Renowned for sunsets framing the twin sea stacks of Halmi and Harabi Rocks, Kkotji Beach shifts from an expansive sandy tidal flat at low tide to a coastal seascape at high tide.",
+          "key_experiences": [
+            {
+              "ko": "일몰 시간대 할미·할아비바위 사이로 떨어지는 서해 낙조 감상하기",
+              "en": "Watch the West Sea sunset dip between the twin silhouettes of Halmi and Harabi Rocks."
+            },
+            {
+              "ko": "완만한 백사장과 인접한 해안 산책로를 따라 저녁 바닷바람 맞으며 걷기",
+              "en": "Stroll along the broad sandy shoreline and coastal promenade."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "꽃지해수욕장 (할미·할아비바위)",
+              "label_en": "Kkotji Beach (Halmi & Harabi Rocks)",
+              "address_ko": "충청남도 태안군 안면읍 승언리 339-285 일대",
+              "address_en": "Around 339-285 Seungeon-ri, Anmyeon-eup, Taean-gun, Chungcheongnam-do",
+              "map_query": "안면도 꽃지해수욕장"
+            }
+          ],
+          "access_car_ko": "[교량 접근] 서해안고속도로 홍성IC·서산IC에서 태안 방면으로 진입해 안면대교를 건너 안면읍 꽃지해안로로 이동하거나, 보령 해저터널과 원산안면대교를 건너 남쪽에서 북상해 진입합니다.",
+          "access_car_en": "[Bridge Access] Enter from the north via Hongseong or Seosan IC across Anmyeondaegyo Bridge, or from the south via the Boryeong Undersea Tunnel and Wonsan-Anmyeondaegyo Bridge.",
+          "access_transit_ko": "[버스 접근] 태안공영버스터미널 또는 안면시외버스터미널에서 꽃지·방포 방면 농어촌버스를 타고 꽃지해수욕장 정류장에 하차합니다.",
+          "access_transit_en": "[Bus Access] Take a local rural bus bound for Kkotji/Bangpo from Taean Bus Terminal or Anmyeon Bus Terminal.",
+          "safety_cautions_ko": "밀물로 고립될 수 있으므로 바위섬 방향 갯벌 진입을 피하고 안전한 해변에서 감상하세요. 물때와 현장 통제 안내를 확인하세요.",
+          "safety_cautions_en": "Avoid walking onto the tidal flats toward the rocks, where incoming tides can strand visitors. View them from the safe beach and check tides and local restrictions.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "태안군 문화관광 꽃지해수욕장",
+              "url": "https://www.taean.go.kr/tour.do"
+            },
+            {
+              "name": "국가유산청 국가유산포털",
+              "url": "https://www.heritage.go.kr"
+            }
+          ]
+        },
+        {
+          "id": "TAEAN_02",
+          "name_ko": "태안 신두리 해안사구",
+          "name_en": "Taean Sinduri Coastal Sand Dune",
+          "summary_ko": "빙하기 이후 북서계절풍에 의해 바닷모래가 육지로 운반·퇴적되어 형성된 대한민국 최대 규모의 해안사구(천연기념물 제431호)입니다. 사막을 연상시키는 모래 언덕과 희귀 사구 식생이 보존되어 있습니다.",
+          "summary_en": "Designated as Natural Monument No. 431, Sinduri is South Korea's largest coastal sand dune system, sculpted over millennia by winter northwest winds into desert-like sand ridges.",
+          "key_experiences": [
+            {
+              "ko": "해안사구 보호를 위해 설치된 나무 데크 탐방로를 따라 모래 언덕 조망하기",
+              "en": "Follow the elevated wooden boardwalks winding across the protected sand dunes."
+            },
+            {
+              "ko": "입구의 신두리 사구센터에서 해안사구 형성 과정과 생태 전시 관람하기",
+              "en": "Visit the Sinduri Dune Center at the entrance to learn about coastal dune ecology."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "태안 신두리 해안사구 / 신두리 사구센터",
+              "label_en": "Taean Sinduri Coastal Sand Dune & Dune Center",
+              "address_ko": "충청남도 태안군 원북면 신두해변길 201-54",
+              "address_en": "201-54 Sinduhaebyeon-gil, Wonbuk-myeon, Taean-gun, Chungcheongnam-do",
+              "map_query": "태안 신두리 해안사구"
+            }
+          ],
+          "access_car_ko": "서해안고속도로 서산IC에서 태안읍을 거쳐 원북면 신두리 방면 지방도를 따라 신두리 사구센터 주차장으로 이동합니다.",
+          "access_car_en": "Exit Seohaean Expressway at Seosan IC, pass through Taean-eup, and follow provincial roads to the Sinduri Dune Center parking lot in Wonbuk-myeon.",
+          "access_transit_ko": "태안공영버스터미널에서 원북·신두리 방면 농어촌버스를 타고 신두리 해안사구 입구 정류장에 하차합니다.",
+          "access_transit_en": "Take a local rural bus bound for Wonbuk/Sinduri from Taean Public Bus Terminal to the dune entrance stop.",
+          "safety_cautions_ko": "천연기념물 보호구역이므로 지정된 나무 데크 탐방로를 벗어나 모래 언덕에 직접 발을 딛는 행위는 엄격히 금지됩니다. 겨울철 북서풍이 매우 강하므로 방풍 외투와 선글라스·마스크를 준비하는 것이 좋습니다.",
+          "safety_cautions_en": "Stepping off the wooden boardwalk onto the protected sand dunes is strictly prohibited; bring windproof layers and eye protection against strong northwest coastal winds.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "태안군 문화관광 신두리 해안사구",
+              "url": "https://www.taean.go.kr/tour.do"
+            },
+            {
+              "name": "국가유산청 국가유산포털",
+              "url": "https://www.heritage.go.kr"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "TA_FOOD_01",
+        "name_ko": "태안 게국지",
+        "name_en": "Taean Crab & Kimchi Stew (Gegukji)",
+        "description_ko": "서해에서 잡은 꽃게와 게장 국물에 묵은지 김치와 배추를 넣고 얼큰하고 시원하게 끓여낸 태안·충남 해안의 대표 향토 찌개입니다.",
+        "description_en": "A rich, tangy local stew simmered with West Sea blue crabs, fermented aged kimchi, and crab brine."
+      }
+    }
+  ],
+  "review_date": "2026-12-08",
+  "review_note": "Editorial structure approved; individual addresses, transit, operating conditions and source links not fully verified. Hide unverified fields until confirmed. No blanket verification."
+}

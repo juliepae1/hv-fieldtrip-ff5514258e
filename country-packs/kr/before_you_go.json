@@ -1,0 +1,65 @@
+{
+  "project_version": "2.1.0-mvp",
+  "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+  "module_id": "BEFORE_YOU_GO",
+  "route": "/kr/before-you-go",
+  "offline_status": {
+    "offline_required": true,
+    "offline_implemented": false,
+    "offline_tested": false
+  },
+  "entry_items": [
+    {
+      "item_id": "BYG_01",
+      "title_en": "K-ETA Eligibility Check",
+      "title_ko": "K-ETA (전자여행허가) 대상 여부 확인",
+      "condition_variables": [
+        "nationality",
+        "passport_type",
+        "visa_or_residence_status",
+        "arrival_date"
+      ],
+      "rule_summary": "Required for visa-free eligible nationalities unless exempt by temporary policy or holding a valid Korean visa / ARC. Always verify on the official portal by nationality and arrival date.",
+      "service_ids": [
+        "KR_VISA_KETA"
+      ],
+      "show_card_ids": [
+        "SC_01"
+      ]
+    },
+    {
+      "item_id": "BYG_02",
+      "title_en": "e-Arrival Card / Entry Declaration",
+      "title_ko": "전자입국신고서 (또는 기내 종이 입국신고서)",
+      "condition_variables": [
+        "nationality",
+        "passport_type",
+        "visa_or_residence_status",
+        "arrival_date"
+      ],
+      "rule_summary": "Required for foreign entrants who do not hold valid K-ETA or Korean ARC, subject to nationality and entry qualification.",
+      "service_ids": [
+        "KR_ENTRY_ARRIVAL_CARD"
+      ],
+      "show_card_ids": [
+        "SC_01"
+      ]
+    },
+    {
+      "item_id": "BYG_03",
+      "title_en": "Backup Phone & Paper Safety Preparation",
+      "title_ko": "예비 휴대전화 및 종이 비상 연락처 준비",
+      "condition_variables": [],
+      "rule_summary": "Strongly recommended (optional to use app): prepare a charged backup phone, paper copy of Korean accommodation address, and emergency contacts (112, 119, 1330).",
+      "service_ids": [
+        "KR_SOS_112",
+        "KR_SOS_119",
+        "KR_HELP_1330"
+      ],
+      "show_card_ids": [
+        "SC_02",
+        "SC_05"
+      ]
+    }
+  ]
+}

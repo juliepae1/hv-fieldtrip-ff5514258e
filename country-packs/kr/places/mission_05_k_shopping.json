@@ -1,0 +1,756 @@
+{
+  "file_name": "MISSION_05_REVISED.json",
+  "pack_id": "MISSION_05_K_SHOPPING",
+  "title": "SHOP LIKE A LOCAL IN KOREA",
+  "version": "1.1.0",
+  "updated_at": "2026-12-08T09:20:00+09:00",
+  "owner": "HELLO VOYAGER GLOBAL (JULIE & ROMI)",
+  "researcher": "GEMINI",
+  "workflow_gate": "PENDING_ROMI_3_STAGE_REVIEW_DO_NOT_DEPLOY_TO_CLO",
+  "summary_counts": {
+    "new_places_count": 11,
+    "linked_existing_places_count": 1,
+    "total_exposed_places_count": 12,
+    "places_per_category": 2
+  },
+  "technical_spec": {
+    "max_images_per_place": 1,
+    "recommended_resolution": "640x400",
+    "target_format": "WebP",
+    "max_file_size_kb": 60,
+    "copyright_policy": "STRICT_VERIFIED_ONLY_NO_UNVERIFIED_DOWNLOAD_OR_USE"
+  },
+  "tax_refund_guide": {
+    "title_ko": "외국인 여행객 세금 환급 및 면세 쇼핑 공통 안내",
+    "title_en": "Tax Refund & Duty-Free Shopping Guide for Visitors",
+    "disclaimer_ko": "매장별 세금 환급 가맹 여부와 즉시 환급 운영 정책은 지점 상황에 따라 달라질 수 있으므로 결제 전 매장 내 Tax-Free 표지판과 여권 처리를 반드시 확인하시기 바랍니다.",
+    "disclaimer_en": "Tax-refund participation and immediate deduction policies vary by individual store; always confirm Tax-Free signage and present your physical passport before paying.",
+    "three_shopping_types": {
+      "standard_post_tax_refund": {
+        "name_ko": "1. 일반 사후면세 환급 (Standard Post-Tax Refund)",
+        "name_en": "1. Standard Post-Tax Refund",
+        "description_ko": "Tax-Free 표기 일반 매장에서 부가가치세(VAT)가 포함된 금액으로 결제한 뒤 환급 전표(Tax Refund Slip)를 발급받아, 출국 전 공항 또는 시내 환급 창구·키오스크에서 세관 반출 확인 후 세금을 돌려받는 방식입니다.",
+        "description_en": "Pay the VAT-inclusive price at a registered Tax-Free store and receive a refund slip, then claim your tax refund at downtown kiosks or airport refund desks after customs validation before departure."
+      },
+      "immediate_in_store_tax_refund": {
+        "name_ko": "2. 매장 즉시 환급 (Immediate In-Store Tax Refund)",
+        "name_en": "2. Immediate In-Store Tax Refund",
+        "description_ko": "즉시 환급 시스템을 갖춘 가맹점에서 결제 시 실물 여권을 제시하면 별도의 공항 환급 절차 없이 현장에서 부가가치세가 차감된 금액으로 바로 결제하는 방식입니다.",
+        "description_en": "Present your physical passport at checkout at participating stores equipped with immediate refund terminals to have VAT deducted on the spot without visiting an airport refund desk."
+      },
+      "bonded_duty_free_shop": {
+        "name_ko": "3. 보세면세점 (Bonded Duty-Free Shop)",
+        "name_en": "3. Bonded Duty-Free Shop",
+        "description_ko": "출국 예정자를 대상으로 관세와 부가가치세가 면제된 가격으로 판매하는 허가 면세점입니다. 여권과 출국 항공편 정보가 필요하며, 시내 면세점에서 구매한 수입품 등은 출국 당일 공항 인도장에서 수령하는 조건이 적용될 수 있습니다(국산품 현장 인도 여부 등 세부 조건은 브랜드·매장별 상이).",
+        "description_en": "Licensed duty-free retailers selling goods free of customs duties and VAT to departing travelers. Passport and flight details are required, and imported items bought at downtown branches are generally collected at airport pick-up desks on departure day (on-site handover rules for domestic goods vary by brand and store)."
+      }
+    },
+    "eligibility_and_limits": {
+      "minimum_purchase_ko": "단일 영수증 기준 15,000원 이상 구매 시 적용",
+      "minimum_purchase_en": "Minimum single-receipt purchase of KRW 15,000",
+      "immediate_refund_cap_ko": "매장 즉시 환급 한도: 1회 거래 100만 원 미만, 동일 방한 기간 총 누적 500만 원 이하 (한도 초과 시 일반 사후면세 환급 절차 이용)",
+      "immediate_refund_cap_en": "Immediate in-store refund cap: Under KRW 1,000,000 per transaction and up to KRW 5,000,000 total per trip (use standard post-tax refund procedures above this limit)",
+      "required_document_ko": "실물 원본 여권 필수 (여권 사본 및 스마트폰 사진 불가)",
+      "required_document_en": "Physical original passport required (photocopies or phone images not accepted)",
+      "eligible_visitors_ko": "① 한국 내 6개월 미만 체류 외국인 ② 해외 거주 한국인(해외 영주권자 또는 2년 이상 해외 거주 대한민국 국적자로서 한국 내 3개월 미만 체류자)",
+      "eligible_visitors_en": "(1) Non-Korean visitors staying in South Korea for less than 6 months; (2) Overseas Koreans holding permanent residency abroad or residing overseas for 2+ years who are staying in Korea for less than 3 months",
+      "departure_deadline_ko": "물품 구매일로부터 3개월 이내에 미개봉·미사용 상태로 해외로 반출해야 함",
+      "departure_deadline_en": "Purchased goods must be taken out of Korea unopened and unused within 3 months of the purchase date",
+      "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140736",
+      "checked_date": "2026-12-08"
+    }
+  },
+  "linked_existing_places": [
+    {
+      "linked_id": "SEOUL_EYE_03",
+      "category": "K_DEPARTMENT_STORE",
+      "name_ko": "더현대 서울",
+      "name_en": "The Hyundai Seoul",
+      "link_note_ko": "기존 Mission 01(SEOUL_EYE_03) 등록 데이터를 중복 생성 없이 K-DEPARTMENT STORE 카테고리에 직접 연결함.",
+      "link_note_en": "Directly linked from existing Mission 01 record (SEOUL_EYE_03) under K-DEPARTMENT STORE without duplicating data."
+    }
+  ],
+  "places": [
+    {
+      "id": "SHOP_KR_01",
+      "category": "K_BEAUTY",
+      "name_ko": "올리브영 명동 타운",
+      "name_en": "Olive Young Myeongdong Town",
+      "app_display": {
+        "intro_ko": "스킨케어부터 메이크업, 뷰티 소품까지 폭넓은 K-뷰티 브랜드를 한 공간에 모은 명동 중심가의 대형 플래그십 매장입니다. 다국어 상품 안내와 외국인 전용 결제·환급 편의를 갖추어 한국 화장품을 한눈에 비교하기 좋습니다.",
+        "intro_en": "Located in central Myeongdong, this two-story flagship brings together a wide range of Korean skincare, makeup, and beauty accessories. Multilingual signage and visitor-friendly checkout counters make comparing K-beauty products straightforward.",
+        "recommended_items_ko": [
+          "시트 마스크팩 및 수분·진정 케어 제품",
+          "선크림·선스틱 및 쿠션 파운데이션",
+          "트러블 케어 패치 및 립 틴트"
+        ],
+        "recommended_items_en": [
+          "Sheet masks and hydrating skincare essentials",
+          "Sunscreens, sun sticks, and cushion foundations",
+          "Blemish care patches and lip tints"
+        ]
+      },
+      "location_and_transit": {
+        "road_address_ko": "서울특별시 중구 명동길 53, 1~2층",
+        "road_address_en": "1F–2F, 53 Myeongdong-gil, Jung-gu, Seoul",
+        "nearest_subway_ko": "지하철 4호선 명동역 8번 출구 / 2호선 을지로입구역 5번 출구 도보권",
+        "nearest_subway_en": "Walkable from Myeongdong Station (Line 4, Exit 8) and Euljiro 1-ga Station (Line 2, Exit 5)",
+        "coordinates": {
+          "lat": 37.5635,
+          "lng": 126.9850
+        },
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/올리브영명동타운",
+          "google": "https://maps.google.com/?q=37.5635,126.9850",
+          "kakao": "https://map.kakao.com/link/map/올리브영명동타운,37.5635,126.9850"
+        }
+      },
+      "practical_info": {
+        "operating_status": "PENDING",
+        "official_url": "https://myeongdongtown.oliveyoung.com/",
+        "official_url_status": "BRANCH_DEDICATED_URL_VERIFIED",
+        "foreign_card_payment": "Accepted (Visa, Mastercard, AMEX, JCB, UnionPay)",
+        "tax_refund_type": "IMMEDIATE_AND_STANDARD_TAX_REFUND_SUPPORTED",
+        "tax_refund_note_ko": "사후면세 및 매장 즉시 환급 지원 매장 (실물 여권 필수, 세부 조건은 공통 세금 환급 안내 참조)",
+        "tax_refund_note_en": "Supports immediate in-store and standard post-tax refunds with physical passport (see common Tax Refund Guide)"
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "visit_reason_and_evidence": "CJ Olive Young Myeongdong Town operates a dedicated global tourist flagship portal with multilingual floor guides and tax-refund checkout facilities.",
+        "verified_sources": [
+          {
+            "url": "https://myeongdongtown.oliveyoung.com/",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Current daily operating status/hours verification",
+          "Commercial photo license verification"
+        ]
+      }
+    },
+    {
+      "id": "SHOP_KR_02",
+      "category": "K_BEAUTY",
+      "name_ko": "올리브영N 성수",
+      "name_en": "Olive Young N Seongsu",
+      "app_display": {
+        "intro_ko": "성수동에 문을 연 다층 규모의 체험형 뷰티 플래그십 매장으로, 큐레이션된 스킨케어와 향수, 웰니스 공간을 갖추고 있습니다. 새로운 한국 뷰티 브랜드와 팝업 전시를 직접 체험하며 쇼핑할 수 있습니다.",
+        "intro_en": "Set in Seongsu-dong, this multi-floor experiential beauty flagship features curated skincare, fragrance, and wellness zones. Visitors can test emerging Korean beauty brands and explore seasonal pop-ups.",
+        "recommended_items_ko": [
+          "큐레이션 인디 스킨케어 및 뷰티 소품",
+          "한국 향수 및 바디·헤어 케어 제품",
+          "웰니스·이너뷰티 제품"
+        ],
+        "recommended_items_en": [
+          "Curated indie skincare and beauty accessories",
+          "Korean fragrances and body/hair care items",
+          "Wellness and inner-beauty supplements"
+        ]
+      },
+      "location_and_transit": {
+        "road_address_ko": "서울특별시 성동구 연무장7길 13 (층수 안내 PENDING)",
+        "road_address_en": "13 Yeonmujang 7-gil, Seongdong-gu, Seoul (Floor details PENDING)",
+        "nearest_subway_ko": "지하철 2호선 성수역 4번 출구 인근",
+        "nearest_subway_en": "Near Seongsu Station (Line 2, Exit 4)",
+        "coordinates": {
+          "lat": 37.5436,
+          "lng": 127.0558
+        },
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/올리브영N성수",
+          "google": "https://maps.google.com/?q=37.5436,127.0558",
+          "kakao": "https://map.kakao.com/link/map/올리브영N성수,37.5436,127.0558"
+        }
+      },
+      "practical_info": {
+        "operating_status": "PENDING",
+        "official_url": "https://www.oliveyoung.co.kr",
+        "official_url_status": "BRAND_MAIN_ONLY_STORE_PAGE_PENDING",
+        "foreign_card_payment": "Accepted (International credit cards supported)",
+        "tax_refund_type": "TAX_REFUND_REGISTERED_VERIFY_IMMEDIATE_AT_STORE",
+        "tax_refund_note_ko": "한국관광공사 안내 사후면세점 등록 매장 (매장 내 즉시 환급 단말기 운영 여부는 결제 전 현장 확인 필요)",
+        "tax_refund_note_en": "Listed as a registered Tax-Free shop on VisitKorea (confirm on-site whether immediate in-store deduction or airport slip applies)"
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "visit_reason_and_evidence": "Listed on Korea Tourism Organization's VisitKorea directory as a registered Tax Refund beauty flagship in Seongsu-dong.",
+        "verified_sources": [
+          {
+            "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=148541",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Exact building floor count and active operating hours",
+          "Dedicated branch URL and commercial photo license"
+        ]
+      }
+    },
+    {
+      "id": "SHOP_KR_03",
+      "category": "K_LIFESTYLE",
+      "name_ko": "다이소 명동역점",
+      "name_en": "Daiso Myeongdong Station Branch",
+      "app_display": {
+        "intro_ko": "명동역 바로 앞에 위치한 12층 규모의 균일가 생활용품 매장으로, 층별로 문구, 스낵, 여행용품, 기초 뷰티 소품이 정돈되어 있습니다. 합리적인 가격대로 한국 과자와 실용적인 기념품을 고르기에 편리합니다.",
+        "intro_en": "Located directly outside Myeongdong Station across 12 floors, this fixed-price lifestyle store organizes stationery, snacks, travel essentials, and budget beauty items by floor. It is a practical stop for affordable Korean snacks and souvenirs.",
+        "recommended_items_ko": [
+          "소포장 한국 전통 과자 및 스낵류",
+          "가성비 기초 화장품 및 메이크업 소품",
+          "한글·전통 문양 테마 문구 및 여행용 파우치"
+        ],
+        "recommended_items_en": [
+          "Individually packed Korean snacks and traditional sweets",
+          "Budget skincare items and makeup applicators",
+          "Hangeul-themed stationery and travel pouches"
+        ]
+      },
+      "location_and_transit": {
+        "road_address_ko": "서울특별시 중구 퇴계로 134-1, 1~12층",
+        "road_address_en": "1F–12F, 134-1 Toegye-ro, Jung-gu, Seoul",
+        "nearest_subway_ko": "지하철 4호선 명동역 1번 출구 바로 앞",
+        "nearest_subway_en": "Directly outside Myeongdong Station (Line 4, Exit 1)",
+        "coordinates": {
+          "lat": 37.5608,
+          "lng": 126.9859
+        },
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/다이소명동역점",
+          "google": "https://maps.google.com/?q=37.5608,126.9859",
+          "kakao": "https://map.kakao.com/link/map/다이소명동역점,37.5608,126.9859"
+        }
+      },
+      "practical_info": {
+        "operating_status": "PENDING",
+        "official_url": "https://www.daiso.co.kr",
+        "official_url_status": "BRAND_MAIN_ONLY_STORE_PAGE_PENDING",
+        "foreign_card_payment": "Accepted (Self-checkout kiosks accept international credit cards)",
+        "tax_refund_type": "PENDING_VERIFY_AT_STORE",
+        "tax_refund_note_ko": "지점별 사후면세 환급 전표 발급 및 즉시 환급 지원 여부 미확정 (결제 전 계산대 확인 필요)",
+        "tax_refund_note_en": "Branch-level Tax-Refund slip or immediate deduction availability is unconfirmed (check at counter before paying)"
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "visit_reason_and_evidence": "Multi-floor vertical Daiso store at Myeongdong Station Exit 1 frequented by international visitors for fixed-price snacks, stationery, and budget cosmetics.",
+        "verified_sources": [
+          {
+            "url": "https://www.daiso.co.kr",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Current branch operating status and hours",
+          "Confirmed Tax-Refund participation at Myeongdong Station branch",
+          "Commercial photo license verification"
+        ]
+      }
+    },
+    {
+      "id": "SHOP_KR_04",
+      "category": "K_LIFESTYLE",
+      "name_ko": "교보문고 광화문점",
+      "name_en": "Kyobo Book Centre Gwanghwamun",
+      "app_display": {
+        "intro_ko": "광화문역과 지하로 연결된 대형 서점이자 디자인 문구·음반 공간(핫트랙스)이 결합된 문화 쇼핑 공간입니다. 한국 문학 영문 번역서와 세련된 한국 디자인 문구, 공식 음반을 차분한 분위기에서 둘러볼 수 있습니다.",
+        "intro_en": "Connected underground to Gwanghwamun Station, this flagship bookstore and Hottracks design gallery offers English-translated Korean literature, design stationery, and music albums in a calm indoor environment.",
+        "recommended_items_ko": [
+          "한국 소설·에세이 영문 번역서 및 한국 문화 도서",
+          "한국 디자인 문구류(다이어리, 엽서, 책갈피) 및 아트 소품",
+          "K-POP 및 한국 드라마 OST 공식 음반"
+        ],
+        "recommended_items_en": [
+          "English translations of Korean fiction, essays, and cultural books",
+          "Korean design stationery (planners, postcards, bookmarks) and giftware",
+          "Official K-pop and Korean drama OST albums"
+        ]
+      },
+      "location_and_transit": {
+        "road_address_ko": "서울특별시 종로구 종로 1, 교보생명빌딩 지하 1층",
+        "road_address_en": "B1, Kyobo Life Building, 1 Jong-ro, Jongno-gu, Seoul",
+        "nearest_subway_ko": "지하철 5호선 광화문역 지하 연결통로 (출구 번호 세부 안내 PENDING)",
+        "nearest_subway_en": "Gwanghwamun Station (Line 5, direct underground concourse — exit number details PENDING)",
+        "coordinates": {
+          "lat": 37.5709,
+          "lng": 126.9779
+        },
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/교보문고광화문점",
+          "google": "https://maps.google.com/?q=37.5709,126.9779",
+          "kakao": "https://map.kakao.com/link/map/교보문고광화문점,37.5709,126.9779"
+        }
+      },
+      "practical_info": {
+        "operating_status": "PENDING",
+        "official_url": "https://www.kyobobook.co.kr",
+        "official_url_status": "BRAND_MAIN_ONLY_STORE_PAGE_PENDING",
+        "foreign_card_payment": "Accepted (Visa, Mastercard, AMEX, JCB supported)",
+        "tax_refund_type": "BOOKS_VAT_EXEMPT_HOTTRACKS_PENDING",
+        "tax_refund_note_ko": "도서는 한국 세법상 부가가치세 면세 품목으로 환급 대상이 아니며, 핫트랙스 문구·잡화·음반의 사후면세 환급 적용 여부는 매장 확인 필요 (PENDING)",
+        "tax_refund_note_en": "Books are VAT-exempt in Korea and ineligible for tax refunds; Tax-Refund availability on taxable Hottracks stationery and albums requires on-site confirmation (PENDING)"
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "visit_reason_and_evidence": "Major cultural landmark in central Jongno frequented by international travelers seeking translated Korean literature and Korean design stationery.",
+        "verified_sources": [
+          {
+            "url": "https://www.kyobobook.co.kr",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Current operating hours and regular holiday schedule",
+          "Exact Gwanghwamun Station underground exit number",
+          "Hottracks Tax-Refund desk confirmation and commercial photo license"
+        ]
+      }
+    },
+    {
+      "id": "SHOP_KR_05",
+      "category": "K_FASHION",
+      "name_ko": "무신사 스탠다드 성수",
+      "name_en": "MUSINSA STANDARD Seongsu",
+      "app_display": {
+        "intro_ko": "한국 온라인 패션 플랫폼 무신사의 자체 브랜드 오프라인 매장으로, 깔끔한 실루엣의 모던 베이직 의류를 직접 입어보고 합리적인 가격에 구매할 수 있습니다. 성수동 연무장길 중심에 자리해 K-패션 산책 코스와 자연스럽게 이어집니다.",
+        "intro_en": "The Seongsu flagship of Korean fashion platform Musinsa's in-house label offers clean-cut modern wardrobe basics to try on at accessible prices. Located along Yeonmujang-gil, it fits easily into a Seongsu fashion walk.",
+        "recommended_items_ko": [
+          "와이드 슬랙스·데님 팬츠 및 아우터",
+          "기본 티셔츠·니트웨어 및 패션 잡화"
+        ],
+        "recommended_items_en": [
+          "Wide-fit slacks, denim trousers, and seasonal outerwear",
+          "Essential T-shirts, knitwear, and everyday accessories"
+        ]
+      },
+      "location_and_transit": {
+        "road_address_ko": "서울특별시 성동구 연무장길 83, 1~2층",
+        "road_address_en": "1F–2F, 83 Yeonmujang-gil, Seongdong-gu, Seoul",
+        "nearest_subway_ko": "지하철 2호선 성수역 3번 출구 도보권",
+        "nearest_subway_en": "Walkable from Seongsu Station (Line 2, Exit 3)",
+        "coordinates": {
+          "lat": 37.5416,
+          "lng": 127.0585
+        },
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/무신사스탠다드성수",
+          "google": "https://maps.google.com/?q=37.5416,127.0585",
+          "kakao": "https://map.kakao.com/link/map/무신사스탠다드성수,37.5416,127.0585"
+        }
+      },
+      "practical_info": {
+        "operating_status": "PENDING",
+        "official_url": "https://locations.musinsa.com/en/stndss",
+        "official_url_status": "BRANCH_DEDICATED_URL_VERIFIED",
+        "foreign_card_payment": "Accepted (International credit cards supported)",
+        "tax_refund_type": "IMMEDIATE_IN_STORE_TAX_REFUND_SUPPORTED",
+        "tax_refund_note_ko": "매장 내 즉시 세금 환급 지원 지점 (실물 여권 필수, 세부 조건은 공통 세금 환급 안내 참조)",
+        "tax_refund_note_en": "Immediate in-store tax refund available with physical passport (see common Tax Refund Guide)"
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "visit_reason_and_evidence": "Official Musinsa English location page verifies address, Seongsu Station Exit 3 access, foreign payment support, and tax-refund service.",
+        "verified_sources": [
+          {
+            "url": "https://locations.musinsa.com/en/stndss",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Current daily operating hours confirmation",
+          "Commercial photo license verification"
+        ]
+      }
+    },
+    {
+      "id": "SHOP_KR_06",
+      "category": "K_FASHION",
+      "name_ko": "한남동 디자이너 거리",
+      "name_en": "Hannam-dong Designer Street",
+      "app_display": {
+        "intro_ko": "한국 컨템포러리 디자이너 브랜드의 플래그십 쇼룸과 편집숍이 골목마다 모여 있는 패션 지구입니다. 개성 있는 로컬 의류와 아이웨어, 가방 컬렉션을 쇼룸 특유의 감각적인 공간에서 경험할 수 있습니다.",
+        "intro_en": "Tucked along hillside alleys near Hangangjin Station, Hannam-dong brings together flagship showrooms and boutiques of contemporary Korean designers. Travelers can browse local apparel, eyewear, and leather bags in curated spaces.",
+        "recommended_items_ko": [
+          "한국 컨템포러리 디자이너 의류 및 니트·아우터",
+          "한국 아이웨어(선글라스·안경) 및 디자이너 핸드백"
+        ],
+        "recommended_items_en": [
+          "Contemporary Korean designer apparel, knitwear, and outerwear",
+          "Korean designer eyewear and leather handbags"
+        ]
+      },
+      "location_and_transit": {
+        "road_address_ko": "서울특별시 용산구 이태원로54길 일대 (한남동)",
+        "road_address_en": "Itaewon-ro 54-gil area, Hannam-dong, Yongsan-gu, Seoul",
+        "nearest_subway_ko": "지하철 6호선 한강진역 인근 (출구 번호 세부 안내 PENDING)",
+        "nearest_subway_en": "Near Hangangjin Station (Line 6 — exit number details PENDING)",
+        "coordinates": {
+          "lat": 37.5364,
+          "lng": 127.0016
+        },
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/한강진역",
+          "google": "https://maps.google.com/?q=37.5364,127.0016",
+          "kakao": "https://map.kakao.com/link/map/한강진역,37.5364,127.0016"
+        }
+      },
+      "practical_info": {
+        "operating_status": "PENDING",
+        "official_url": "https://english.visitseoul.net",
+        "official_url_status": "AREA_GUIDE_ONLY_NO_SINGLE_STORE_URL",
+        "foreign_card_payment": "Accepted at major brand showrooms (Small independent shops may vary — PENDING)",
+        "tax_refund_type": "STORE_DEPENDENT_VERIFY_BEFORE_PAYING",
+        "tax_refund_note_ko": "개별 디자이너 쇼룸마다 사후면세 가맹 여부가 다르므로 결제 전 Tax-Free 표지판 및 실물 여권 환급 가능 여부 확인 필요",
+        "tax_refund_note_en": "Tax-refund participation varies by individual showroom; check for Tax-Free signage and ask before paying"
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "visit_reason_and_evidence": "Featured in Visit Seoul shopping guides as a core neighborhood for Korean contemporary fashion showrooms; Garosu-gil removed per ROMI revision order.",
+        "verified_sources": [
+          {
+            "url": "https://english.visitseoul.net",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Hangangjin Station exact exit number (Exit 1 or 3)",
+          "Commercial photo license verification"
+        ]
+      }
+    },
+    {
+      "id": "SHOP_KR_07",
+      "category": "K_MARKET",
+      "name_ko": "광장시장",
+      "name_en": "Gwangjang Market",
+      "app_display": {
+        "intro_ko": "1905년 개설된 전통시장으로, 활기찬 먹거리 골목과 한복·직물·빈티지 의류 상점이 공존하는 서울의 대표 시장입니다. 현지 상인들의 생동감 넘치는 분위기 속에서 한국 전통 길거리 음식을 맛보고 직물 소품을 둘러볼 수 있습니다.",
+        "intro_en": "Opened in 1905, Gwangjang Market combines bustling street-food alleys with traditional hanbok, textile, and vintage clothing stalls. Visitors can sample classic Korean market dishes and browse traditional fabrics in a historic setting.",
+        "recommended_items_ko": [
+          "빈대떡·김밥·떡볶이 등 현장 길거리 음식",
+          "전통 한복 소품·보자기 및 직물 제품",
+          "2층 빈티지(구제) 의류 상가 아이템"
+        ],
+        "recommended_items_en": [
+          "Mung bean pancakes (bindaetteok), gimbap, and tteokbokki at food stalls",
+          "Traditional hanbok accessories, bojagi wrapping cloths, and textiles",
+          "Vintage clothing finds in the 2nd-floor arcade"
+        ]
+      },
+      "location_and_transit": {
+        "road_address_ko": "서울특별시 종로구 창경궁로 88 (1~2층 상가 구역)",
+        "road_address_en": "88 Changgyeonggung-ro, Jongno-gu, Seoul (1F–2F market halls)",
+        "nearest_subway_ko": "지하철 1호선 종로5가역 8번 출구 / 2·5호선 을지로4가역 4번 출구",
+        "nearest_subway_en": "Jongno 5-ga Station (Line 1, Exit 8) / Euljiro 4-ga Station (Lines 2, 5, Exit 4)",
+        "coordinates": {
+          "lat": 37.5700,
+          "lng": 126.9996
+        },
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/광장시장",
+          "google": "https://maps.google.com/?q=37.5700,126.9996",
+          "kakao": "https://map.kakao.com/link/map/광장시장,37.5700,126.9996"
+        }
+      },
+      "practical_info": {
+        "operating_status": "PENDING",
+        "official_url": "https://english.visitseoul.net/area/Gwangjang-Market/ENP000286",
+        "official_url_status": "OFFICIAL_TOURISM_PAGE_VERIFIED_HTTPS",
+        "foreign_card_payment": "Mixed (Street food stalls generally require KRW cash; permanent textile/hanbok shops accept cards)",
+        "tax_refund_type": "NOT_APPLICABLE_AT_MOST_STALLS",
+        "tax_refund_note_ko": "현장 소비 음식 및 소규모 노점은 세금 환급 대상이 아니며, 일부 등록 직물·한복 점포에 한해 결제 전 개별 확인 필요",
+        "tax_refund_note_en": "On-site food and small stalls are not eligible for tax refunds; check individually at permanent textile or hanbok shops"
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "visit_reason_and_evidence": "Verified via official Visit Seoul page (1905 establishment, Jongno 5-ga Exit 8 / Euljiro 4-ga Exit 4, street food and textile market profile).",
+        "verified_sources": [
+          {
+            "url": "https://english.visitseoul.net/area/Gwangjang-Market/ENP000286",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Current 2026 zone-specific operating hours and Sunday closures",
+          "Commercial photo license verification"
+        ]
+      }
+    },
+    {
+      "id": "SHOP_KR_08",
+      "category": "K_MARKET",
+      "name_ko": "남대문시장",
+      "name_en": "Namdaemun Market",
+      "app_display": {
+        "intro_ko": "수백 년의 역사를 지닌 서울 도심의 대형 종합 전통시장으로, 전통 기념품과 주방용품, 인삼·건어물, 아동복까지 다양한 품목을 취급합니다. 도매와 소매가 어우러진 골목을 걸으며 한국 특산품과 기념품을 구경하기 좋습니다.",
+        "intro_en": "A historic, sprawling traditional marketplace in central Seoul offering souvenirs, kitchenware, ginseng, dried seafood, and apparel across lively alleys. Visitors can browse Korean specialty goods and everyday items at local prices.",
+        "recommended_items_ko": [
+          "한국 전통 기념품(자개함, 수저 세트) 및 주방용품",
+          "홍삼·인삼 제품 및 조미김·건어물 특산품",
+          "갈치조림·칼국수 골목 현지 식사"
+        ],
+        "recommended_items_en": [
+          "Traditional Korean souvenirs (mother-of-pearl boxes, spoon/chopstick sets) and kitchenware",
+          "Red ginseng products, seasoned seaweed, and dried seafood",
+          "Local meals in the braised hairtail and knife-cut noodle alleys"
+        ]
+      },
+      "location_and_transit": {
+        "road_address_ko": "서울특별시 중구 남대문시장4길 21 일대",
+        "road_address_en": "21 Namdaemunsijang 4-gil area, Jung-gu, Seoul",
+        "nearest_subway_ko": "지하철 4호선 회현역 인근 (출구 번호 세부 안내 PENDING)",
+        "nearest_subway_en": "Near Hoehyeon Station (Line 4 — exit number details PENDING)",
+        "coordinates": {
+          "lat": 37.5592,
+          "lng": 126.9776
+        },
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/남대문시장",
+          "google": "https://maps.google.com/?q=37.5592,126.9776",
+          "kakao": "https://map.kakao.com/link/map/남대문시장,37.5592,126.9776"
+        }
+      },
+      "practical_info": {
+        "operating_status": "PENDING",
+        "official_url": "https://english.visitseoul.net",
+        "official_url_status": "AREA_GUIDE_ONLY_NO_SINGLE_HTTPS_MERCHANT_URL",
+        "foreign_card_payment": "Mixed (Permanent shops accept cards; outdoor stalls and food alleys prefer KRW cash)",
+        "tax_refund_type": "SELECT_REGISTERED_SHOPS_ONLY",
+        "tax_refund_note_ko": "시장 내 사후면세(Tax-Free) 가맹 표지판이 있는 일부 인삼·기념품·안경 전문점에 한해 적용되며, 일반 노점·식당은 미적용",
+        "tax_refund_note_en": "Applies only at select registered Tax-Free stores (e.g., ginseng, souvenir, or eyewear shops); not available at street stalls"
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "visit_reason_and_evidence": "Major historic wholesale/retail market near Myeongdong documented in Visit Seoul and KTO shopping guides.",
+        "verified_sources": [
+          {
+            "url": "https://english.visitseoul.net",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Hoehyeon Station exact exit number (Exit 5) and Sunday shop closure schedule",
+          "Commercial photo license verification"
+        ]
+      }
+    },
+    {
+      "id": "SHOP_KR_10",
+      "category": "K_DEPARTMENT_STORE",
+      "name_ko": "롯데백화점 본점 (명동)",
+      "name_en": "Lotte Department Store Main Store (Myeongdong)",
+      "app_display": {
+        "intro_ko": "을지로입구역과 지하로 직접 연결된 서울 도심의 대표 백화점으로, K-패션·뷰티 전문관과 식품관을 갖추고 있으며 상층부에는 보세면세점(롯데면세점 명동본점)이 자리해 있습니다. 사후면세와 보세면세 쇼핑을 한 건물에서 구분해 이용할 수 있습니다.",
+        "intro_en": "Directly connected underground to Euljiro 1-ga Station, Lotte's downtown flagship department store houses K-fashion, beauty, and gourmet food halls, with Lotte Duty Free on upper floors. Visitors can use both post-tax refund and bonded duty-free shopping in one complex.",
+        "recommended_items_ko": [
+          "지하 1층 식품관 한국 전통 다과·김·홍삼 선물 세트",
+          "한국 컨템포러리 패션 및 K-뷰티 브랜드",
+          "상층부 보세면세점 화장품·주류 (출국 예정자 한정)"
+        ],
+        "recommended_items_en": [
+          "Traditional Korean sweets, seaweed, and red ginseng gift sets in the B1 food hall",
+          "Korean contemporary fashion and K-beauty labels",
+          "Upper-floor bonded duty-free cosmetics and spirits (departing travelers only)"
+        ]
+      },
+      "location_and_transit": {
+        "road_address_ko": "서울특별시 중구 남대문로 81, 지하 1층~12층 (층별 구성 세부 확인 PENDING)",
+        "road_address_en": "B1–12F, 81 Namdaemun-ro, Jung-gu, Seoul (Floor directory details PENDING)",
+        "nearest_subway_ko": "지하철 2호선 을지로입구역 7·8번 출구 지하 연결",
+        "nearest_subway_en": "Euljiro 1-ga Station (Line 2, Exits 7–8 underground connection)",
+        "coordinates": {
+          "lat": 37.5647,
+          "lng": 126.9818
+        },
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/롯데백화점본점",
+          "google": "https://maps.google.com/?q=37.5647,126.9818",
+          "kakao": "https://map.kakao.com/link/map/롯데백화점본점,37.5647,126.9818"
+        }
+      },
+      "practical_info": {
+        "operating_status": "PENDING",
+        "official_url": "https://www.lotteshopping.com",
+        "official_url_status": "BRAND_MAIN_ONLY_STORE_PAGE_PENDING",
+        "foreign_card_payment": "Accepted (Visa, Mastercard, AMEX, JCB, UnionPay, Alipay, WeChat Pay)",
+        "tax_refund_type": "DUAL_SYSTEM_DEPARTMENT_POST_TAX_AND_UPPER_BONDED_DUTY_FREE",
+        "tax_refund_note_ko": "일반 백화점 층은 사후면세(Tax Refund) 제도가, 상층부 롯데면세점은 보세면세점(Duty-Free) 제도가 각각 적용됨 (공통 세금 환급 안내 참조)",
+        "tax_refund_note_en": "Standard department store floors operate under Post-Tax Refund rules, while upper-floor Lotte Duty Free operates under Bonded Duty-Free rules (see common Tax Refund Guide)"
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "visit_reason_and_evidence": "Downtown flagship retail landmark connected to Euljiro 1-ga Station, housing both standard department store floors and upper-floor bonded duty-free shopping. Note: ID SHOP_KR_09 intentionally omitted without reuse.",
+        "verified_sources": [
+          {
+            "url": "https://www.lotteshopping.com",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Current branch operating hours and monthly closure date",
+          "Exact floor location of Tax Refund service desk",
+          "Commercial photo license verification"
+        ]
+      }
+    },
+    {
+      "id": "SHOP_KR_11",
+      "category": "K_POP_SHOPPING",
+      "name_ko": "케이타운포유 코엑스",
+      "name_en": "Ktown4u COEX",
+      "app_display": {
+        "intro_ko": "삼성역 코엑스 아티움 2~4층에 자리한 K-POP 복합 문화·쇼핑 공간으로, 공식 음반과 응원봉, 아티스트 팝업 스토어를 함께 만날 수 있습니다. 앨범 구매와 현장 팬 이벤트를 실내에서 쾌적하게 즐길 수 있습니다.",
+        "intro_en": "Occupying floors 2 to 4 of COEX Artium at Samseong Station, Ktown4u COEX pairs an official K-pop album and merchandise store with artist pop-ups. Fans can browse releases and experience in-store events indoors.",
+        "recommended_items_ko": [
+          "K-POP 아티스트 공식 음반",
+          "공식 응원봉 및 팝업 한정 굿즈"
+        ],
+        "recommended_items_en": [
+          "Official K-pop artist albums",
+          "Official lightsticks and pop-up merchandise"
+        ]
+      },
+      "location_and_transit": {
+        "road_address_ko": "서울특별시 강남구 영동대로 513, 코엑스 아티움 2~4층",
+        "road_address_en": "2F–4F, COEX Artium, 513 Yeongdong-daero, Gangnam-gu, Seoul",
+        "nearest_subway_ko": "지하철 2호선 삼성역 5·6번 출구 / 9호선 봉은사역 인근",
+        "nearest_subway_en": "Samseong Station (Line 2, Exits 5–6) / Near Bongeunsa Station (Line 9)",
+        "coordinates": {
+          "lat": 37.5125,
+          "lng": 127.0588
+        },
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/케이타운포유코엑스",
+          "google": "https://maps.google.com/?q=37.5125,127.0588",
+          "kakao": "https://map.kakao.com/link/map/케이타운포유코엑스,37.5125,127.0588"
+        }
+      },
+      "practical_info": {
+        "operating_status": "PENDING",
+        "official_url": "https://www.ktown4u.com/stores",
+        "official_url_status": "STORE_DIRECTORY_URL_VERIFIED",
+        "foreign_card_payment": "Accepted (International credit cards supported)",
+        "tax_refund_type": "PENDING_VERIFY_AT_STORE",
+        "tax_refund_note_ko": "음반·굿즈 구매 시 사후면세 환급 전표 발급 및 즉시 환급 지원 여부 결제 전 현장 확인 필요 (PENDING)",
+        "tax_refund_note_en": "Confirm Tax-Refund slip or immediate deduction availability at checkout before paying (PENDING)"
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "visit_reason_and_evidence": "Verified via Ktown4u official store directory and Visit Seoul entertainment guide as a dedicated multi-floor K-pop album and pop-up store at COEX.",
+        "verified_sources": [
+          {
+            "url": "https://www.ktown4u.com/stores",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://english.visitseoul.net/entertainment/Ktown4u-COEX/ENP0rc3u4",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Current daily operating hours at COEX branch",
+          "Confirmed Tax-Refund processing method and commercial photo license"
+        ]
+      }
+    },
+    {
+      "id": "SHOP_KR_12",
+      "category": "K_POP_SHOPPING",
+      "name_ko": "명동 지하쇼핑센터",
+      "name_en": "Myeongdong Underground Shopping Center",
+      "app_display": {
+        "intro_ko": "명동역 지하 보행로에 자리한 실내 상점가로, K-POP 음반과 응원봉, 포토카드 소품을 취급하는 전문 상점들이 모여 있습니다. 날씨와 관계없이 명동 관광 동선 중 편리하게 들러 다양한 음반과 굿즈를 비교할 수 있습니다.",
+        "intro_en": "Situated inside the Myeongdong Station underground concourse, this indoor arcade houses specialty shops selling K-pop albums, lightsticks, and photocard accessories. Travelers can browse releases indoors along central sightseeing routes.",
+        "recommended_items_ko": [
+          "K-POP 신보·구보 공식 음반",
+          "응원봉 및 포토카드 홀더·팬 굿즈"
+        ],
+        "recommended_items_en": [
+          "New and back-catalog official K-pop albums",
+          "Lightsticks, photocard holders, and fan merchandise"
+        ]
+      },
+      "location_and_transit": {
+        "road_address_ko": "서울특별시 중구 퇴계로 124 (명동역 지하 1층 연결 상가)",
+        "road_address_en": "B1 Underground Concourse, 124 Toegye-ro, Jung-gu, Seoul",
+        "nearest_subway_ko": "지하철 4호선 명동역 지하 역사 직접 연결 (출구 번호 세부 안내 PENDING)",
+        "nearest_subway_en": "Directly connected to Myeongdong Station (Line 4 — exit number details PENDING)",
+        "coordinates": {
+          "lat": 37.5609,
+          "lng": 126.9858
+        },
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/명동역지하쇼핑센터",
+          "google": "https://maps.google.com/?q=37.5609,126.9858",
+          "kakao": "https://map.kakao.com/link/map/명동역지하쇼핑센터,37.5609,126.9858"
+        }
+      },
+      "practical_info": {
+        "operating_status": "PENDING",
+        "official_url": "https://www.sisul.or.kr",
+        "official_url_status": "MANAGING_AGENCY_URL_ONLY_SHOP_URLS_PENDING",
+        "foreign_card_payment": "Mixed (Accepted at most shops; some small stalls prefer KRW cash)",
+        "tax_refund_type": "SHOP_DEPENDENT_VERIFY_BEFORE_PAYING",
+        "tax_refund_note_ko": "지하상가 내 개별 점포마다 사후면세 가맹 여부가 다르므로 결제 전 매장 내 Tax-Free 표지판 및 여권 환급 가능 여부를 직접 확인해야 함",
+        "tax_refund_note_en": "Tax-Refund participation varies by individual stall in the underground arcade; confirm Tax-Free signage before paying"
+      },
+      "primary_photo": {
+        "status": "PENDING",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "visit_reason_and_evidence": "Managed under Seoul Facilities Corporation underground shopping infrastructure; widely visited by international K-pop fans for album and merchandise selection.",
+        "verified_sources": [
+          {
+            "url": "https://www.sisul.or.kr",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "pending_items": [
+          "Current operating hours and monthly closure days",
+          "Individual shop Tax-Refund registration and commercial photo license"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "pack_id": "MISSION_03_FINAL",
+  "title": "EXPERIENCE KOREA LIKE A LOCAL",
+  "version": "1.0.0-beta",
+  "updated_at": "2026-12-08T08:58:00+09:00",
+  "owner": "HELLO VOYAGER GLOBAL (JULIE & ROMI)",
+  "researcher": "GEMINI",
+  "technical_spec": {
+    "max_images_per_place": 1,
+    "recommended_resolution": "640x400",
+    "target_format": "WebP",
+    "max_file_size_kb": 60,
+    "copyright_policy": "STRICT_VERIFIED_ONLY_NO_UNVERIFIED_DOWNLOAD"
+  },
+  "experiences": [
+    {
+      "id": "EXP_KR_01",
+      "category": "K_BEAUTY",
+      "pricing_type": "FREE_WITH_PAID_OPTIONS",
+      "name_ko": "뷰티플레이 (Beauty Play) K-뷰티 체험",
+      "name_en": "Beauty Play K-Beauty Experience",
+      "app_display": {
+        "intro_ko": "보건복지부가 지원하고 대한화장품산업연구원이 운영하는 K-뷰티 체험홍보관으로, 다양한 한국 화장품을 직접 테스트하고 메이크업 및 피부·퍼스널 컬러 진단을 경험할 수 있습니다. 명동과 홍대에서 최신 K-뷰티 트렌드를 부담 없이 만나는 필수 코스입니다.",
+        "intro_en": "Supported by the Ministry of Health and Welfare, Beauty Play offers hands-on testing of Korean cosmetics alongside makeup, skin, and personal color consultations. It is an accessible way to explore the latest K-beauty trends in Myeongdong and Hongdae.",
+        "representative_place_ko": "뷰티플레이 명동점 (서울 중구 명동길 73, 3층) / 뷰티플레이 홍대점 (서울 마포구 잔다리로2길 17)",
+        "representative_place_en": "Beauty Play Myeongdong (3F, 73 Myeongdong-gil, Jung-gu, Seoul) / Beauty Play Hongdae (17 Jandari-ro 2-gil, Mapo-gu, Seoul)",
+        "estimated_cost": "Space Entry & Product Testing: Free / Specialized Consulting Programs: PENDING",
+        "duration": "Approx. 60 mins (Program dependent — PENDING)",
+        "foreigner_booking": "Online reservation required for specialized consulting programs (Walk-in allowed for general exhibition zone — Exact booking rules PENDING)",
+        "english_support": "PENDING",
+        "official_url": "https://www.beautyplay.kr",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/뷰티플레이명동",
+          "google": "https://maps.google.com/?q=37.5636,126.9854",
+          "kakao": "https://map.kakao.com/link/map/뷰티플레이명동,37.5636,126.9854"
+        },
+        "primary_photo": {
+          "status": "PENDING",
+          "target_spec": "640x400 WebP <= 60KB",
+          "license_status": "PENDING"
+        }
+      },
+      "internal_research": {
+        "why_experience": "Allows foreign visitors to experience authentic Korean cosmetics, skin diagnostics, and personal color culture in an official, trustworthy public promotional hub.",
+        "verified_sources": [
+          "https://www.beautyplay.kr/kr/info/about",
+          "https://www.beautyplay.kr/en/main"
+        ],
+        "pending_items": [
+          "Current operating hours and weekly closing day (Sunday/Holiday schedule)",
+          "Exact English consultation slot availability and fee breakdown (if any)",
+          "Commercial photo usage clearance"
+        ]
+      }
+    },
+    {
+      "id": "EXP_KR_02",
+      "category": "K_WELLNESS",
+      "pricing_type": "PAID",
+      "name_ko": "한국식 찜질방 & 사우나 문화 체험 (스파렉스 굿모닝시티점)",
+      "name_en": "Korean Jjimjilbang & Bathhouse Culture (SPAREX Good Morning City)",
+      "app_display": {
+        "intro_ko": "황토방과 소금방에서 땀을 빼고 양머리 수건을 쓴 채 식혜와 맥반석 계란을 즐기는 한국 고유의 대중 휴식 문화입니다. 공용 찜질 공간과 달리 남녀 구분된 목욕탕(온탕·탈의실) 내부는 입욕 전 샤워가 필수이며 휴대전화 사용 및 사진 촬영이 엄격히 금지됩니다.",
+        "intro_en": "Unwind in heated clay and salt rooms while enjoying sweet sikhye rice drink and baked eggs in a classic sheep-head towel. Note that in gender-separated bath areas, thorough showering before entering pools is mandatory and smartphone use or photography is strictly prohibited.",
+        "representative_place_ko": "스파렉스 굿모닝시티점 (서울 중구 장충단로 247 굿모닝시티 지하 3층)",
+        "representative_place_en": "SPAREX Good Morning City (B3, 247 Jangchungdan-ro, Jung-gu, Seoul)",
+        "estimated_cost": "PENDING (Paid admission; day/night rates and scrub services separate)",
+        "duration": "2 to 4 hours (Flexible stay)",
+        "foreigner_booking": "Walk-in payment at front desk (No advance reservation required)",
+        "english_support": "PENDING (Basic English signage at reception; translation app recommended for body scrub requests)",
+        "official_url": "https://korean.visitseoul.net/attractions/SPAREX/KOP038450",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/스파렉스굿모닝시티점",
+          "google": "https://maps.google.com/?q=37.5668,127.0073",
+          "kakao": "https://map.kakao.com/link/map/스파렉스굿모닝시티점,37.5668,127.0073"
+        },
+        "primary_photo": {
+          "status": "PENDING",
+          "target_spec": "640x400 WebP <= 60KB",
+          "candidate_subject": "Public jjimjilbang lounge snack (sikhye and baked eggs) — strictly no bathhouse/locker photos",
+          "license_status": "PENDING"
+        }
+      },
+      "internal_research": {
+        "why_experience": "Signature Korean communal wellness culture seen in K-dramas; requires clear cultural etiquette guidance (showering before tub entry, strict no-camera/no-phone rule in locker/bath zones).",
+        "verified_sources": [
+          "https://korean.visitseoul.net/attractions/SPAREX/KOP038450",
+          "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140656"
+        ],
+        "pending_items": [
+          "Current 2026 day/night admission pricing and body scrub (seshin) fees",
+          "24-hour operating status and maintenance closure hours",
+          "Commercial photo usage clearance"
+        ]
+      }
+    },
+    {
+      "id": "EXP_KR_03",
+      "category": "K_CULTURE",
+      "pricing_type": "PAID",
+      "name_ko": "진관사 외국인 템플스테이 체험",
+      "name_en": "Jingwansa Temple Official Foreigner Templestay",
+      "app_display": {
+        "intro_ko": "북한산 자락의 천년 고찰 진관사에서 참선과 사찰음식, 스님과의 차담을 통해 한국 불교의 고요한 수행 문화를 경험하는 공식 템플스테이입니다. 서울 도심과 가까우면서도 깊은 산사의 정취 속에서 온전한 쉼을 만날 수 있습니다.",
+        "intro_en": "Nestled at the foot of Bukhansan Mountain, historic Jingwansa Temple offers an official Templestay program featuring meditation, monastic temple cuisine, and tea conversation with monks. It provides a serene immersion into Korean Buddhist tradition within easy reach of central Seoul.",
+        "representative_place_ko": "진관사 (서울 은평구 진관길 73)",
+        "representative_place_en": "Jingwansa Temple (73 Jingwan-gil, Eunpyeong-gu, Seoul)",
+        "estimated_cost": "PENDING (Paid participation fee varies by day-program vs. overnight stay)",
+        "duration": "Day Program: Approx. 3–4 hours / Overnight: 2 days, 1 night (Exact schedule PENDING)",
+        "foreigner_booking": "Advance online reservation required via official Templestay English portal",
+        "english_support": "English-guided foreigner Templestay program available (Schedule-dependent — PENDING)",
+        "official_url": "https://eng.templestay.com/temple_info.asp?t_id=jinkwansa",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/진관사",
+          "google": "https://maps.google.com/?q=37.6419,126.9478",
+          "kakao": "https://map.kakao.com/link/map/진관사,37.6419,126.9478"
+        },
+        "primary_photo": {
+          "status": "PENDING",
+          "target_spec": "640x400 WebP <= 60KB",
+          "license_status": "PENDING"
+        }
+      },
+      "internal_research": {
+        "why_experience": "Official Cultural Corps of Korean Buddhism program offering authentic monastic culture without duplicating previously registered palace/hanbok sites.",
+        "verified_sources": [
+          "https://eng.templestay.com/temple_info.asp?t_id=jinkwansa",
+          "https://www.jinkwansa.org"
+        ],
+        "pending_items": [
+          "Current 2026 program fee (day vs. overnight) and exact operating days",
+          "Advance booking cutoff window",
+          "Commercial photo usage clearance"
+        ]
+      }
+    },
+    {
+      "id": "EXP_KR_04",
+      "category": "K_FOOD_EXPERIENCE",
+      "pricing_type": "PAID",
+      "name_ko": "한식문화공간 이음 한식 쿠킹 클래스",
+      "name_en": "Hansik Space E:eum Korean Cooking Class",
+      "app_display": {
+        "intro_ko": "농림축산식품부와 한식진흥원이 운영하는 공식 한식 복합문화공간에서 전문 강사와 함께 김치와 대표 한식을 직접 조리해 보는 체험입니다. 한국의 발효 문화와 기본 장맛의 원리를 배우고 직접 만든 한식을 맛볼 수 있습니다.",
+        "intro_en": "Operated by the Korean Food Promotion Institute, Hansik Space E:eum hosts hands-on cooking classes where travelers prepare kimchi and classic Korean dishes with culinary instructors. Visitors learn the fundamentals of Korean fermentation and sauces before tasting their own creations.",
+        "representative_place_ko": "한식문화공간 이음 (서울 종로구 북촌로 18)",
+        "representative_place_en": "Hansik Space E:eum (18 Bukchon-ro, Jongno-gu, Seoul)",
+        "estimated_cost": "PENDING (Paid per cooking program; exhibition gallery entry separate — PENDING)",
+        "duration": "Approx. 90 to 120 mins (Program dependent — PENDING)",
+        "foreigner_booking": "Advance online reservation required via official Hansik Space E:eum website",
+        "english_support": "English-language cooking class sessions available (Check monthly schedule — PENDING)",
+        "official_url": "https://www.hansik.or.kr/main/main.do",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/한식문화공간이음",
+          "google": "https://maps.google.com/?q=37.5798,126.9852",
+          "kakao": "https://map.kakao.com/link/map/한식문화공간이음,37.5798,126.9852"
+        },
+        "primary_photo": {
+          "status": "PENDING",
+          "target_spec": "640x400 WebP <= 60KB",
+          "license_status": "PENDING"
+        }
+      },
+      "internal_research": {
+        "why_experience": "Official public culinary institution located near Anguk Station, providing reliable hygiene, structured curriculum, and English-friendly Korean cooking programs.",
+        "verified_sources": [
+          "https://www.hansik.or.kr/main/main.do",
+          "https://english.visitseoul.net/attractions/Hansik-Space-Eeum/ENP039511"
+        ],
+        "pending_items": [
+          "Current class tuition fees and monthly English-class schedule",
+          "Operating hours and Monday closure verification",
+          "Commercial photo usage clearance"
+        ]
+      }
+    },
+    {
+      "id": "EXP_KR_05",
+      "category": "K_POP_EXPERIENCE",
+      "pricing_type": "FREE",
+      "name_ko": "하이커 그라운드 (HiKR Ground) K-POP 무료 체험",
+      "name_en": "HiKR Ground Free K-POP Experience",
+      "app_display": {
+        "intro_ko": "한국관광공사가 운영하는 무료 한류 체험관으로, 대형 미디어월과 다채로운 K-POP 뮤직비디오 세트장에서 나만의 댄스·퍼포먼스 영상을 자유롭게 촬영할 수 있습니다. 사전 예약이나 입장료 없이 누구나 들러 최신 K-컬처 콘텐츠를 즐길 수 있는 공간입니다.",
+        "intro_en": "Operated free of charge by the Korea Tourism Organization, HiKR Ground lets visitors film their own K-pop dance and music video clips across interactive media walls and themed sets. No advance reservation or admission fee is required to explore its five floors of K-culture exhibits.",
+        "representative_place_ko": "하이커 그라운드 (서울 중구 청계천로 40, 한국관광공사 서울센터 1~5층)",
+        "representative_place_en": "HiKR Ground (1F–5F, KTO Seoul Center, 40 Cheonggyecheon-ro, Jung-gu, Seoul)",
+        "estimated_cost": "Free Admission (100% Free permanent exhibits and MV sets)",
+        "duration": "Approx. 60 to 90 mins",
+        "foreigner_booking": "No reservation required for individual walk-in visitors (Group visits separate)",
+        "english_support": "English signage and multilingual interactive kiosks available",
+        "official_url": "https://www.hikr.kr",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/하이커그라운드",
+          "google": "https://maps.google.com/?q=37.5686,126.9818",
+          "kakao": "https://map.kakao.com/link/map/하이커그라운드,37.5686,126.9818"
+        },
+        "primary_photo": {
+          "status": "PENDING",
+          "target_spec": "640x400 WebP <= 60KB",
+          "license_status": "PENDING"
+        }
+      },
+      "internal_research": {
+        "why_experience": "Zero-cost official KTO facility offering high-production K-pop MV sets and XR studio experiences right next to Cheonggyecheon without booking barriers.",
+        "verified_sources": [
+          "https://www.hikr.kr",
+          "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=169766"
+        ],
+        "pending_items": [
+          "Exact opening hours (10:00–19:00) and Monday closure confirmation",
+          "Commercial photo usage clearance from KTO"
+        ]
+      }
+    },
+    {
+      "id": "EXP_KR_06",
+      "category": "K_LIFESTYLE",
+      "pricing_type": "PAID",
+      "name_ko": "인생네컷 (Life Four Cuts) 한국식 셀프 포토부스",
+      "name_en": "Life Four Cuts (Insaengnecut) Korean Self-Photo Booth",
+      "app_display": {
+        "intro_ko": "다양한 머리띠와 소품을 고른 뒤 부스 안에서 직접 리모컨으로 4컷 사진을 촬영해 즉시 인화하는 한국 젊은 세대의 대표 놀이 문화입니다. 인화 사진과 함께 QR코드로 촬영 과정이 담긴 짧은 영상까지 스마트폰에 바로 저장할 수 있습니다.",
+        "intro_en": "Pick fun headbands and props, step into a self-portrait booth, and snap four instant-print photos using a handheld remote in one of Korea's most popular youth pastimes. Printed strips also include a QR code to download a short time-lapse video of your session.",
+        "representative_place_ko": "서울 주요 상권 무인 매장 (홍대·명동·성수·강남 등 — 지점별 운영시간·결제수단·소품 구비 조건 상이)",
+        "representative_place_en": "Unmanned booths across major Seoul districts (Hongdae, Myeongdong, Seongsu, Gangnam — operating hours, payment methods, and prop availability vary by branch)",
+        "estimated_cost": "PAID — PENDING (Typically KRW 4,000–6,000 for 2 strips; varies by branch and special collaboration frames)",
+        "duration": "Approx. 10 to 15 mins",
+        "foreigner_booking": "No reservation required (Walk-in self-service kiosk; unmanned branch conditions vary)",
+        "english_support": "Multilingual kiosk UI (English, Japanese, Chinese) supported on standard machines (Branch-dependent — PENDING)",
+        "official_url": "https://lifefourcuts.com",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/인생네컷",
+          "google": "https://maps.google.com/?q=37.5558,126.9238",
+          "kakao": "https://map.kakao.com/link/map/인생네컷홍대,37.5558,126.9238"
+        },
+        "primary_photo": {
+          "status": "PENDING",
+          "target_spec": "640x400 WebP <= 60KB",
+          "candidate_subject": "BOSS original photo of printed 4-cut photo strip (avoid third-party IP character frames)",
+          "license_status": "PENDING"
+        }
+      },
+      "internal_research": {
+        "why_experience": "Low-cost, zero-language-barrier local lifestyle ritual found on nearly every major street in Seoul; branch-specific differences (24h vs. mall hours, foreign credit card vs. KRW cash acceptance) must be noted.",
+        "verified_sources": [
+          "https://lifefourcuts.com/Branch"
+        ],
+        "pending_items": [
+          "Foreign credit card vs. KRW cash acceptance per branch",
+          "Branch-specific 24-hour vs. commercial building operating hours",
+          "Commercial photo usage clearance"
+        ]
+      }
+    }
+  ]
+}

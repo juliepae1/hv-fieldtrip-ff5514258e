@@ -1,0 +1,258 @@
+{
+  "project_version": "2.1.0-mvp",
+  "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+  "country_code": "kr",
+  "batch002_original_copy_status": "PENDING_ROMI_RECOVERY",
+  "offline_status": {
+    "offline_required": true,
+    "offline_implemented": false,
+    "offline_tested": false
+  },
+  "privacy_rules": {
+    "allergy_persistent_storage": false,
+    "taxi_address_storage": "OPTIONAL_LOCAL_ONLY_WITH_DELETE",
+    "server_transmission": false
+  },
+  "cards": [
+    {
+      "card_id": "SC_01",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "airport",
+      "title": {
+        "en": "Airport & Immigration Help",
+        "ko": "공항 및 입국심사 안내"
+      },
+      "display_text": {
+        "en": "Please help me find immigration, baggage claim, or airport transport.",
+        "ko": "입국심사장, 수하물 찾는 곳, 또는 공항 교통편 위치를 안내해 주세요."
+      },
+      "storage_policy": "NONE",
+      "safety_disclaimer": null
+    },
+    {
+      "card_id": "SC_02",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "taxi",
+      "title": {
+        "en": "Taxi Destination Address",
+        "ko": "택시 목적지 안내"
+      },
+      "display_text": {
+        "en": "Please take me to the Korean address shown below.",
+        "ko": "아래 적힌 한국어 주소로 가주세요."
+      },
+      "storage_policy": "OPTIONAL_LOCAL_STORAGE",
+      "safety_disclaimer": "User-entered accommodation address stored only on device if user opts in; never sent to server."
+    },
+    {
+      "card_id": "SC_03",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "train",
+      "title": {
+        "en": "Train / KTX / Subway",
+        "ko": "기차 · KTX · 지하철 안내"
+      },
+      "display_text": {
+        "en": "Please help me find the correct platform or ticket counter for this train.",
+        "ko": "이 열차를 타는 승강장이나 매표소 위치를 알려주세요."
+      },
+      "storage_policy": "NONE",
+      "safety_disclaimer": null
+    },
+    {
+      "card_id": "SC_04",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "bus",
+      "title": {
+        "en": "Airport / City / Express Bus",
+        "ko": "공항버스 · 시내버스 · 고속버스"
+      },
+      "display_text": {
+        "en": "Does this bus go to my stop, or where can I buy a ticket?",
+        "ko": "이 버스가 제 목적지로 가나요? 아니면 어디서 표를 살 수 있나요?"
+      },
+      "storage_policy": "NONE",
+      "safety_disclaimer": null
+    },
+    {
+      "card_id": "SC_05",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "hotel",
+      "title": {
+        "en": "Hotel Check-in & Luggage",
+        "ko": "숙소 체크인 및 짐 보관"
+      },
+      "display_text": {
+        "en": "I have a reservation. Can I check in or store my luggage?",
+        "ko": "예약했습니다. 체크인하거나 짐을 맡길 수 있을까요?"
+      },
+      "storage_policy": "NONE",
+      "safety_disclaimer": null
+    },
+    {
+      "card_id": "SC_06",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "restaurant",
+      "title": {
+        "en": "Restaurant & Dietary Request",
+        "ko": "식당 주문 및 음식 요청"
+      },
+      "display_text": {
+        "en": "Please recommend a menu item or help me order without restricted ingredients.",
+        "ko": "메뉴를 추천해 주시거나 제외할 재료를 빼고 주문할 수 있게 도와주세요."
+      },
+      "storage_policy": "NONE",
+      "safety_disclaimer": null
+    },
+    {
+      "card_id": "SC_07",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "allergy",
+      "title": {
+        "en": "Food Allergy Alert",
+        "ko": "음식 알레르기 주의 요청"
+      },
+      "display_text": {
+        "en": "I have a severe food allergy to the selected items below. Please check ingredients carefully.",
+        "ko": "저는 아래 선택된 음식에 심한 알레르기가 있습니다. 재료를 꼭 확인해 주세요."
+      },
+      "storage_policy": "SESSION_MEMORY_ONLY",
+      "safety_disclaimer": "Allergy selections are held in volatile session memory only and never persisted permanently. Cross-contamination cannot be ruled out; 100% safety is not guaranteed."
+    },
+    {
+      "card_id": "SC_08",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "pharmacy",
+      "title": {
+        "en": "Pharmacy Symptom Guide",
+        "ko": "약국 증상 안내"
+      },
+      "display_text": {
+        "en": "I am experiencing the symptoms selected below. Could the pharmacist recommend over-the-counter relief?",
+        "ko": "아래 선택된 증상이 있습니다. 약사님께서 일반의약품을 추천해 주실 수 있을까요?"
+      },
+      "storage_policy": "SESSION_MEMORY_ONLY",
+      "safety_disclaimer": "Symptom selection only; not a medical diagnosis or prescription."
+    },
+    {
+      "card_id": "SC_09",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "hospital",
+      "title": {
+        "en": "Hospital / Clinic Visit",
+        "ko": "병원 · 응급실 접수 안내"
+      },
+      "display_text": {
+        "en": "I need to see a doctor. Please guide me to registration or emergency reception.",
+        "ko": "진료를 받고 싶습니다. 접수처나 응급실 안내를 도와주세요."
+      },
+      "storage_policy": "NONE",
+      "safety_disclaimer": null
+    },
+    {
+      "card_id": "SC_10",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "police",
+      "title": {
+        "en": "Police Assistance (112)",
+        "ko": "경찰 도움 요청 (112)"
+      },
+      "display_text": {
+        "en": "I am a foreign traveler and need police assistance. Please help me call 112.",
+        "ko": "저는 외국인 여행자이며 경찰의 도움이 필요합니다. 112 신고를 도와주세요."
+      },
+      "storage_policy": "NONE",
+      "safety_disclaimer": "Separated strictly from medical/ambulance card (SC_15). Never place test calls to 112."
+    },
+    {
+      "card_id": "SC_11",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "lost_passport",
+      "title": {
+        "en": "Lost Passport & Embassy",
+        "ko": "여권 분실 신고 및 대사관 연락"
+      },
+      "display_text": {
+        "en": "I lost my passport. Please help me file a police report and contact my embassy.",
+        "ko": "여권을 분실했습니다. 분실 신고와 자국 대사관 연락을 도와주세요."
+      },
+      "storage_policy": "NONE",
+      "safety_disclaimer": null
+    },
+    {
+      "card_id": "SC_12",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "lost_phone",
+      "title": {
+        "en": "Lost Phone Assistance",
+        "ko": "휴대전화 분실 도움 요청"
+      },
+      "display_text": {
+        "en": "I lost my phone. Please help me contact lost-and-found or my backup contact.",
+        "ko": "휴대전화를 분실했습니다. 분실물 센터나 비상 연락처로 연락할 수 있게 도와주세요."
+      },
+      "storage_policy": "NONE",
+      "safety_disclaimer": "Do not rely solely on the lost device; use backup phone or nearby staff assistance."
+    },
+    {
+      "card_id": "SC_13",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "restroom",
+      "title": {
+        "en": "Restroom Location",
+        "ko": "화장실 위치 문의"
+      },
+      "display_text": {
+        "en": "Excuse me, where is the nearest restroom?",
+        "ko": "실례합니다. 가장 가까운 화장실이 어디에 있나요?"
+      },
+      "storage_policy": "NONE",
+      "safety_disclaimer": null
+    },
+    {
+      "card_id": "SC_14",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "payment",
+      "title": {
+        "en": "Card / Cash / T-money Payment",
+        "ko": "결제 · 현금 · 티머니 문의"
+      },
+      "display_text": {
+        "en": "Do you accept foreign credit cards, or is cash / T-money required here?",
+        "ko": "해외 신용카드 결제가 가능한가요, 아니면 현금이나 티머니가 필요한가요?"
+      },
+      "storage_policy": "NONE",
+      "safety_disclaimer": null
+    },
+    {
+      "card_id": "SC_15",
+      "legacy_batch002_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "topic_key": "urgent_help",
+      "title": {
+        "en": "Medical / Fire Emergency (119)",
+        "ko": "긴급 구급 · 화재 신고 (119)"
+      },
+      "display_text": {
+        "en": "Medical or fire emergency! Please call 119 for an ambulance or rescue immediately.",
+        "ko": "응급 의료 또는 화재 상황입니다! 즉시 119 구급대 신고를 도와주세요."
+      },
+      "storage_policy": "NONE",
+      "safety_disclaimer": "Separated strictly from police card (SC_10). Never place test calls to 119."
+    }
+  ]
+}

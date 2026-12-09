@@ -1,0 +1,30 @@
+{
+  "pack_id": "STAY_YONGSAN_ADDITION",
+  "title": "WHERE TO STAY IN SEOUL: Yongsan (6th area)",
+  "version": "1.0",
+  "updated_at": "2026-12-09",
+  "owner": "ROMI (requested), CLO (data)",
+  "note": "Added by ROMI request 2026-12-09. The hash-locked MISSION_04 original is untouched; this file extends it with one neighborhood. Official links are the hotel brand (Accor) listings, HTTP 200 on 2026-12-09; Accor lists Yongsan Station 300 m / about 3 min walk for both.",
+  "neighborhoods": [
+    {
+      "id": "STAY_SEOUL_06",
+      "name_ko": "용산",
+      "name_en": "Yongsan",
+      "hotels": [
+        {
+          "hotel_id": "HOTEL_YS_01",
+          "name_ko": "노보텔 앰배서더 서울 용산",
+          "name_en": "Novotel Ambassador Seoul Yongsan",
+          "official_url": "https://all.accor.com/hotel/9472/index.en.shtml",
+          "address_en": "Cheongpa-ro 20-gil 95, Yongsan-gu, Seoul"
+        },
+        {
+          "hotel_id": "HOTEL_YS_02",
+          "name_ko": "그랜드 머큐어 앰배서더 호텔 앤드 레지던스 서울 용산",
+          "name_en": "Grand Mercure Ambassador Hotel and Residences Seoul Yongsan",
+          "official_url": "https://all.accor.com/hotel/9470/index.en.shtml"
+        }
+      ]
+    }
+  ]
+}

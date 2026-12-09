@@ -1,0 +1,30 @@
+{
+  "lang_code": "en",
+  "project_version": "2.1.0-mvp",
+  "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+  "strings": {
+    "app.header.primary": "WELCOME TO KOREA",
+    "app.header.secondary": "HELLO VOYAGER",
+    "nav.home": "Home",
+    "nav.back": "Back",
+    "nav.sos_bar": "HELP & SOS (112 · 119 · 1330)",
+    "menu.first_24_hours.title": "FIRST 24 HOURS",
+    "menu.first_24_hours.subtitle": "Step-by-step arrival checklist & airport transport",
+    "menu.explore_maps.title": "EXPLORE & MAPS",
+    "menu.explore_maps.subtitle": "Local Korean navigation maps & places",
+    "menu.show_go.title": "SHOW & GO",
+    "menu.show_go.subtitle": "15 English-Korean visual communication cards",
+    "menu.transport.title": "TRANSPORT",
+    "menu.transport.subtitle": "Airport rail, trains, buses & T-money guide",
+    "menu.daily_life.title": "DAILY LIFE",
+    "menu.daily_life.subtitle": "Translation, dining, medical lookup & payments",
+    "menu.help_sos.title": "HELP & SOS",
+    "menu.help_sos.subtitle": "112 Police, 119 Ambulance, 1330 Helpline & Safety",
+    "badge.external_non_affiliate": "Official External Link · Not an official partnership",
+    "badge.prototype_unverified": "Prototype Data · External verification pending",
+    "notice.connection_fallback": "Unable to verify online connection. External websites require internet, while local guides and Show Cards remain available if cached.",
+    "privacy.delete_local_data": "Delete Saved Data on This Device",
+    "privacy.gps_consent_prompt": "Allow this browser to read your current location locally? Coordinates are not stored on any server.",
+    "privacy.external_gps_handoff": "You are about to open an external map service and pass your coordinates to it. Continue?"
+  }
+}

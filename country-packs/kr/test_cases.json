@@ -1,0 +1,52 @@
+{
+  "project_version": "2.1.0-mvp",
+  "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+  "country_code": "kr",
+  "batch003_ut_kr_001_030_status": "PENDING_ROMI_RECOVERY",
+  "test_execution_policy": {
+    "separate_simulation_and_physical_device": true,
+    "never_call_real_112_119": true
+  },
+  "core_test_cases": [
+    {
+      "test_id": "TC_DATA_001",
+      "category": "DATA_INTEGRITY",
+      "description": "Validate all JSON files parse cleanly, have zero duplicate IDs, and all service_ids/show_card_ids resolve.",
+      "simulated_tested": false,
+      "physical_device_tested": false,
+      "status": "PENDING_CI_RUN"
+    },
+    {
+      "test_id": "TC_SAFE_001",
+      "category": "SAFETY_FIRST",
+      "description": "Verify HELP & SOS is reachable in 1 tap from every route and 112/119/1330 roles are separated without placing real emergency calls.",
+      "simulated_tested": false,
+      "physical_device_tested": false,
+      "status": "PENDING_UI_BUILD"
+    },
+    {
+      "test_id": "TC_PRIV_001",
+      "category": "PRIVACY_SECURITY",
+      "description": "Verify allergy selections clear on reload (no localStorage persistence), taxi address is opt-in & deletable, and 0 bytes are sent to external servers.",
+      "simulated_tested": false,
+      "physical_device_tested": false,
+      "status": "PENDING_UI_BUILD"
+    },
+    {
+      "test_id": "TC_OFFLINE_001",
+      "category": "OFFLINE_LIFECYCLE",
+      "description": "Test 6-stage lifecycle: first online visit -> cache storage -> offline reconnect -> reload -> manual cache clear -> QuotaExceededError handling.",
+      "simulated_tested": false,
+      "physical_device_tested": false,
+      "status": "PENDING_SW_BUILD"
+    },
+    {
+      "test_id": "TC_DEV_001",
+      "category": "DEVICE_RESPONSIVE",
+      "description": "Verify layout, rotation, 200% font scaling, and touch targets across LG GRAM 17, Galaxy Z Fold 7 (folded/unfolded), Android Chrome, Samsung Internet, and Apple Safari.",
+      "simulated_tested": false,
+      "physical_device_tested": false,
+      "status": "PENDING_DEVICE_TEST"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "lang_code": "ko",
+  "project_version": "2.1.0-mvp",
+  "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+  "strings": {
+    "app.header.primary": "WELCOME TO KOREA",
+    "app.header.secondary": "HELLO VOYAGER",
+    "nav.home": "홈",
+    "nav.back": "이전",
+    "nav.sos_bar": "긴급 도움 HELP & SOS (112 · 119 · 1330)",
+    "menu.first_24_hours.title": "FIRST 24 HOURS",
+    "menu.first_24_hours.subtitle": "입국 후 24시간 행동 체크리스트 및 공항 이동",
+    "menu.explore_maps.title": "EXPLORE & MAPS",
+    "menu.explore_maps.subtitle": "한국 현지 지도(네이버·카카오맵) 연결",
+    "menu.show_go.title": "SHOW & GO",
+    "menu.show_go.subtitle": "15종 영어·한국어 현장 제시용 쇼카드",
+    "menu.transport.title": "TRANSPORT",
+    "menu.transport.subtitle": "공항철도 · 기차 · 버스 · 티머니 교통 안내",
+    "menu.daily_life.title": "DAILY LIFE",
+    "menu.daily_life.subtitle": "번역 · 식당 · 병원/약국 찾기 · 결제 안내",
+    "menu.help_sos.title": "HELP & SOS",
+    "menu.help_sos.subtitle": "112 경찰 · 119 구급 · 1330 관광안내 · 안전 수칙",
+    "badge.external_non_affiliate": "외부 공식 서비스 연결 · 공식 제휴 아님",
+    "badge.prototype_unverified": "프로토타입 데이터 · 외부 검증 대기 중",
+    "notice.connection_fallback": "인터넷 연결을 확인할 수 없습니다. 외부 사이트는 인터넷이 필요하며, 캐시된 로컬 가이드와 쇼카드는 계속 열람할 수 있습니다.",
+    "privacy.delete_local_data": "이 기기에 저장된 내 데이터 삭제",
+    "privacy.gps_consent_prompt": "현재 위치 좌표를 브라우저에서 로컬로 확인하도록 허용하시겠습니까? 서버에는 저장되지 않습니다.",
+    "privacy.external_gps_handoff": "외부 지도 서비스로 이동하며 현재 위치 좌표를 전달합니다. 계속하시겠습니까?"
+  }
+}

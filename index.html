@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#2C3FA8">
+    <meta name="description" content="HELLO VOYAGER · Welcome to Korea">
+    <title>HELLO VOYAGER — Welcome to Korea</title>
+    <!-- Fonts (SIL Open Font License 1.1). ALPHA loads them online; the release build bundles them for offline use. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500;1,700;1,800&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+    <link rel="stylesheet" href="./app/styles.css">
+    <script type="module" src="./app/main.mjs"></script>
+  </head>
+  <body>
+    <div class="hv-app" id="app">
+      <main id="main-content" tabindex="-1" aria-live="polite">
+        <section class="loading-state" aria-label="Loading">
+          <span class="loading-dot" aria-hidden="true"></span>
+          <p>Loading HELLO VOYAGER…</p>
+        </section>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

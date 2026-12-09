@@ -1,0 +1,47 @@
+{
+  "schema_ref": "../schemas/service.schema.json",
+  "project_version": "2.1.0-mvp",
+  "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+  "countries": [
+    {
+      "country_code": "kr",
+      "country_name_en": "South Korea",
+      "country_name_local": "대한민국",
+      "status": "ACTIVE_MVP",
+      "enabled": true,
+      "pack_path": "country-packs/kr/",
+      "default_ui_lang": "en",
+      "local_script_lang": "ko"
+    },
+    {
+      "country_code": "in",
+      "country_name_en": "India",
+      "country_name_local": "भारत",
+      "status": "FUTURE_CANDIDATE",
+      "enabled": false,
+      "pack_path": "country-packs/in/",
+      "default_ui_lang": "en",
+      "local_script_lang": "hi"
+    },
+    {
+      "country_code": "np",
+      "country_name_en": "Nepal",
+      "country_name_local": "नेपाल",
+      "status": "FUTURE_CANDIDATE",
+      "enabled": false,
+      "pack_path": "country-packs/np/",
+      "default_ui_lang": "en",
+      "local_script_lang": "ne"
+    },
+    {
+      "country_code": "lk",
+      "country_name_en": "Sri Lanka",
+      "country_name_local": "ශ්‍රී ලංකාව",
+      "status": "FUTURE_CANDIDATE",
+      "enabled": false,
+      "pack_path": "country-packs/lk/",
+      "default_ui_lang": "en",
+      "local_script_lang": "si"
+    }
+  ]
+}

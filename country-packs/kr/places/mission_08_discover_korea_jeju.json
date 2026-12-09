@@ -1,0 +1,491 @@
+{
+  "pack_id": "MISSION_08_DISCOVER_KOREA_PART_02_JEJU",
+  "title": "DISCOVER KOREA — PART 02: JEJU (제주)",
+  "version": "1.1.0-beta",
+  "updated_at": "2026-12-08T09:55:00+09:00",
+  "owner": "HELLO VOYAGER GLOBAL (JULIE & ROMI)",
+  "researcher": "GEMINI",
+  "priority_sequence": "STEP 2 OF 3 (BUSAN -> JEJU -> GANGWON)",
+  "workflow_gate": "ROMI_APPROVED_FOR_BETA_WITH_FIELD_RESTRICTIONS",
+  "technical_spec": {
+    "max_places_jeju": 8,
+    "max_intro_sentences": 2,
+    "max_key_experiences": 2,
+    "max_images_per_place": 1,
+    "recommended_resolution": "640x400",
+    "target_format": "WebP",
+    "max_file_size_kb": 60,
+    "zero_extra_cost": true,
+    "copyright_policy": "STRICT_VERIFIED_ONLY_PENDING_WHEN_UNCONFIRMED"
+  },
+  "region_overview": {
+    "region_id": "REGION_KR_JEJU",
+    "name_ko": "제주특별자치도",
+    "name_en": "Jeju Island (Jeju Special Self-Governing Province)",
+    "gateway_transit_ko": "제주국제공항으로 항공편을 이용하세요. 제주에는 지하철이 없어 버스와 택시로 이동합니다.",
+    "gateway_transit_en": "Fly into Jeju International Airport. Jeju has no subway; buses and taxis serve the island."
+  },
+  "travel_without_rental_car_and_bus_guide": {
+    "bus_system_ko": "교통카드를 준비하고 승하차 시 단말기에 태그하세요. 최신 버스 노선과 배차는 지도에서 확인하세요.",
+    "bus_system_en": "Use a transit card and tap when boarding and leaving the bus. Check current routes and schedules in your map app.",
+    "no_car_tips_ko": "렌터카 없이 여행할 경우 제주시(노형·연동 또는 동문시장 인근)나 서귀포시(올레시장·중문 인근) 버스 환승 거점에 숙소를 잡고, 권역별로 동쪽(성산·우도)·서쪽(애월·협재)·남쪽(서귀포)을 하루씩 묶어 이동하는 것이 효율적입니다.",
+    "no_car_tips_en": "Without a rental car, base yourself near major bus hubs in Jeju City or Seogwipo, and group sightseeing by compass zone (East: Seongsan/Udo, West: Aewol/Hyeopjae, South: Seogwipo) one area per day."
+  },
+  "local_cuisine_highlights": [
+    {
+      "dish_ko": "흑돼지 구이",
+      "dish_en": "Jeju Black Pork BBQ (Heuk-dwaeji)",
+      "note_ko": "제주 특산 흑돼지를 두툼하게 썰어 구워 멸치젓(멜젓) 소스와 함께 곁들이는 대표 향토 음식입니다.",
+      "note_en": "Thick-cut local Jeju black pork grilled at the table and traditionally dipped in savory salted anchovy sauce (meljeot)."
+    },
+    {
+      "dish_ko": "고기국수",
+      "dish_en": "Jeju Pork Noodle Soup (Gogi-guksu)",
+      "note_ko": "진하게 우려낸 돼지 사골 육수에 중면과 수육을 얹어 내는 제주 잔치 음식에서 유래한 면 요리입니다.",
+      "note_en": "A comforting local noodle dish served in rich pork bone broth topped with tender sliced pork."
+    },
+    {
+      "dish_ko": "갈치조림 & 성게미역국",
+      "dish_en": "Braised Hairtail & Sea Urchin Seaweed Soup (Galchi-jorim & Seongge-miyeokguk)",
+      "note_ko": "갈치를 매콤하게 조린 음식과 성게를 넣은 미역국입니다.",
+      "note_en": "Spicy braised hairtail and seaweed soup with sea urchin."
+    }
+  ],
+  "history_review_jeju_4_3": {
+    "review_status": "REVIEWED_OPTIONAL_CULTURAL_CONTEXT_OR_DEDICATED_HISTORY_CARD",
+    "summary_ko": "제주 4·3(1947~1954)은 무력 충돌과 진압 과정에서 많은 주민이 희생된 한국 현대사의 비극입니다. 제주4·3평화공원에서 희생자를 기억하고 평화와 인권의 의미를 살펴볼 수 있습니다.",
+    "summary_en": "Jeju 4·3 (1947–1954) was a tragedy in modern Korean history in which many residents suffered and lost their lives during armed conflict and suppression. Jeju 4·3 Peace Park commemorates the victims and reflects on peace and human rights.",
+    "official_source": {
+      "url": "https://jeju43peace.or.kr/kor/sub01_01_01.do",
+      "checked_date": "2026-12-08"
+    }
+  },
+  "safety_and_weather_advisories": {
+    "hallasan_climbing_rules_ko": "성판악·관음사 정상 탐방은 공식 예약 및 당일 통제 정보를 확인하세요. 다른 코스도 입산 제한이 적용될 수 있습니다.",
+    "hallasan_climbing_rules_en": "Check official reservations and same-day restrictions for the summit routes. Other trails may also have entry restrictions.",
+    "udo_ferry_conditions_ko": "여권을 지참하고 선사에 승선 조건, 기상, 마지막 배편을 확인하세요.",
+    "udo_ferry_conditions_en": "Carry your passport and confirm boarding requirements, weather and the last return ferry with the operator.",
+    "coastal_trails_and_typhoon_ko": "강풍과 높은 파도, 미끄러운 바위에 주의하고 통제된 길에 들어가지 마세요.",
+    "coastal_trails_and_typhoon_en": "Watch for strong winds, high waves and slippery rocks. Never enter closed trails."
+  },
+  "places": [
+    {
+      "id": "JEJU_01",
+      "category": "VOLCANIC_UNESCO_LANDMARK",
+      "name_ko": "성산일출봉",
+      "name_en": "Seongsan Ilchulbong (Sunrise Peak)",
+      "app_display": {
+        "intro_ko": "바다 위로 솟은 화산 지형과 푸른 해안이 만나는 제주의 대표 자연유산입니다. 정상으로 이어지는 계단길은 운영시간과 기상을 확인한 뒤 이용하세요.",
+        "intro_en": "A volcanic landmark rising above Jeju’s eastern coast. Check opening hours and weather before climbing the summit stairs.",
+        "key_experiences_ko": [
+          "해안 풍경과 화산 지층 감상"
+        ],
+        "key_experiences_en": [
+          "Enjoy coastal views and volcanic rock formations"
+        ]
+      },
+      "location_and_transit": {
+        "nearest_transit_ko": "방문 전 지도에서 최신 대중교통 경로를 확인하세요.",
+        "nearest_transit_en": "Check current public transport directions before visiting.",
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Seongsan+Ilchulbong+Jeju",
+          "naver": "https://map.naver.com/p/search/성산일출봉"
+        },
+        "map_links_status": "SEARCH_URLS_NOT_DEVICE_TESTED"
+      },
+      "primary_photo": {
+        "status": "PENDING_DO_NOT_DISPLAY",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "pending_items": [
+          "Current 2026–2027 adult admission fee and seasonal opening hours",
+          "Commercial photo license verification"
+        ],
+        "researcher_sources_unverified": [
+          {
+            "url": "https://www.visitjeju.net/en",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.jeju.go.kr/jejuwnh/index.htm",
+            "checked_date": "2026-12-08"
+          }
+        ]
+      }
+    },
+    {
+      "id": "JEJU_02",
+      "category": "MOUNTAIN_NATIONAL_PARK",
+      "name_ko": "한라산국립공원",
+      "name_en": "Hallasan National Park",
+      "app_display": {
+        "intro_ko": "제주 중앙에 솟은 한라산은 한국에서 가장 높은 산입니다. 체력에 맞는 탐방로를 선택하고 예약과 기상 통제 정보를 확인하세요.",
+        "intro_en": "Hallasan, South Korea’s highest mountain, rises at the heart of Jeju. Choose a trail suited to your fitness and check reservations and weather restrictions.",
+        "key_experiences_ko": [
+          "성판악·관음사 정상 구간은 사전 예약 확인"
+        ],
+        "key_experiences_en": [
+          "Check advance reservations for the Seongpanak and Gwaneumsa summit sections"
+        ],
+        "official_url": "https://visithalla.jeju.go.kr/main/main.do"
+      },
+      "location_and_transit": {
+        "nearest_transit_ko": "방문 전 지도에서 최신 대중교통 경로를 확인하세요.",
+        "nearest_transit_en": "Check current public transport directions before visiting.",
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Hallasan+National+Park+Jeju",
+          "naver": "https://map.naver.com/p/search/한라산국립공원"
+        },
+        "map_links_status": "SEARCH_URLS_NOT_DEVICE_TESTED"
+      },
+      "primary_photo": {
+        "status": "PENDING_DO_NOT_DISPLAY",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "pending_items": [
+          "Seasonal trail entry cutoff hours (spring/autumn vs. summer vs. winter)",
+          "Commercial photo license verification"
+        ],
+        "researcher_sources_unverified": [
+          {
+            "url": "https://visithalla.jeju.go.kr/main/main.do",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.jeju.go.kr/hallasan/index.htm",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "romi_checked_sources": [
+          "https://visithalla.jeju.go.kr/main/main.do"
+        ]
+      }
+    },
+    {
+      "id": "JEJU_03",
+      "category": "COASTAL_TREKKING_OLLE",
+      "name_ko": "제주 올레길 7코스",
+      "name_en": "Jeju Olle Trail Route 7",
+      "app_display": {
+        "intro_ko": "제주의 해안과 돌담 마을을 잇는 도보여행길입니다. 7코스는 제주올레여행자센터에서 외돌개와 법환포구를 지나 서귀포버스터미널로 이어집니다.",
+        "intro_en": "The Olle Trail connects Jeju’s coast and stone-walled villages. Route 7 currently runs from the Jeju Olle Tourist Center past Oedolgae and Beophwan Port to Seogwipo Bus Terminal.",
+        "key_experiences_ko": [
+          "공식 코스와 우회 안내 확인 후 걷기"
+        ],
+        "key_experiences_en": [
+          "Check the official route and detours before walking"
+        ],
+        "official_url": "https://www.jejuolle.org/trail"
+      },
+      "location_and_transit": {
+        "nearest_transit_ko": "방문 전 지도에서 최신 대중교통 경로를 확인하세요.",
+        "nearest_transit_en": "Check current public transport directions before visiting.",
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Jeju+Olle+Tourist+Center+Seogwipo",
+          "naver": "https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%98%AC%EB%A0%88%EC%97%AC%ED%96%89%EC%9E%90%EC%84%BC%ED%84%B0"
+        },
+        "map_links_status": "SEARCH_URLS_NOT_DEVICE_TESTED"
+      },
+      "primary_photo": {
+        "status": "PENDING_DO_NOT_DISPLAY",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "pending_items": [
+          "Current temporary trail maintenance detours on Route 7",
+          "Commercial photo license verification"
+        ],
+        "researcher_sources_unverified": [
+          {
+            "url": "https://www.jejuolle.org/trail_en",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.visitjeju.net/en",
+            "checked_date": "2026-12-08"
+          }
+        ],
+        "romi_checked_sources": [
+          "https://www.jejuolle.org/trail",
+          "https://www.data.go.kr/data/15017321/standard.do"
+        ]
+      }
+    },
+    {
+      "id": "JEJU_04",
+      "category": "ISLAND_EXCURSION",
+      "name_ko": "우도",
+      "name_en": "Udo Island",
+      "app_display": {
+        "intro_ko": "제주 동쪽에 자리한 작은 섬으로, 해변과 돌담 마을을 만날 수 있습니다. 배편과 귀환 시간을 확인하고 여유롭게 둘러보세요.",
+        "intro_en": "A small island off eastern Jeju with beaches and stone-walled villages. Check ferry schedules and your return sailing before exploring.",
+        "key_experiences_ko": [
+          "해변 산책과 땅콩 아이스크림"
+        ],
+        "key_experiences_en": [
+          "Beach walks and peanut ice cream"
+        ]
+      },
+      "location_and_transit": {
+        "nearest_transit_ko": "방문 전 지도에서 최신 대중교통 경로를 확인하세요.",
+        "nearest_transit_en": "Check current public transport directions before visiting.",
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Udo+Island+Jeju",
+          "naver": "https://map.naver.com/p/search/우도"
+        },
+        "map_links_status": "SEARCH_URLS_NOT_DEVICE_TESTED"
+      },
+      "primary_photo": {
+        "status": "PENDING_DO_NOT_DISPLAY",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "pending_items": [
+          "Current 2026–2027 Udo ferry round-trip fare and seasonal last boat departure time",
+          "International Driving Permit (IDP) restrictions for mini electric carts on Udo",
+          "Commercial photo license verification"
+        ],
+        "researcher_sources_unverified": [
+          {
+            "url": "https://www.visitjeju.net/en",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.jeju.go.kr",
+            "checked_date": "2026-12-08"
+          }
+        ]
+      }
+    },
+    {
+      "id": "JEJU_05",
+      "category": "UNESCO_INTANGIBLE_HERITAGE",
+      "name_ko": "제주해녀박물관 & 하도리 해녀 문화",
+      "name_en": "Jeju Haenyeo Museum & Haenyeo Diving Culture",
+      "app_display": {
+        "intro_ko": "제주 해녀의 잠수 도구와 공동체 문화를 소개하는 박물관입니다. 바다와 함께 살아온 제주 여성들의 삶을 만나보세요.",
+        "intro_en": "This museum introduces Jeju’s women divers, their equipment and community traditions. Discover lives shaped by the sea.",
+        "key_experiences_ko": [
+          "해녀 도구와 생활문화 전시 관람"
+        ],
+        "key_experiences_en": [
+          "Explore diving equipment and cultural exhibits"
+        ]
+      },
+      "location_and_transit": {
+        "nearest_transit_ko": "방문 전 지도에서 최신 대중교통 경로를 확인하세요.",
+        "nearest_transit_en": "Check current public transport directions before visiting.",
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Jeju+Haenyeo+Museum",
+          "naver": "https://map.naver.com/p/search/제주해녀박물관"
+        },
+        "map_links_status": "SEARCH_URLS_NOT_DEVICE_TESTED"
+      },
+      "primary_photo": {
+        "status": "PENDING_DO_NOT_DISPLAY",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "pending_items": [
+          "Current adult admission fee and regular museum closure schedule",
+          "Commercial photo license verification"
+        ],
+        "researcher_sources_unverified": [
+          {
+            "url": "https://www.jeju.go.kr/haenyeo/index.htm",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.visitjeju.net/en",
+            "checked_date": "2026-12-08"
+          }
+        ]
+      }
+    },
+    {
+      "id": "JEJU_06",
+      "category": "TRADITIONAL_MARKET_FOOD",
+      "name_ko": "제주 동문재래시장",
+      "name_en": "Jeju Dongmun Traditional Market",
+      "app_display": {
+        "intro_ko": "제주시의 전통시장으로 감귤과 수산물, 다양한 시장 먹거리를 만날 수 있습니다.",
+        "intro_en": "A traditional market in Jeju City offering citrus, seafood and local snacks.",
+        "key_experiences_ko": [
+          "오메기떡과 감귤 등 지역 먹거리"
+        ],
+        "key_experiences_en": [
+          "Try local snacks such as omegi rice cakes and citrus"
+        ]
+      },
+      "location_and_transit": {
+        "nearest_transit_ko": "방문 전 지도에서 최신 대중교통 경로를 확인하세요.",
+        "nearest_transit_en": "Check current public transport directions before visiting.",
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Dongmun+Traditional+Market+Jeju",
+          "naver": "https://map.naver.com/p/search/제주동문재래시장"
+        },
+        "map_links_status": "SEARCH_URLS_NOT_DEVICE_TESTED"
+      },
+      "primary_photo": {
+        "status": "PENDING_DO_NOT_DISPLAY",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "pending_items": [
+          "Exact night market food stall hours and seasonal adjustments",
+          "Commercial photo license verification"
+        ],
+        "researcher_sources_unverified": [
+          {
+            "url": "https://www.visitjeju.net/en",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.jejusi.go.kr",
+            "checked_date": "2026-12-08"
+          }
+        ]
+      }
+    },
+    {
+      "id": "JEJU_07",
+      "category": "WEST_COAST_BEACH_CAFE",
+      "name_ko": "협재해수욕장 & 애월 한담해안산책로",
+      "name_en": "Hyeopjae Beach & Aewol Handam Coastal Trail",
+      "app_display": {
+        "intro_ko": "협재에서는 비양도를 바라보며 해변을 즐길 수 있습니다. 애월 한담에서는 해안 산책과 카페를 즐겨보세요.",
+        "intro_en": "Enjoy views of Biyangdo from Hyeopjae Beach. Explore the coastal path and cafés at Aewol Handam, a separate stop.",
+        "key_experiences_ko": [
+          "협재 해변과 애월 해안 산책"
+        ],
+        "key_experiences_en": [
+          "Visit Hyeopjae Beach and Aewol’s coastal path"
+        ]
+      },
+      "location_and_transit": {
+        "nearest_transit_ko": "방문 전 지도에서 최신 대중교통 경로를 확인하세요.",
+        "nearest_transit_en": "Check current public transport directions before visiting.",
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Hyeopjae+Beach+Jeju",
+          "google_aewol": "https://www.google.com/maps/search/?api=1&query=Handam+Coastal+Walk+Jeju",
+          "naver": "https://map.naver.com/p/search/협재해수욕장",
+          "naver_aewol": "https://map.naver.com/p/search/한담해안산책로"
+        },
+        "map_links_status": "SEARCH_URLS_NOT_DEVICE_TESTED"
+      },
+      "primary_photo": {
+        "status": "PENDING_DO_NOT_DISPLAY",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "pending_items": [
+          "Commercial photo license verification"
+        ],
+        "researcher_sources_unverified": [
+          {
+            "url": "https://www.visitjeju.net/en",
+            "checked_date": "2026-12-08"
+          }
+        ]
+      }
+    },
+    {
+      "id": "JEJU_08",
+      "category": "SOUTH_WATERFALLS_COAST",
+      "name_ko": "서귀포 정방폭포 & 주상절리대",
+      "name_en": "Jeongbang Waterfall & Jusangjeolli Cliff (Seogwipo)",
+      "app_display": {
+        "intro_ko": "정방폭포와 중문 대포해안 주상절리대는 제주 남부의 서로 다른 해안 명소입니다. 바다와 화산 지형을 감상하되 젖은 바위와 계단에 주의하세요.",
+        "intro_en": "Jeongbang Waterfall and Jusangjeolli Cliff are separate coastal landmarks in southern Jeju. Enjoy the volcanic scenery and watch for wet rocks and stairs.",
+        "key_experiences_ko": [
+          "폭포와 용암이 만든 해안 절벽 감상"
+        ],
+        "key_experiences_en": [
+          "See the waterfall and volcanic coastal cliffs"
+        ]
+      },
+      "location_and_transit": {
+        "nearest_transit_ko": "방문 전 지도에서 최신 대중교통 경로를 확인하세요.",
+        "nearest_transit_en": "Check current public transport directions before visiting.",
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=Jeongbang+Waterfall+Seogwipo",
+          "google_jusang": "https://www.google.com/maps/search/?api=1&query=Jusangjeolli+Cliff+Jeju",
+          "naver": "https://map.naver.com/p/search/정방폭포",
+          "naver_jusang": "https://map.naver.com/p/search/중문대포해안주상절리대"
+        },
+        "map_links_status": "SEARCH_URLS_NOT_DEVICE_TESTED"
+      },
+      "primary_photo": {
+        "status": "PENDING_DO_NOT_DISPLAY",
+        "target_spec": "640x400 WebP <= 60KB",
+        "license_status": "PENDING"
+      },
+      "internal_research": {
+        "pending_items": [
+          "Current 2026–2027 admission fees for Jeongbang Waterfall and Jusangjeolli Cliff",
+          "Commercial photo license verification"
+        ],
+        "researcher_sources_unverified": [
+          {
+            "url": "https://www.visitjeju.net/en",
+            "checked_date": "2026-12-08"
+          },
+          {
+            "url": "https://www.seogwipo.go.kr/tour/index.htm",
+            "checked_date": "2026-12-08"
+          }
+        ]
+      }
+    }
+  ],
+  "review_date": "2026-12-08",
+  "source_file_id": "1yiCkoz6wTSgPDMTeA6raEXB9MiIlDvbn",
+  "local_picks": [
+    {
+      "id": "JEJU_LOCAL_FOOD_01",
+      "badge": "JULIE'S LOCAL PICK",
+      "category": "KOREAN_BUFFET",
+      "name_ko": "섬밥 제주 퓨전 한식뷔페",
+      "name_en": "Seombap Korean Fusion Buffet",
+      "app_display": {
+        "intro_ko": "다양한 한국 음식을 한자리에서 맛볼 수 있는 제주 대정읍의 한식뷔페입니다.",
+        "intro_en": "A Korean buffet in Daejeong, Jeju, where visitors can sample a variety of Korean dishes."
+      },
+      "location_and_operations": {
+        "road_address_ko": "제주특별자치도 서귀포시 대정읍 일주서로 2641",
+        "road_address_en": "2641 Iljuseo-ro, Daejeong-eup, Seogwipo, Jeju, South Korea",
+        "map_links": {
+          "google": "https://www.google.com/maps/search/?api=1&query=%EC%84%AC%EB%B0%A5%20%ED%95%9C%EC%8B%9D%EB%B7%94%ED%8E%98%20%EC%84%9C%EA%B7%80%ED%8F%AC%20%EC%9D%BC%EC%A3%BC%EC%84%9C%EB%A1%9C%202641",
+          "naver": "https://map.naver.com/p/search/%EC%84%AC%EB%B0%A5%20%EC%84%9C%EA%B7%80%ED%8F%AC%20%EC%9D%BC%EC%A3%BC%EC%84%9C%EB%A1%9C%202641"
+        },
+        "hours_price": "PENDING_DO_NOT_DISPLAY"
+      },
+      "primary_photo": {
+        "status": "PENDING_DO_NOT_DISPLAY"
+      },
+      "internal_research": {
+        "romi_checked_sources": [
+          "https://www.diningcode.com/profile.php?rid=kiAY5NUmisUU",
+          "https://www.daangn.com/kr/local-profile/%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%ED%93%A8%EC%A0%84%ED%95%9C%EC%8B%9D%EB%B7%94%ED%8F%90-%EC%84%AC%EB%B0%A5-s621e3c2p12g/"
+        ],
+        "note": "Address and buffet type corroborated; hours differ, current price not confirmed. No fabricated visit details. Confirm commercial relationship before publication."
+      }
+    }
+  ],
+  "implementation_rules": [
+    "Use only app_display and reviewed transport/safety text; internal research never displayed.",
+    "Keep eight sightseeing IDs and separate local pick.",
+    "Map search links require device test before activation; no coordinate pins until verified.",
+    "No photos, unverified prices, hours, bus numbers or blanket accessibility claims.",
+    "No public release; final source checks and commercial disclosure before publication."
+  ]
+}

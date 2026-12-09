@@ -1,0 +1,782 @@
+{
+  "mission_id": "MISSION_09",
+  "title_ko": "현장 테스트 도시 가이드 (대전·대구·포항·양산·울산)",
+  "title_en": "Field Test Cities Guide (Daejeon, Daegu, Pohang, Yangsan, Ulsan)",
+  "status": "FINAL_FOR_CLO_PARTIAL_FACT_CHECK",
+  "ui_rules_applied": {
+    "hide_pending_in_ui": true,
+    "individual_map_buttons": true,
+    "verified_content_only": true,
+    "unverified_photos_excluded": true,
+    "priority_field_test_cities": [
+      "POHANG",
+      "YANGSAN"
+    ]
+  },
+  "cities": [
+    {
+      "city_id": "DAEJEON",
+      "city_name_ko": "대전광역시",
+      "city_name_en": "Daejeon",
+      "field_test_priority": false,
+      "spots": [
+        {
+          "id": "DAEJEON_01",
+          "name_ko": "성심당 본점",
+          "name_en": "Sungsimdang Main Bakery",
+          "summary_ko": "1956년 대전역 앞 작은 찐빵집에서 시작해 한국을 대표하는 로컬 베이커리로 성장한 명소입니다. 튀김소보로와 판타롱부추빵 등 독창적인 빵을 맛보려는 방문객의 발길이 이어집니다.",
+          "summary_en": "Founded in 1956 as a small steamed-bun shop in front of Daejeon Station, Sungsimdang has grown into one of South Korea's most iconic local bakeries. Visitors line up for signature pastries such as Fried Soboro and Chive Bread.",
+          "key_experiences": [
+            {
+              "ko": "본점 매장에서 대표 메뉴인 튀김소보로와 부추빵 구매하기",
+              "en": "Purchase signature pastries including Fried Soboro and Chive Bread at the flagship bakery."
+            },
+            {
+              "ko": "인근 은행동 으능정이 문화의거리와 지하상가 함께 둘러보기",
+              "en": "Explore the adjacent Eunhaeng-dong Euneungjeongi Cultural Street and underground shopping arcade."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "성심당 본점",
+              "label_en": "Sungsimdang Main Store",
+              "address_ko": "대전광역시 중구 대종로480번길 15",
+              "address_en": "15 Daejong-ro 480beon-gil, Jung-gu, Daejeon",
+              "map_query": "성심당 본점"
+            }
+          ],
+          "transit_ko": "대전 도시철도 1호선 중앙로역 하차 후 도보 이동이 가능하며, KTX 대전역에서는 도시철도 1호선으로 한 정거장 이동하거나 택시로 접근할 수 있습니다.",
+          "transit_en": "Accessible on foot from Jungangno Station (Daejeon Subway Line 1), or one subway stop / a short taxi ride from KTX Daejeon Station.",
+          "winter_cautions_ko": "주말 및 연말·겨울철 성수기에는 매장 밖까지 대기 줄이 길어지므로 방한 외투를 준비하고, 실내 매장 내 혼잡에 유의해야 합니다.",
+          "winter_cautions_en": "Outdoor waiting lines can be long on weekends and during the winter holiday season; wear warm layers and expect crowded aisles inside.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "대전관광공사",
+              "url": "https://www.daejeontourism.kr"
+            },
+            {
+              "name": "성심당 공식 홈페이지",
+              "url": "https://www.sungsimdang.co.kr"
+            }
+          ]
+        },
+        {
+          "id": "DAEJEON_02",
+          "name_ko": "한밭수목원",
+          "name_en": "Hanbat Arboretum",
+          "summary_ko": "정부대전청사와 대전예술의전당 사이에 조성된 도심 속 인공 수목원입니다. 동원과 서원, 열대식물원으로 나뉘어 있어 계절별 식물을 감상하며 평탄한 산책로를 걷기 좋습니다.",
+          "summary_en": "Located between the Government Complex Daejeon and the Daejeon Arts Center, Hanbat Arboretum is a spacious urban botanical garden. Divided into East, West, and Tropical zones, it offers flat walking paths through seasonal plant collections.",
+          "key_experiences": [
+            {
+              "ko": "동원과 서원의 테마별 정원 산책로 걷기",
+              "en": "Walk the flat thematic garden paths across the East and West arboretum sections."
+            },
+            {
+              "ko": "겨울철에도 따뜻한 온실 공간인 열대식물원 관람하기",
+              "en": "Visit the Tropical Botanical Garden greenhouse for a warm indoor plant walk during winter."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "한밭수목원",
+              "label_en": "Hanbat Arboretum",
+              "address_ko": "대전광역시 서구 둔산대로 169",
+              "address_en": "169 Dunsan-daero, Seo-gu, Daejeon",
+              "map_query": "한밭수목원"
+            }
+          ],
+          "transit_ko": "대전 도시철도 1호선 정부청사역 하차 후 도보 또는 시내버스·택시로 연계해 접근할 수 있습니다.",
+          "transit_en": "Get off at Government Complex Daejeon Station (Subway Line 1) and connect via walking, local bus, or taxi.",
+          "winter_cautions_ko": "겨울철 야외 정원은 개방감이 커 바람이 차가우며, 그늘진 데크길이나 수변 인근은 결빙에 주의해야 합니다. 구역별 정기 휴원일을 사전 확인하는 것이 좋습니다.",
+          "winter_cautions_en": "Open outdoor garden paths can feel brisk in winter, and shaded boardwalks near water features may be icy; verify regular closing days by zone before visiting.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "대전광역시 한밭수목원",
+              "url": "https://www.daejeon.go.kr/gar/index.do"
+            }
+          ]
+        },
+        {
+          "id": "DAEJEON_03",
+          "name_ko": "엑스포과학공원",
+          "name_en": "Expo Science Park",
+          "summary_ko": "1993년 대전세계박람회 개최 부지를 재조성한 과학·문화 공원으로, 상징 조형물인 한빛탑과 물빛광장이 자리하고 있습니다. 갑천변 산책로와 인접해 낮에는 산책을, 밤에는 야간 경관을 즐기기 좋습니다.",
+          "summary_en": "Redeveloped on the site of the 1993 Daejeon Expo, Expo Science Park is centered around the iconic Hanbit Tower and Mulbit Plaza. Adjacent to the Gapcheon Stream promenade, it is popular for daytime walks and evening light views.",
+          "key_experiences": [
+            {
+              "ko": "대전 엑스포의 상징인 한빛탑과 물빛광장 산책하기",
+              "en": "Stroll across Mulbit Plaza beneath Hanbit Tower, the landmark symbol of the Daejeon Expo."
+            },
+            {
+              "ko": "갑천변 수변 산책로를 따라 도심 야경 감상하기",
+              "en": "Enjoy evening city lights along the Gapcheon Stream riverside walkway."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "엑스포과학공원 (한빛탑)",
+              "label_en": "Expo Science Park (Hanbit Tower)",
+              "address_ko": "대전광역시 유성구 대덕대로 480",
+              "address_en": "480 Daedeok-daero, Yuseong-gu, Daejeon",
+              "map_query": "엑스포과학공원"
+            }
+          ],
+          "transit_ko": "대전 도시철도 1호선 정부청사역 또는 유성온천역에서 시내버스나 택시로 환승해 이동할 수 있습니다.",
+          "transit_en": "Transfer to a local bus or taxi from Government Complex Daejeon Station or Yuseong Spa Station on Subway Line 1.",
+          "winter_cautions_ko": "하천변 개방 공간으로 겨울철 야간에는 체감온도가 낮아지므로 방풍 외투와 장갑을 챙기는 것이 좋습니다.",
+          "winter_cautions_en": "Because the park sits along an open riverside, evening wind chill can be sharp in winter; bring a windproof coat and gloves.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "대전관광공사 엑스포과학공원",
+              "url": "https://www.djto.kr"
+            }
+          ]
+        }
+      ],
+      "signature_foods": [
+        {
+          "id": "DJ_FOOD_01",
+          "name_ko": "대전 칼국수",
+          "name_en": "Daejeon Kalguksu (Knife-Cut Noodle Soup)",
+          "description_ko": "멸치 육수나 얼큰한 장육수에 쫄깃한 면을 끓여내는 대전의 대표적인 서민 면 요리입니다.",
+          "description_en": "A comforting local noodle soup made with chewy hand-cut wheat noodles simmered in either clear anchovy broth or spicy chili-paste broth."
+        },
+        {
+          "id": "DJ_FOOD_02",
+          "name_ko": "두부두루치기",
+          "name_en": "Dubu Duruchigi (Spicy Braised Tofu)",
+          "description_ko": "두툼하게 썬 두부를 매콤한 고춧가루 양념에 자작하게 졸여 면 사리와 함께 비벼 먹는 대전 향토 음식입니다.",
+          "description_en": "Thick slices of tofu simmered in a rich spicy red-pepper sauce, traditionally mixed with extra noodle servings."
+        }
+      ]
+    },
+    {
+      "city_id": "DAEGU",
+      "city_name_ko": "대구광역시",
+      "city_name_en": "Daegu",
+      "field_test_priority": false,
+      "spots": [
+        {
+          "id": "DAEGU_01",
+          "name_ko": "서문시장",
+          "name_en": "Seomun Market",
+          "summary_ko": "조선 시대부터 이어져 온 대구 최대 규모의 전통시장으로, 섬유·의류 상가와 다양한 길거리 먹거리 골목이 공존합니다. 낮에는 활기찬 시장 문화를, 밤에는 야시장 분위기를 함께 경험할 수 있습니다.",
+          "summary_en": "Dating back to the Joseon Dynasty, Seomun Market is Daegu's largest traditional market, combining textile shops with lively street-food alleys. Visitors can experience bustling daytime market trade as well as evening night-market stalls.",
+          "key_experiences": [
+            {
+              "ko": "먹거리 골목에서 칼국수, 납작만두, 씨앗호떡 등 대구 분식 맛보기",
+              "en": "Sample Daegu street foods such as kalguksu noodles, flat dumplings (napjak mandu), and seed hotteok."
+            },
+            {
+              "ko": "서문시장 야시장 거리에서 다양한 길거리 음식 둘러보기",
+              "en": "Browse evening street-food stalls along the Seomun Night Market strip."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "서문시장",
+              "label_en": "Seomun Market",
+              "address_ko": "대구광역시 중구 큰장로26길 45",
+              "address_en": "45 Keunjang-ro 26-gil, Jung-gu, Daegu",
+              "map_query": "서문시장"
+            }
+          ],
+          "transit_ko": "대구 도시철도 3호선 서문시장역 또는 2호선 청라언덕역에서 하차하면 바로 접근할 수 있습니다.",
+          "transit_en": "Directly accessible from Seomun Market Station (Daegu Metro Line 3) or Cheongna Hill Station (Line 2).",
+          "winter_cautions_ko": "야외 노점과 반개방형 골목이 많아 겨울철 보온에 유의해야 하며, 시장 통로가 좁고 혼잡하므로 소지품 관리에 주의해야 합니다.",
+          "winter_cautions_en": "Many stalls are outdoors or in semi-open alleys, so dress warmly in winter and keep personal belongings secure in crowded narrow passages.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "대구관광안내",
+              "url": "https://tour.daegu.go.kr"
+            }
+          ]
+        },
+        {
+          "id": "DAEGU_02",
+          "name_ko": "대구 근대문화골목",
+          "name_en": "Daegu Modern Culture Alley",
+          "summary_ko": "청라언덕, 3·1만세운동길, 계산성당, 이상화·서상돈 고택 등이 도보 동선으로 이어지는 대구 중구의 역사 산책 코스입니다. 20세기 초 근대 건축물과 골목 풍경이 조밀하게 보존되어 있습니다.",
+          "summary_en": "Connecting Cheongna Hill, the March 1st Independence Movement Steps, Gyesan Cathedral, and historic residences in Jung-gu, this walkable route preserves early 20th-century architecture and narrow heritage lanes.",
+          "key_experiences": [
+            {
+              "ko": "청라언덕과 3·1만세운동길 계단을 걸으며 근대 건축물 조망하기",
+              "en": "Walk from Cheongna Hill down the March 1st Independence Movement Steps past historic brick buildings."
+            },
+            {
+              "ko": "고딕 양식의 계산성당과 인근 골목 카페 거리 둘러보기",
+              "en": "Visit Gothic-style Gyesan Cathedral and explore the surrounding alley cafes."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "청라언덕 (근대문화골목 시작점)",
+              "label_en": "Cheongna Hill (Modern Culture Alley)",
+              "address_ko": "대구광역시 중구 달구벌대로 2029",
+              "address_en": "2029 Dalgubeol-daero, Jung-gu, Daegu",
+              "map_query": "청라언덕"
+            },
+            {
+              "label_ko": "계산성당",
+              "label_en": "Gyesan Cathedral",
+              "address_ko": "대구광역시 중구 서성로 10",
+              "address_en": "10 Seoseong-ro, Jung-gu, Daegu",
+              "map_query": "계산성당"
+            }
+          ],
+          "transit_ko": "대구 도시철도 2호선·3호선 환승역인 청라언덕역 또는 1호선·2호선 환승역인 반월당역에서 도보로 이동할 수 있습니다.",
+          "transit_en": "Within walking distance of Cheongna Hill Station (Metro Lines 2 & 3) or Banwoldang Station (Lines 1 & 2).",
+          "winter_cautions_ko": "청라언덕에서 계산성당으로 내려가는 3·1만세운동길에는 돌계단 구간이 있으므로 겨울철 눈·서리 시 미끄럼에 주의해야 합니다.",
+          "winter_cautions_en": "The March 1st Movement Steps between Cheongna Hill and Gyesan Cathedral feature stone stairs that can be slippery during winter frost or snow.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "대구 중구 골목투어",
+              "url": "https://www.jung.daegu.kr/new/tour"
+            }
+          ]
+        },
+        {
+          "id": "DAEGU_03",
+          "name_ko": "수성못",
+          "name_en": "Suseongmot Lake",
+          "summary_ko": "대구 수성구에 위치한 도심 호수 공원으로, 수변 데크 산책로와 카페·레스토랑 거리가 호수를 둘러싸고 있습니다. 사계절 내내 현지 주민과 여행자가 즐겨 찾는 휴식 공간입니다.",
+          "summary_en": "Located in Suseong-gu, Suseongmot Lake is an urban waterfront park ringed by wooden boardwalks, cafes, and restaurants. It serves as a popular year-round gathering spot for both locals and visitors.",
+          "key_experiences": [
+            {
+              "ko": "호수 둘레 수변 데크 산책로를 따라 한 바퀴 걷기",
+              "en": "Walk the scenic lakeside boardwalk circuit around the water."
+            },
+            {
+              "ko": "호수 전망 카페에서 커피를 마시며 수변 야경 감상하기",
+              "en": "Relax at a lakefront cafe and enjoy the evening reflections across the water."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "수성못",
+              "label_en": "Suseongmot Lake",
+              "address_ko": "대구광역시 수성구 용학로 35-5 일대",
+              "address_en": "Around 35-5 Yonghak-ro, Suseong-gu, Daegu",
+              "map_query": "수성못"
+            }
+          ],
+          "transit_ko": "대구 도시철도 3호선 수성못역에서 하차하면 호수 공원 입구까지 도보로 바로 연결됩니다.",
+          "transit_en": "Get off at Suseongmot Station (Daegu Metro Line 3) for direct walking access to the lake park.",
+          "winter_cautions_ko": "호수 주변은 야간에 수변 바람이 차갑고, 추운 날에는 나무 데크 위에 서리가 내려 미끄러울 수 있습니다.",
+          "winter_cautions_en": "Lakeside breezes feel chilly after sunset, and wooden boardwalks can develop frost on cold winter mornings and nights.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "대구관광안내 수성못",
+              "url": "https://tour.daegu.go.kr"
+            }
+          ]
+        }
+      ],
+      "signature_foods": [
+        {
+          "id": "DG_FOOD_01",
+          "name_ko": "대구 납작만두",
+          "name_en": "Daegu Napjak Mandu (Flat Dumplings)",
+          "description_ko": "얇은 만두피 안에 당면과 부추를 소량 넣고 반달 모양으로 납작하게 구워 간장·고춧가루를 뿌려 먹는 대구 특유의 분식입니다.",
+          "description_en": "Thin, half-moon dumplings lightly filled with glass noodles and chives, pan-fried flat and topped with soy sauce and chili flakes."
+        },
+        {
+          "id": "DG_FOOD_02",
+          "name_ko": "대구 따로국밥",
+          "name_en": "Daegu Ttaro Gukbap (Beef & Radish Soup with Separate Rice)",
+          "description_ko": "소고기와 무, 대파, 선지를 넣고 얼큰하게 끓인 국과 밥을 따로 담아내는 대구의 전통 국밥입니다.",
+          "description_en": "A hearty spicy beef and radish soup served with a separate bowl of steamed rice, originating from Daegu's traditional markets."
+        }
+      ]
+    },
+    {
+      "city_id": "POHANG",
+      "city_name_ko": "포항시",
+      "city_name_en": "Pohang",
+      "field_test_priority": true,
+      "spots": [
+        {
+          "id": "POHANG_01",
+          "name_ko": "환호공원 스페이스워크",
+          "name_en": "Hwanho Park Space Walk",
+          "summary_ko": "포항 환호공원 언덕 위에 설치된 대형 철제 체험형 조형물로, 롤러코스터 트랙을 닮은 계단길을 직접 걸어 올라가며 영일만 바다와 포항 시내를 조망할 수 있습니다. 포항의 철강 산업 정체성을 상징하는 현대 조형 랜드마크입니다.",
+          "summary_en": "Installed on a hilltop inside Hwanho Park, Space Walk is a monumental steel walk-on sculpture resembling a rollercoaster track that offers panoramic views of Yeongilman Bay and Pohang. It stands as a contemporary landmark reflecting Pohang's steelmaking heritage.",
+          "key_experiences": [
+            {
+              "ko": "철제 계단 조형물을 따라 걸으며 영일만 해안선과 포항 도심 조망하기",
+              "en": "Climb the elevated steel walkway for sweeping views over Yeongilman Bay and the Pohang coastline."
+            },
+            {
+              "ko": "일몰 시간대 조명이 켜지는 스페이스워크 야간 경관 감상하기",
+              "en": "See Space Walk illuminated after sunset against the evening sky."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "환호공원 스페이스워크",
+              "label_en": "Hwanho Park Space Walk",
+              "address_ko": "경상북도 포항시 북구 환호공원길 30",
+              "address_en": "30 Hwanhogongwon-gil, Buk-gu, Pohang-si, Gyeongsangbuk-do",
+              "map_query": "포항 스페이스워크"
+            },
+            {
+              "label_ko": "환호공원 제1주차장 (차량·택시 하차 지점)",
+              "label_en": "Hwanho Park Parking Lot 1 (Drop-off Point)",
+              "address_ko": "경상북도 포항시 북구 환호공원길 30",
+              "address_en": "30 Hwanhogongwon-gil, Buk-gu, Pohang-si, Gyeongsangbuk-do",
+              "map_query": "환호공원 제1주차장",
+              "verification_status": "PENDING"
+            }
+          ],
+          "transit_ko": "KTX 포항역 또는 포항시외버스터미널에서 시내버스나 택시로 환호공원 입구까지 이동한 뒤, 공원 내 오르막 산책로를 따라 도보로 올라갑니다. 포항은 도시철도가 없으므로 대중교통 이용 시 시내버스 또는 카카오 T·택시 연계가 가장 편리합니다.",
+          "transit_en": "From KTX Pohang Station or Pohang Intercity Bus Terminal, take a local bus or taxi to the Hwanho Park entrance, then walk uphill along the park trail. Because Pohang has no subway system, combining local buses with taxis is the most practical way to get around.",
+          "winter_cautions_ko": "스페이스워크는 바닥이 투과되는 철제 격자(그레이팅) 계단 구조이며, 강풍·우천·결빙·낙뢰 등 기상 악화 시 안전을 위해 출입이 즉시 통제됩니다. 높은 위치에서 바닷바람을 직접 맞으므로 방풍 외투를 착용하고, 공원 입구에서 조형물까지 경사로를 걸어야 하므로 미끄럼 방지 운동화를 착용해야 합니다.",
+          "winter_cautions_en": "Space Walk features open-grate steel stairs at high elevation and closes immediately during strong winds, rain, ice, or lightning. Dress warmly against coastal winds at the top and wear non-slip walking shoes for the uphill park path.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "포항시 문화관광 (포항여행)",
+              "url": "https://www.pohang.go.kr/phtour"
+            },
+            {
+              "name": "VISITKOREA Space Walk",
+              "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=34489"
+            }
+          ]
+        },
+        {
+          "id": "POHANG_02",
+          "name_ko": "호미곶 해맞이광장",
+          "name_en": "Homigot Sunrise Square",
+          "summary_ko": "한반도 동쪽 끝에 돌출된 호미반도 끝에 자리한 해안 광장으로, 바다 위와 육지에 마주 서 있는 '상생의 손' 조형물로 잘 알려져 있습니다. 탁 트인 동해 수평선과 국립등대박물관이 인접해 있습니다.",
+          "summary_en": "Situated at the eastern tip of the Homi Peninsula, Homigot Sunrise Square is famous for the 'Hands of Harmony' sculptures rising from both the sea and land. The open plaza overlooks the East Sea horizon and sits right beside the National Lighthouse Museum.",
+          "key_experiences": [
+            {
+              "ko": "동해 바다 위에 세워진 '상생의 손' 조형물과 수평선 감상하기",
+              "en": "View the 'Hands of Harmony' sculpture standing in the East Sea against the open horizon."
+            },
+            {
+              "ko": "광장 바로 옆 국립등대박물관과 해안 데크 산책로 둘러보기",
+              "en": "Explore the adjacent National Lighthouse Museum and coastal boardwalk."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "호미곶 해맞이광장",
+              "label_en": "Homigot Sunrise Square",
+              "address_ko": "경상북도 포항시 남구 호미곶면 해맞이로 136",
+              "address_en": "136 Haemaji-ro, Homigot-myeon, Nam-gu, Pohang-si, Gyeongsangbuk-do",
+              "map_query": "호미곶 해맞이광장"
+            },
+            {
+              "label_ko": "국립등대박물관",
+              "label_en": "National Lighthouse Museum",
+              "address_ko": "경상북도 포항시 남구 호미곶면 해맞이로150번길 20",
+              "address_en": "20 Haemaji-ro 150beon-gil, Homigot-myeon, Nam-gu, Pohang-si, Gyeongsangbuk-do",
+              "map_query": "국립등대박물관"
+            }
+          ],
+          "transit_ko": "포항 도심(죽도시장·포항시외버스터미널 등)에서 구룡포 방면 시내버스를 타고 환승해 호미곶으로 이동하거나, 구룡포까지 이동 후 택시를 연계하는 것이 효율적입니다. 포항 외곽 해안 반도 끝에 위치하므로 돌아오는 버스 시간표를 미리 확인해야 합니다.",
+          "transit_en": "Take a local bus from central Pohang (such as Jukdo Market or Pohang Intercity Bus Terminal) toward Guryongpo and transfer to Homigot, or take a taxi from Guryongpo. Because Homigot lies at the tip of the peninsula, check return bus timetables in advance.",
+          "winter_cautions_ko": "사방이 트인 해안 곶 지형으로 겨울철 해풍이 매우 강하게 불어 체감온도가 급격히 낮아집니다. 방풍 외투, 목도리, 장갑이 필수이며, 연말연시 해맞이 기간에는 교통 통제와 대규모 인파가 집중됩니다.",
+          "winter_cautions_en": "Located on an exposed coastal cape, Homigot experiences strong winter sea winds that make it feel much colder; bring windproof outerwear, a scarf, and gloves, and expect traffic controls around New Year's sunrise.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "포항시 문화관광 호미곶",
+              "url": "https://www.pohang.go.kr/phtour"
+            },
+            {
+              "name": "국립등대박물관",
+              "url": "https://www.lighthouse-museum.or.kr"
+            },
+            {
+              "name": "VISITKOREA Homigot",
+              "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=102702"
+            }
+          ]
+        },
+        {
+          "id": "POHANG_03",
+          "name_ko": "구룡포 일본인가옥거리",
+          "name_en": "Guryongpo Japanese House Street",
+          "summary_ko": "20세기 초 어업 이주민들이 정착하며 형성된 목조 가옥들이 보존된 포항 남구 구룡포항 인근의 근대 역사 거리입니다. 드라마 촬영지로 알려지면서 골목과 돌계단, 카페가 어우러진 산책 명소가 되었습니다.",
+          "summary_en": "Near Guryongpo Port in southern Pohang, this historic street preserves early 20th-century wooden houses built by Japanese fishing settlers. Now also recognized as a K-drama filming location, its lanes, stone steps, and small cafes form a compact walking district.",
+          "key_experiences": [
+            {
+              "ko": "구룡포 근대역사관과 목조 가옥 골목 및 구룡포공원 돌계단 걷기",
+              "en": "Walk through the preserved wooden-house lanes, Guryongpo Modern History Museum, and the stone stairs to Guryongpo Park."
+            },
+            {
+              "ko": "도보 거리의 구룡포항 수협 인근에서 대게·해산물 거리 둘러보기",
+              "en": "Stroll down to nearby Guryongpo Port to see local snow crab and seafood stalls."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "구룡포 일본인가옥거리 (구룡포근대역사관)",
+              "label_en": "Guryongpo Japanese House Street (Modern History Museum)",
+              "address_ko": "경상북도 포항시 남구 구룡포읍 구룡포길 153-1",
+              "address_en": "153-1 Guryongpo-gil, Guryongpo-eup, Nam-gu, Pohang-si, Gyeongsangbuk-do",
+              "map_query": "구룡포 일본인가옥거리"
+            },
+            {
+              "label_ko": "구룡포항",
+              "label_en": "Guryongpo Port",
+              "address_ko": "경상북도 포항시 남구 구룡포읍 호미로 222 일대",
+              "address_en": "Around 222 Homi-ro, Guryongpo-eup, Nam-gu, Pohang-si, Gyeongsangbuk-do",
+              "map_query": "구룡포항"
+            }
+          ],
+          "transit_ko": "포항시외버스터미널 또는 죽도시장 정류장에서 구룡포 방면 시내버스를 타면 구룡포환승센터 인근에 하차해 도보로 바로 이동할 수 있습니다. 호미곶과 같은 해안 노선상에 있어 두 곳을 하루에 묶어 이동하기 좋습니다.",
+          "transit_en": "Take a local bus bound for Guryongpo from Pohang Intercity Bus Terminal or Jukdo Market, get off near Guryongpo Transfer Center, and walk directly to the street. It lies along the same coastal corridor as Homigot, making the two easy to combine.",
+          "winter_cautions_ko": "거리 위쪽 구룡포공원으로 이어지는 돌계단 구간은 경사가 가파르고 폭이 좁으므로 겨울철 강우·결빙 시 난간을 잡고 천천히 이동해야 합니다.",
+          "winter_cautions_en": "The stone stairway leading up to Guryongpo Park is steep and narrow; hold the handrail and step carefully if wet or icy in winter.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "포항시 문화관광 구룡포",
+              "url": "https://www.pohang.go.kr/phtour"
+            }
+          ]
+        }
+      ],
+      "signature_foods": [
+        {
+          "id": "PH_FOOD_01",
+          "name_ko": "포항 물회",
+          "name_en": "Pohang Mulhoe (Chilled Spicy Raw Fish Soup)",
+          "description_ko": "신선한 제철 활어회와 채 썬 채소에 매콤새콤한 고추장 양념과 시원한 육수·얼음을 부어 국수나 밥과 함께 먹는 포항 대표 해산물 요리입니다.",
+          "description_en": "Fresh sliced raw fish and julienned vegetables served in an icy, tangy red-pepper broth alongside noodles or steamed rice."
+        },
+        {
+          "id": "PH_FOOD_02",
+          "name_ko": "구룡포 과메기",
+          "name_en": "Guryongpo Gwamegi (Winter Half-Dried Herring/Saury)",
+          "description_ko": "겨울철 동해 바닷바람에 얼렸다 녹이기를 반복하며 말린 꽁치나 청어를 김, 미역, 쪽파, 마늘과 함께 쌈으로 싸 먹는 포항의 겨울 대표 별미입니다.",
+          "description_en": "Pohang's quintessential winter delicacy—Pacific saury or herring repeatedly frozen and thawed in coastal winter winds, wrapped in seaweed with green onions and garlic."
+        }
+      ]
+    },
+    {
+      "city_id": "YANGSAN",
+      "city_name_ko": "양산시",
+      "city_name_en": "Yangsan",
+      "field_test_priority": true,
+      "spots": [
+        {
+          "id": "YANGSAN_01",
+          "name_ko": "영축총림 통도사",
+          "name_en": "Tongdosa Temple",
+          "summary_ko": "유네스코 세계유산 '산사, 한국의 산지승원'에 등재된 천년 고찰로, 부처의 진신사리를 모셔 대웅전에 불상이 없는 불보사찰입니다. 일주문에서 사찰까지 이어지는 울창한 소나무 숲길인 무풍한송로가 인상적입니다.",
+          "summary_en": "Inscribed as part of the UNESCO World Heritage 'Sansa, Buddhist Mountain Monasteries in Korea,' Tongdosa is known as the Buddha Jewel Temple because it enshrines true relics of the Buddha rather than a statue in its main hall. The approach follows Mupung Hansongno, a tranquil pine-forest path.",
+          "key_experiences": [
+            {
+              "ko": "소나무 숲길 무풍한송로를 걸어 통도사 경내와 금강계단 관람하기",
+              "en": "Walk along the Mupung Hansongno pine path to explore the temple grounds and Geumgang Gyedan ordination platform."
+            },
+            {
+              "ko": "경내 성보박물관에서 불교 미술과 사찰 문화유산 살펴보기",
+              "en": "Visit the Tongdosa Seongbo Museum inside the complex to view Buddhist art and heritage artifacts."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "통도사",
+              "label_en": "Tongdosa Temple",
+              "address_ko": "경상남도 양산시 하북면 통도사로 108",
+              "address_en": "108 Tongdosa-ro, Habuk-myeon, Yangsan-si, Gyeongsangnam-do",
+              "map_query": "양산 통도사"
+            },
+            {
+              "label_ko": "통도사 산문 (무풍한송로 입구)",
+              "label_en": "Tongdosa Main Gate (Mupung Hansongno Entrance)",
+              "address_ko": "경상남도 양산시 하북면 통도사로 108",
+              "address_en": "108 Tongdosa-ro, Habuk-myeon, Yangsan-si, Gyeongsangnam-do",
+              "map_query": "통도사 매표소"
+            }
+          ],
+          "transit_ko": "KTX 울산역(통도사)에서 시내버스(리무진·일반버스 노선) 또는 택시로 이동하거나, 부산 도시철도 1호선 노포역 인근 부산종합버스터미널에서 통도사(신평버스터미널)행 시외버스를 타고 하차 후 도보로 이동할 수 있습니다. 신평버스터미널 하차 시 산문까지 도보 접근성이 좋습니다.",
+          "transit_en": "Reachable by local bus or taxi from KTX Ulsan (Tongdosa) Station, or by taking an intercity bus from Busan Central Bus Terminal (near Nopo Station on Busan Metro Line 1) to Sinpyeong Bus Terminal, which sits within easy walking distance of the temple gate.",
+          "winter_cautions_ko": "산자락 숲길과 사찰 마당은 도심보다 기온이 낮고 그늘진 돌바닥과 흙길에 서리가 낄 수 있습니다. 사찰 내 참배 구역에서는 정숙을 유지하고 내부 촬영 제한 안내를 준수해야 합니다.",
+          "winter_cautions_en": "Shaded forest trails and stone courtyards are colder than central city areas and can develop frost; maintain quiet etiquette in worship areas and follow indoor photography restrictions.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "영축총림 통도사",
+              "url": "https://www.tongdosa.or.kr"
+            },
+            {
+              "name": "양산시 문화관광",
+              "url": "https://www.yangsan.go.kr/tour"
+            }
+          ]
+        },
+        {
+          "id": "YANGSAN_02",
+          "name_ko": "홍룡폭포 (홍룡사)",
+          "name_en": "Hongnyong Falls (Hongnyongsa Temple)",
+          "summary_ko": "양산 홍룡사 인근의 산속 폭포입니다. 계단을 오르며 사찰과 계곡 풍경을 만날 수 있습니다.",
+          "summary_en": "A mountain waterfall near Hongnyongsa Temple in Yangsan. Follow the steps to enjoy the temple and valley scenery.",
+          "key_experiences": [
+            {
+              "ko": "홍룡사 경내 계단을 올라 3단 암벽을 타고 떨어지는 홍룡폭포 감상하기",
+              "en": "Climb the temple steps at Hongnyongsa to view the three-tiered waterfall up close."
+            },
+            {
+              "ko": "천성산 계곡의 바위와 사찰 전각이 어우러진 고요한 산사 분위기 느끼기",
+              "en": "Experience the quiet mountain sanctuary where temple halls sit beside rocky valley cliffs."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "홍룡폭포 / 홍룡사",
+              "label_en": "Hongnyong Falls / Hongnyongsa Temple",
+              "address_ko": "경상남도 양산시 상북면 홍룡로 372",
+              "address_en": "372 Hongnyong-ro, Sangbuk-myeon, Yangsan-si, Gyeongsangnam-do",
+              "map_query": "양산 홍룡폭포"
+            }
+          ],
+          "transit_ko": "부산 도시철도 2호선 양산역 인근 환승센터 또는 시내버스 정류장에서 상북면(대석리) 방면 마을버스·시내버스로 이동하거나, 양산역에서 택시를 이용하는 것이 가장 편리합니다. 마을버스 배차 간격이 길어 택시 왕복 또는 사전 시간 확인이 안전합니다.",
+          "transit_en": "From Yangsan Station (Busan Metro Line 2), take a local village bus toward Sangbuk-myeon (Daeseok-ri) or take a taxi directly to the temple. Because village buses run infrequently, taking a taxi or checking return bus schedules beforehand is recommended.",
+          "winter_cautions_ko": "겨울철 기온이 영하로 떨어지면 폭포 물보라가 얼어붙어 주변 돌계단과 보행로가 매우 미끄럽습니다. 폭포 바로 아래 접근 시 빙판 낙상 사고에 각별히 주의하고 미끄럼 방지 신발을 착용해야 합니다.",
+          "winter_cautions_en": "In sub-zero winter temperatures, waterfall spray freezes onto the surrounding stone stairs and walkways, creating severe slip hazards; wear high-traction footwear and step carefully near the falls.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "양산시 문화관광 홍룡폭포",
+              "url": "https://www.yangsan.go.kr/tour"
+            },
+            {
+              "name": "양산시 홍룡폭포",
+              "url": "https://yangsan.go.kr/tour/spot/view.do?idx=20&mid=0201020000"
+            }
+          ]
+        },
+        {
+          "id": "YANGSAN_03",
+          "name_ko": "황산공원",
+          "name_en": "Hwangsan Park",
+          "summary_ko": "낙동강변 물금읍 일대에 조성된 대규모 수변 생태 공원으로, 평탄한 산책로와 자전거길, 낙동강 전망 공간을 갖추고 있습니다. 강변의 탁 트인 시야와 계절별 초화 단지를 따라 여유롭게 걷기 좋습니다.",
+          "summary_en": "Stretching along the Nakdonggang River in Mulgeum-eup, Hwangsan Park is a broad riverside ecological park featuring flat walking trails, cycling paths, and river viewpoints. Its open waterfront offers a relaxed setting for leisurely walks.",
+          "key_experiences": [
+            {
+              "ko": "낙동강 수변 산책로와 전망 데크를 따라 평탄한 강변 걷기",
+              "en": "Walk along the flat Nakdonggang riverside promenades and viewing decks."
+            },
+            {
+              "ko": "물금역 인근 강변 정원과 철길 옆 산책 구간 둘러보기",
+              "en": "Explore the riverside garden paths and scenic rail-side walkways near Mulgeum Station."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "황산공원 (중부광장 일대)",
+              "label_en": "Hwangsan Park (Central Plaza)",
+              "address_ko": "경상남도 양산시 물금읍 물금리 162-1 일대",
+              "address_en": "Around 162-1 Mulgeum-ri, Mulgeum-eup, Yangsan-si, Gyeongsangnam-do",
+              "map_query": "양산 황산공원"
+            },
+            {
+              "label_ko": "물금역 (철도·보행육교 연계)",
+              "label_en": "Mulgeum Station (Rail & Pedestrian Overpass Access)",
+              "address_ko": "경상남도 양산시 물금읍 황산로 347",
+              "address_en": "347 Hwangsan-ro, Mulgeum-eup, Yangsan-si, Gyeongsangnam-do",
+              "map_query": "물금역"
+            }
+          ],
+          "transit_ko": "경부선 열차(KTX·ITX-새마을·무궁화호 일부 정차)가 정차하는 물금역에서 보행육교를 건너면 황산공원으로 바로 진입할 수 있습니다. 부산 도시철도 2호선 증산역 또는 양산역에서는 시내버스나 택시로 연계할 수 있습니다.",
+          "transit_en": "Cross the pedestrian overpass directly from Mulgeum Station (served by Gyeongbu Line trains including select KTX, ITX-Saemaeul, and Mugunghwa services) to enter Hwangsan Park. You can also connect via local bus or taxi from Jeungsan or Yangsan Station on Busan Metro Line 2.",
+          "winter_cautions_ko": "낙동강변의 넓은 평지 공원으로 겨울철 강바람이 거세고 그늘이 적으므로 방풍 의류와 모자·장갑을 준비하는 것이 좋습니다.",
+          "winter_cautions_en": "Because the park is wide and open along the Nakdonggang River, winter river winds can be brisk; bring windproof outerwear, a hat, and gloves.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "양산시 문화관광 황산공원",
+              "url": "https://www.yangsan.go.kr/tour"
+            },
+            {
+              "name": "한국철도공사 코레일",
+              "url": "https://www.letskorail.com"
+            }
+          ]
+        }
+      ],
+      "signature_foods": [
+        {
+          "id": "YS_FOOD_01",
+          "name_ko": "양산 통도사 산채비빔밥",
+          "name_en": "Tongdosa Sanchae Bibimbap (Mountain Vegetable Bibimbap)",
+          "description_ko": "통도사 인근 산채 식당가에서 제철 산나물과 버섯, 고추장을 곁들여 내는 담백하고 건강한 향토 비빔밥입니다.",
+          "description_en": "A wholesome regional bibimbap served near Tongdosa Temple featuring seasoned mountain greens, mushrooms, and chili paste."
+        },
+        {
+          "id": "YS_FOOD_02",
+          "name_ko": "원동 매실국수",
+          "name_en": "Wondong Maesil Guksu (Plum-Infused Noodles)",
+          "description_ko": "원동 매화 관련 행사에서 소개된 매실국수입니다. 상시 판매 여부는 확인이 필요합니다.",
+          "description_en": "Plum noodles featured at a Wondong plum blossom event; year-round availability is not confirmed.",
+          "official_sources": [
+            {
+              "name": "양산시 원동 행사",
+              "url": "https://www.yangsan.go.kr/tour/event/view.do?idx=5&mid=0101040000"
+            }
+          ],
+          "verification_status": "EVENT_ONLY"
+        }
+      ]
+    },
+    {
+      "city_id": "ULSAN",
+      "city_name_ko": "울산광역시",
+      "city_name_en": "Ulsan",
+      "field_test_priority": false,
+      "spots": [
+        {
+          "id": "ULSAN_01",
+          "name_ko": "대왕암공원",
+          "name_en": "Daewangam Park",
+          "summary_ko": "동해안으로 뻗은 기암괴석과 울창한 해송 숲이 어우러진 울산 동구의 해안 공원입니다. 바다 위 바위섬을 잇는 철제 다리와 바다 위를 가로지르는 출렁다리가 함께 조성되어 있습니다.",
+          "summary_en": "Located in Ulsan's Dong-gu district, Daewangam Park pairs dramatic coastal rock formations with a century-old pine forest. Visitors can walk across a steel bridge to the offshore sea rocks as well as an oceanfront suspension bridge.",
+          "key_experiences": [
+            {
+              "ko": "해송 숲길을 지나 바다 위 기암괴석으로 이어지는 대왕암 인도교 건너기",
+              "en": "Walk through the coastal pine forest and cross the pedestrian bridge onto Daewangam's offshore sea rocks."
+            },
+            {
+              "ko": "바다 위 절벽을 연결하는 대왕암공원 출렁다리 체험하기",
+              "en": "Cross the Daewangam Park Suspension Bridge suspended above the coastal cove."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "대왕암공원",
+              "label_en": "Daewangam Park",
+              "address_ko": "울산광역시 동구 등대로 95",
+              "address_en": "95 Deungdae-ro, Dong-gu, Ulsan",
+              "map_query": "울산 대왕암공원"
+            }
+          ],
+          "transit_ko": "KTX 울산역 또는 태화강역·울산시외버스터미널에서 동구 방면 시내버스나 택시로 이동해 대왕암공원 입구에 하차합니다.",
+          "transit_en": "Take a local bus or taxi bound for Dong-gu from KTX Ulsan Station, Taehwagang Station, or Ulsan Intercity Bus Terminal to the Daewangam Park entrance.",
+          "winter_cautions_ko": "해안 절벽과 바위섬 위 인도교는 바람이 강하고 바닷물 튀김으로 노면이 젖어 미끄러울 수 있으며, 기상 악화 시 출렁다리 운영이 제한될 수 있습니다.",
+          "winter_cautions_en": "Coastal cliffs and rock bridges experience strong winds and wet, slippery surfaces from sea spray; the suspension bridge may close during severe weather.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "울산 동구 대왕암공원",
+              "url": "https://daewangam.donggu.ulsan.kr"
+            }
+          ]
+        },
+        {
+          "id": "ULSAN_02",
+          "name_ko": "태화강 국가정원",
+          "name_en": "Taehwagang National Garden",
+          "summary_ko": "울산 도심을 가로지르는 태화강 변에 조성된 대한민국 제2호 국가정원으로, 십리대숲이라 불리는 대나무 숲길이 핵심 명소입니다. 평탄한 수변 정원 동선이 잘 정비되어 있어 남녀노소 걷기 편합니다.",
+          "summary_en": "Designated as South Korea's second national garden along the Taehwagang River in central Ulsan, this park is famous for its dense Simni Bamboo Grove. Flat, well-maintained riverside paths make it accessible for travelers of all ages.",
+          "key_experiences": [
+            {
+              "ko": "하늘을 가릴 만큼 울창한 십리대숲 산책로 걷기",
+              "en": "Stroll through the towering Simni Bamboo Grove along the riverbank."
+            },
+            {
+              "ko": "태화강 수변 정원과 은하수길 야간 경관 감상하기",
+              "en": "Walk the riverside gardens and view the illuminated Milky Way bamboo path after dusk."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "태화강 국가정원",
+              "label_en": "Taehwagang National Garden",
+              "address_ko": "울산광역시 중구 태화강국가정원길 154",
+              "address_en": "154 Taehwaganggukgajeongwon-gil, Jung-gu, Ulsan",
+              "map_query": "태화강 국가정원"
+            }
+          ],
+          "transit_ko": "태화강역 또는 울산시외버스터미널에서 시내버스나 택시로 이동합니다.",
+          "transit_en": "Easily reached by local bus or taxi from Taehwagang Station (Donghae Line metropolitan rail & Mugunghwa trains) or Ulsan Intercity Bus Terminal.",
+          "winter_cautions_ko": "대나무 숲 내부는 바람을 막아주지만 강변 개방 구간은 겨울 바람이 차가우므로 겹쳐 입기 복장이 적합합니다.",
+          "winter_cautions_en": "While the bamboo grove shelters against wind, open riverside paths can be chilly in winter; dress in warm layers.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "울산광역시 태화강 국가정원",
+              "url": "https://garden.ulsan.go.kr"
+            }
+          ]
+        },
+        {
+          "id": "ULSAN_03",
+          "name_ko": "장생포 고래문화마을",
+          "name_en": "Jangsaengpo Whale Culture Village",
+          "summary_ko": "과거 포경 산업의 중심지였던 장생포 어촌 마을의 옛 모습을 재현한 문화 테마 공간입니다. 인접한 장생포고래박물관과 고래바다여행선 선착장 등을 한 권역에서 둘러볼 수 있습니다.",
+          "summary_en": "Recreated on the hills above Jangsaengpo Port, this open-air cultural village portrays life in Ulsan's historic whaling town. It sits adjacent to the Jangsaengpo Whale Museum and harbor promenade.",
+          "key_experiences": [
+            {
+              "ko": "1960~70년대 장생포 어촌 골목을 재현한 고래문화마을 산책하기",
+              "en": "Walk through recreated 1960s–70s fishing village alleys inside Whale Culture Village."
+            },
+            {
+              "ko": "인근 장생포고래박물관과 항구 수변 산책로 함께 둘러보기",
+              "en": "Visit the neighboring Jangsaengpo Whale Museum and harbor waterfront."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "장생포 고래문화마을",
+              "label_en": "Jangsaengpo Whale Culture Village",
+              "address_ko": "울산광역시 남구 장생포고래로 244",
+              "address_en": "244 Jangsaengpogorae-ro, Nam-gu, Ulsan",
+              "map_query": "장생포 고래문화마을",
+              "verification_status": "PENDING"
+            },
+            {
+              "label_ko": "장생포고래박물관",
+              "label_en": "Jangsaengpo Whale Museum",
+              "address_ko": "울산광역시 남구 장생포고래로 244",
+              "address_en": "244 Jangsaengpogorae-ro, Nam-gu, Ulsan",
+              "map_query": "장생포고래박물관",
+              "verification_status": "PENDING"
+            }
+          ],
+          "transit_ko": "태화강역 또는 울산시외버스터미널에서 장생포 방면 시내버스나 택시로 이동합니다.",
+          "transit_en": "Take a local bus or taxi bound for Jangsaengpo from Taehwagang Station or Ulsan Intercity Bus Terminal.",
+          "winter_cautions_ko": "고래문화마을은 언덕 경사 지형에 조성되어 있어 오르막과 계단이 많으며, 항구 인접 지역으로 겨울 해풍에 대비한 복장이 필요합니다.",
+          "winter_cautions_en": "Built on a hillside, the village has steep slopes and stairs; wear non-slip shoes and dress warmly against harbor winds.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "장생포고래문화특구",
+              "url": "https://www.whalecity.kr"
+            }
+          ]
+        }
+      ],
+      "signature_foods": [
+        {
+          "id": "US_FOOD_01",
+          "name_ko": "언양·봉계 불고기",
+          "name_en": "Eonyang & Bonggye Bulgogi",
+          "description_ko": "한우 암소를 얇게 썰어 양념한 뒤 석쇠에 구워 숯불 향을 입힌 울산 대표 한우 요리입니다.",
+          "description_en": "Thinly sliced marinated Korean beef grilled over charcoal on a wire rack for a smoky flavor."
+        },
+        {
+          "id": "US_FOOD_02",
+          "name_ko": "울산 쫀드기 (구운 쫀드기)",
+          "name_en": "Ulsan Grilled Jjondeugi",
+          "description_ko": "옥수수·밀가루 반죽을 납작하게 말린 간식을 불에 구워 라면 스프나 설탕 시즈닝을 뿌려 먹는 울산 로컬 길거리 간식입니다.",
+          "description_en": "Chewy grain strips grilled until crisp and dusted with savory-sweet seasoning, a nostalgic Ulsan street snack."
+        }
+      ]
+    }
+  ],
+  "review_date": "2026-12-08",
+  "review_note": "ROMI: structural validation complete, partial independent fact check only. Suppress unverified address details, operating schedules, transit claims, facility claims and links until verified; no blanket approval. Existing regional hierarchy and IDs must be preserved."
+}

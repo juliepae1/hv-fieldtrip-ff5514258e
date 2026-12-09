@@ -1,0 +1,131 @@
+{
+  "project_version": "2.1.0-mvp",
+  "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+  "recovery_status": {
+    "batch001_original_27_items_recovered": false,
+    "legacy_ids_invented": false,
+    "note": "legacy_batch001_id remains null until ROMI recovers the original 2026-12-03 BATCH 001 JSON."
+  },
+  "mappings": [
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_VISA_KETA",
+      "category": "BEFORE_YOU_GO",
+      "mapping_reason": "Separated K-ETA from e-Arrival Card"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_ENTRY_ARRIVAL_CARD",
+      "category": "BEFORE_YOU_GO",
+      "mapping_reason": "Separated electronic/paper arrival card from K-ETA"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_CONN_AIRPORT_WIFI",
+      "category": "FIRST_24_HOURS",
+      "mapping_reason": "Added airport free Wi-Fi guidance for initial load"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_CONN_SIM_ESIM",
+      "category": "FIRST_24_HOURS",
+      "mapping_reason": "Added SIM/eSIM pickup and voice limitation check"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_AIRPORT_INFO_ICN",
+      "category": "FIRST_24_HOURS",
+      "mapping_reason": "Official Incheon Airport portal"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_AIRPORT_INFO_REGIONAL",
+      "category": "FIRST_24_HOURS",
+      "mapping_reason": "Official Korea Airports Corp portal covering GMP, PUS, CJU, and OTHER_AIRPORT"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_RAIL_AREX",
+      "category": "TRANSPORT",
+      "mapping_reason": "Separated AREX Airport Railroad from KORAIL intercity trains"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_TRAIN_KORAIL",
+      "category": "TRANSPORT",
+      "mapping_reason": "KORAIL intercity/KTX portal"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_TRAIN_SRT",
+      "category": "TRANSPORT",
+      "mapping_reason": "Retained for independent verification of KTX-SRT portal transition"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_BUS_AIRPORT_LIMO",
+      "category": "TRANSPORT",
+      "mapping_reason": "Separated airport limousine bus from KOBUS express bus"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_BUS_KOBUS",
+      "category": "TRANSPORT",
+      "mapping_reason": "Intercity express bus terminal booking only"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_TRANSIT_TMONEY",
+      "category": "TRANSPORT",
+      "mapping_reason": "Separated physical cash top-up vs mobile transit payment"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_MAP_NAVER",
+      "category": "EXPLORE_AND_MAPS",
+      "mapping_reason": "Local map navigation alternative"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_MAP_KAKAO",
+      "category": "EXPLORE_AND_MAPS",
+      "mapping_reason": "Local map navigation alternative"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_LIFE_PAPAGO",
+      "category": "DAILY_LIFE",
+      "mapping_reason": "Korean translation support"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_MED_EGEN",
+      "category": "DAILY_LIFE",
+      "mapping_reason": "National Emergency Medical Portal for hospital/pharmacy lookup"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_SOS_112",
+      "category": "HELP_AND_SOS",
+      "mapping_reason": "Police emergency dispatch channel"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_SOS_119",
+      "category": "HELP_AND_SOS",
+      "mapping_reason": "Fire and medical ambulance emergency dispatch channel"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_HELP_1330",
+      "category": "HELP_AND_SOS",
+      "mapping_reason": "Non-emergency Korea Travel Helpline"
+    },
+    {
+      "legacy_batch001_id": null,
+      "canonical_service_id": "KR_HELP_EMBASSY_DIR",
+      "category": "HELP_AND_SOS",
+      "mapping_reason": "Foreign diplomatic missions directory in Korea"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "file_name": "MISSION_07_SEOUL_TOP_PICKS.json",
+  "pack_id": "MISSION_07_SEOUL_TOP_PICKS",
+  "title": "SEOUL TOP PICKS",
+  "version": "1.0.0-beta",
+  "created_at": "2026-12-08T09:43:00+09:00",
+  "owner": "HELLO VOYAGER GLOBAL (JULIE & ROMI)",
+  "researcher": "GEMINI",
+  "workflow_gate": "AWAITING_ROMI_3_STAGE_REVIEW_DO_NOT_DEPLOY_TO_CLO",
+  "architecture_rules": {
+    "new_places_added": 0,
+    "new_photos_added": 0,
+    "linking_policy": "REFERENCE_EXISTING_VERIFIED_IDS_ONLY_FROM_MISSIONS_01_TO_06",
+    "max_picks_per_theme": 3,
+    "zero_extra_cost": true
+  },
+  "themes": [
+    {
+      "theme_id": "PICK_THEME_01",
+      "theme_en": "FIRST TIME IN SEOUL",
+      "theme_ko": "서울이 처음이라면",
+      "theme_intro_ko": "600년 고궁의 역사와 도심 파노라마 전망, 현대 서울의 라이프스타일을 가장 효율적인 동선으로 만나는 입문 코스입니다.",
+      "theme_intro_en": "An essential introduction pairing a 600-year royal palace, panoramic city views, and modern Seoul lifestyle along an easy transit route.",
+      "route_note_ko": "광화문·경복궁 권역에서 남산타워로 이동한 뒤, 5호선을 타고 여의도 한강·더현대 서울로 이어지는 직관적인 도심 동선입니다.",
+      "route_note_en": "Connects smoothly from Gwanghwamun and Gyeongbokgung to Namsan, then west via Subway Line 5 to Yeouido.",
+      "picks": [
+        {
+          "linked_id": "SEOUL_EYE_01",
+          "source_mission": "MISSION_01",
+          "name_ko": "경복궁",
+          "name_en": "Gyeongbokgung Palace",
+          "reason_ko": "현대 빌딩 숲과 북악산을 배경으로 조선 왕조의 건축미와 수문장 교대의식을 한눈에 만날 수 있는 서울 여행의 출발점입니다.",
+          "reason_en": "The natural starting point for Seoul, showcasing Joseon royal architecture and the guard ceremony framed by modern towers and Bugaksan Mountain."
+        },
+        {
+          "linked_id": "SEOUL_EYE_02",
+          "source_mission": "MISSION_01",
+          "name_ko": "N서울타워 & 남산공원",
+          "name_en": "N Seoul Tower & Namsan Park",
+          "reason_ko": "한강을 중심으로 나뉜 서울의 입체적인 도시 지형과 해 질 녘 360도 파노라마 야경을 가장 직관적으로 이해할 수 있습니다.",
+          "reason_en": "Offers 360-degree sunset and night views that clearly reveal how the Han River divides Seoul's urban landscape."
+        },
+        {
+          "linked_id": "SEOUL_EYE_03",
+          "source_mission": "MISSION_01",
+          "name_ko": "더현대 서울",
+          "name_en": "The Hyundai Seoul",
+          "reason_ko": "실내 정원과 미식 홀, 최신 K-패션·뷰티 트렌드가 결합되어 오늘날 서울의 감각적인 도시 문화를 압축적으로 경험할 수 있습니다.",
+          "reason_en": "Combines sunlit indoor gardens, gourmet food halls, and contemporary Korean fashion and beauty under one roof."
+        }
+      ]
+    },
+    {
+      "theme_id": "PICK_THEME_02",
+      "theme_en": "SOLO TRAVEL",
+      "theme_ko": "혼자 여행한다면",
+      "theme_intro_ko": "혼자서도 부담 없이 걷고 사색하며 현지인의 일상 속으로 자연스럽게 스며들 수 있는 안전한 산책·체험 코스입니다.",
+      "theme_intro_en": "Walkable neighborhoods and self-paced cultural stops where solo travelers can comfortably explore, reflect, and blend into daily Seoul life.",
+      "route_note_ko": "홍대입구역에서 경의선숲길·망원시장 권역을 도보로 잇거나, 도심 청계천 물길을 따라 혼자만의 속도로 산책하기 좋습니다.",
+      "route_note_en": "Ideal for unhurried walking around Hongik Univ. Station and Mangwon, or a self-paced downtown stroll along Cheonggyecheon.",
+      "picks": [
+        {
+          "linked_id": "SEOUL_EYE_12",
+          "source_mission": "MISSION_01",
+          "name_ko": "경의선숲길 (연남동 구간)",
+          "name_en": "Gyeongui Line Forest Park (Yeonnam-dong)",
+          "reason_ko": "옛 철길을 따라 이어진 공원과 골목의 작은 독립서점·카페 덕분에 혼자서도 편안하게 로컬 분위기를 즐길 수 있습니다.",
+          "reason_en": "A relaxed linear park lined with independent bookshops and small cafes that makes solo strolling feel effortless and welcoming."
+        },
+        {
+          "linked_id": "SEOUL_EYE_09",
+          "source_mission": "MISSION_01",
+          "name_ko": "청계천 & 세운상가",
+          "name_en": "Cheonggyecheon Stream & Sewoon Sangga",
+          "reason_ko": "도심 한복판을 흐르는 안전한 물길 산책로와 세운상가 공중보행로를 걸으며 서울의 과거와 현재를 혼자만의 속도로 관찰할 수 있습니다.",
+          "reason_en": "Follows a safe sunken downtown stream and elevated walkway to observe Seoul's postwar history and modern skyline at your own pace."
+        },
+        {
+          "linked_id": "EXP_KR_03",
+          "source_mission": "MISSION_03",
+          "name_ko": "진관사 외국인 템플스테이 체험",
+          "name_en": "Jingwansa Temple Official Foreigner Templestay",
+          "reason_ko": "북한산 자락 천년 고찰의 고요한 분위기 속에서 혼자만의 차담과 참선, 사찰음식을 통해 온전한 재충전의 시간을 가질 수 있습니다.",
+          "reason_en": "Provides a serene solo retreat into meditation, tea conversation, and monastic cuisine at a historic mountain temple near the city."
+        }
+      ]
+    },
+    {
+      "theme_id": "PICK_THEME_03",
+      "theme_en": "K-CULTURE & K-POP",
+      "theme_ko": "한국 문화와 한류를 좋아한다면",
+      "theme_intro_ko": "드라마 명장면의 실제 배경부터 예약 없이 즐기는 무료 K-POP 미디어 체험과 공식 앨범 쇼핑까지 한 번에 연결한 한류 코스입니다.",
+      "theme_intro_en": "A dedicated Korean Wave route linking iconic K-drama filming spots, free interactive K-pop sets, and official album shopping.",
+      "route_note_ko": "시청·청계천 일대의 덕수궁 돌담길과 하이커 그라운드를 도보로 먼저 둘러본 뒤, 지하철 2호선으로 삼성역 코엑스까지 편리하게 이동할 수 있습니다.",
+      "route_note_en": "Walk between Deoksugung Doldam-gil and HiKR Ground downtown, then take Subway Line 2 directly to Samseong Station for COEX.",
+      "picks": [
+        {
+          "linked_id": "EXP_KR_05",
+          "source_mission": "MISSION_03",
+          "name_ko": "하이커 그라운드 (HiKR Ground) K-POP 무료 체험",
+          "name_en": "HiKR Ground Free K-POP Experience",
+          "reason_ko": "입장료나 사전 예약 없이 대형 미디어월과 뮤직비디오 세트장에서 직접 K-POP 퍼포먼스 영상을 촬영할 수 있는 공식 체험관입니다.",
+          "reason_en": "Offers free walk-in access to interactive media walls and K-pop music video sets where fans can film their own clips."
+        },
+        {
+          "linked_id": "SCREEN_SEOUL_02",
+          "source_mission": "MISSION_02",
+          "name_ko": "덕수궁 돌담길 & 정동길",
+          "name_en": "Deoksugung Stone Wall Road (Jeongdong-gil)",
+          "reason_ko": "드라마 〈도깨비〉와 〈이상한 변호사 우영우〉의 실제 촬영지로, 고궁 돌담과 가로수가 어우러진 낭만적인 산책길을 직접 걸어볼 수 있습니다.",
+          "reason_en": "Walk the exact stone-wall pathway featured in Goblin and Extraordinary Attorney Woo beside Deoksugung Palace."
+        },
+        {
+          "linked_id": "SHOP_KR_11",
+          "source_mission": "MISSION_05",
+          "name_ko": "케이타운포유 코엑스",
+          "name_en": "Ktown4u COEX",
+          "reason_ko": "공식 K-POP 음반과 응원봉, 아티스트 팝업 스토어가 한곳에 모여 있어 팬 문화를 생생하게 경험하고 기념품을 구매하기 좋습니다.",
+          "reason_en": "Brings together official K-pop albums, lightsticks, and artist pop-ups in one dedicated multi-floor space."
+        }
+      ]
+    },
+    {
+      "theme_id": "PICK_THEME_04",
+      "theme_en": "LIVE LIKE A LOCAL",
+      "theme_ko": "서울 사람처럼 하루를 보내고 싶다면",
+      "theme_intro_ko": "관광객 중심 명소를 벗어나 서울 시민들이 실제로 장을 보고, 산책하며, 퇴근 후 저녁 시간을 보내는 생활 밀착형 코스입니다.",
+      "theme_intro_en": "Step beyond standard sightseeing into the markets, parks, and creative alleys where Seoul residents shop, walk, and unwind.",
+      "route_note_ko": "마포구 망원시장과 망원한강공원을 도보 10분 동선으로 묶어 피크닉을 즐기거나, 성수동 골목과 서울숲을 함께 산책하기 좋습니다.",
+      "route_note_en": "Pair Mangwon Market with a 10-minute walk to Mangwon Hangang Park, or spend an afternoon strolling Seongsu's alleys and Seoul Forest.",
+      "picks": [
+        {
+          "linked_id": "SEOUL_EYE_10",
+          "source_mission": "MISSION_01",
+          "name_ko": "망원시장 & 망원한강공원",
+          "name_en": "Mangwon Market & Mangwon Hangang Park",
+          "reason_ko": "동네 주민들이 찾는 전통시장에서 합리적인 가격에 간식을 고른 뒤, 도보 10분 거리의 한강공원에서 현지인처럼 피크닉을 즐길 수 있습니다.",
+          "reason_en": "Pick up affordable street snacks at a neighborhood market and walk ten minutes to enjoy a relaxed riverside picnic like a local."
+        },
+        {
+          "linked_id": "SEOUL_EYE_11",
+          "source_mission": "MISSION_01",
+          "name_ko": "성수동 연무장길 & 서울숲",
+          "name_en": "Seongsu-dong Yeonmujang-gil & Seoul Forest",
+          "reason_ko": "붉은 벽돌 공장 골목의 트렌디한 카페와 서울숲의 울창한 산책로가 맞닿아 있어 현재 서울 젊은 세대의 라이프스타일을 가장 생생하게 보여줍니다.",
+          "reason_en": "Blends red-brick factory cafes with leafy forest trails, capturing the everyday lifestyle of young Seoulites."
+        },
+        {
+          "linked_id": "SEOUL_EYE_04",
+          "source_mission": "MISSION_01",
+          "name_ko": "여의도 한강공원 & 한강 라면",
+          "name_en": "Yeouido Hangang Park & Hangang Ramyeon",
+          "reason_ko": "해 질 녘 강변에 돗자리를 펴고 편의점 즉석 라면 조리기로 라면을 끓여 먹는 서울 시민 고유의 저녁 휴식 문화를 직접 체험할 수 있습니다.",
+          "reason_en": "Lets you experience Seoul's signature evening ritual of cooking instant ramyeon at a riverside convenience store by the water."
+        }
+      ]
+    },
+    {
+      "theme_id": "PICK_THEME_05",
+      "theme_en": "FAMILY & PARENTS",
+      "theme_ko": "가족·부모님과 함께라면",
+      "theme_intro_ko": "가파른 계단이나 무리한 이동을 줄이고, 역사와 자연, 전통 공예와 한식 문화를 여유롭게 함께 나눌 수 있는 세대 공감 코스입니다.",
+      "theme_intro_en": "A comfortable, low-strain route combining flat garden walks, modern history, and shared culinary heritage for families and parents.",
+      "route_note_ko": "안국역 일대의 창덕궁과 한식문화공간 이음(또는 인사동)을 도보권으로 묶으면 이동 피로 없이 알찬 반나절 일정을 완성할 수 있습니다.",
+      "route_note_en": "Cluster Changdeokgung and Hansik Space E:eum around Anguk Station for an easy, walkable half-day itinerary with minimal transit.",
+      "picks": [
+        {
+          "linked_id": "SEASON_KR_04",
+          "source_mission": "MISSION_06",
+          "name_ko": "창덕궁 후원 & 고궁 가을 단풍 (궁중문화축전)",
+          "name_en": "Changdeokgung Secret Garden & Royal Palace Autumn Foliage",
+          "reason_ko": "자연 지형과 어우러진 고즈넉한 정원과 연못을 해설과 함께 천천히 산책하며 부모님과 깊은 역사적 정취를 나누기 좋습니다.",
+          "reason_en": "A tranquil UNESCO heritage palace garden ideal for a paced, guided walk with parents amidst historic pavilions and ponds."
+        },
+        {
+          "linked_id": "SEOUL_EYE_08",
+          "source_mission": "MISSION_01",
+          "name_ko": "전쟁기념관",
+          "name_en": "The War Memorial of Korea",
+          "reason_ko": "넓고 쾌적한 실내 전시관과 야외 광장을 갖추어 부모님 세대와 함께 한국전쟁의 역사와 대한민국의 재건 과정을 뜻깊게 돌아볼 수 있습니다.",
+          "reason_en": "Features spacious indoor galleries and ceremonial plazas where families can reflect together on Korean history and postwar recovery."
+        },
+        {
+          "linked_id": "EXP_KR_04",
+          "source_mission": "MISSION_03",
+          "name_ko": "한식문화공간 이음 한식 쿠킹 클래스",
+          "name_en": "Hansik Space E:eum Korean Cooking Class",
+          "reason_ko": "안국역 인근의 쾌적한 공식 한식 문화공간에서 가족이 함께 김치와 대표 한식을 직접 만들고 맛보며 특별한 추억을 남길 수 있습니다.",
+          "reason_en": "Offers a clean, welcoming culinary studio near Anguk Station where families can cook and taste Korean dishes together."
+        }
+      ]
+    },
+    {
+      "theme_id": "PICK_THEME_06",
+      "theme_en": "RAINY DAY",
+      "theme_ko": "비가 오는 날이라면",
+      "theme_intro_ko": "지하철역과 실내로 직접 연결되거나 날씨와 무관하게 한국 문화를 깊이 즐길 수 있는 쾌적한 실내 중심 코스입니다.",
+      "theme_intro_en": "Weather-proof indoor destinations directly connected to subway stations so rainy days stay comfortable and inspiring.",
+      "route_note_ko": "광화문역 지하 통로로 교보문고 광화문점을 방문한 뒤, 지하철 5호선으로 여의도역까지 이동해 더현대 서울을 비 맞지 않고 즐길 수 있습니다.",
+      "route_note_en": "Enter Kyobo Book Centre directly from Gwanghwamun Station, then ride Line 5 to Yeouido Station for direct indoor access to The Hyundai Seoul.",
+      "picks": [
+        {
+          "linked_id": "SHOP_KR_04",
+          "source_mission": "MISSION_05",
+          "name_ko": "교보문고 광화문점",
+          "name_en": "Kyobo Book Centre Gwanghwamun",
+          "reason_ko": "광화문역과 지하로 바로 연결되어 비를 맞지 않고 한국 영문 번역 도서와 감각적인 디자인 문구, 음반을 여유롭게 둘러볼 수 있습니다.",
+          "reason_en": "Directly linked underground to Gwanghwamun Station, offering dry, unhurried browsing of translated Korean books and design stationery."
+        },
+        {
+          "linked_id": "EXP_KR_02",
+          "source_mission": "MISSION_03",
+          "name_ko": "한국식 찜질방 & 사우나 문화 체험 (스파렉스 굿모닝시티점)",
+          "name_en": "Korean Jjimjilbang & Bathhouse Culture (SPAREX Good Morning City)",
+          "reason_ko": "비 오는 날 따뜻한 황토방과 소금방에서 몸을 녹이고 식혜와 계란을 즐기며 실내에서 반나절 동안 편안하게 휴식할 수 있습니다.",
+          "reason_en": "Warm up on a rainy day in heated clay and salt rooms while enjoying traditional bathhouse snacks indoors."
+        },
+        {
+          "linked_id": "SEOUL_EYE_03",
+          "source_mission": "MISSION_01",
+          "name_ko": "더현대 서울",
+          "name_en": "The Hyundai Seoul",
+          "reason_ko": "여의도역 지하 연결통로로 바로 이어지며, 유리 천장 아래 실내 정원과 다양한 미식·쇼핑 공간을 갖추어 비 오는 날에도 쾌적합니다.",
+          "reason_en": "Accessible underground from Yeouido Station, featuring a glass-roofed indoor forest, dining halls, and shopping unaffected by rain."
+        }
+      ]
+    }
+  ]
+}

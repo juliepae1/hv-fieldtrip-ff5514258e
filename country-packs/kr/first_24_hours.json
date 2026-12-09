@@ -1,0 +1,211 @@
+{
+  "project_version": "2.1.0-mvp",
+  "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+  "module_id": "FIRST_24_HOURS",
+  "route": "/kr/first-24-hours",
+  "before_you_go_link": "/kr/before-you-go",
+  "offline_status": {
+    "offline_required": true,
+    "offline_implemented": false,
+    "offline_tested": false
+  },
+  "user_controls": {
+    "allow_complete": true,
+    "allow_skip": true,
+    "allow_reset": true,
+    "local_storage_key": "hv_kr_24h_checklist_v2"
+  },
+  "steps": [
+    {
+      "step_number": 1,
+      "step_id": "STEP_01",
+      "title_en": "Immigration & Customs",
+      "title_ko": "입국심사 및 세관 통과",
+      "estimated_duration_reference": "20–60 min (Reference only)",
+      "actions": [
+        "Present passport, applicable visa/K-ETA, and arrival declaration.",
+        "Complete customs declaration if carrying declarable items."
+      ],
+      "service_ids": [
+        "KR_VISA_KETA",
+        "KR_ENTRY_ARRIVAL_CARD"
+      ],
+      "show_card_ids": [
+        "SC_01"
+      ]
+    },
+    {
+      "step_number": 2,
+      "step_id": "STEP_02",
+      "title_en": "Connectivity & Backup Phone",
+      "title_ko": "공항 Wi-Fi · SIM/eSIM 개통 및 예비폰 확인",
+      "estimated_duration_reference": "15–30 min (Reference only)",
+      "actions": [
+        "Connect to official airport Wi-Fi or activate SIM/eSIM at arrival roaming counters.",
+        "Verify whether your eSIM is data-only (standard voice calls to 112/119/1330 are restricted on data-only eSIMs).",
+        "Strongly recommended (optional): keep a voice-capable backup phone charged, locked, and stored separately."
+      ],
+      "service_ids": [
+        "KR_CONN_AIRPORT_WIFI",
+        "KR_CONN_SIM_ESIM"
+      ],
+      "show_card_ids": []
+    },
+    {
+      "step_number": 3,
+      "step_id": "STEP_03",
+      "title_en": "Cash & Transit Card",
+      "title_ko": "원화 현금 준비 및 티머니 교통카드 충전",
+      "estimated_duration_reference": "15–25 min (Reference only)",
+      "actions": [
+        "Withdraw or exchange Korean Won (KRW) cash.",
+        "Physical T-money card: purchase at airport convenience store and top up with KRW cash.",
+        "Mobile transit payment: check OS and foreign card compatibility separately before relying on mobile-only payment."
+      ],
+      "service_ids": [
+        "KR_TRANSIT_TMONEY"
+      ],
+      "show_card_ids": [
+        "SC_14"
+      ]
+    },
+    {
+      "step_number": 4,
+      "step_id": "STEP_04",
+      "title_en": "Airport to Accommodation",
+      "title_ko": "공항에서 숙소 이동",
+      "estimated_duration_reference": "40–90 min (Reference only)",
+      "airport_transport_options": [
+        {
+          "airport_code": "ICN",
+          "airport_name_en": "Incheon International Airport",
+          "service_ids": [
+            "KR_AIRPORT_INFO_ICN",
+            "KR_RAIL_AREX",
+            "KR_BUS_AIRPORT_LIMO",
+            "KR_MAP_NAVER",
+            "KR_MAP_KAKAO"
+          ],
+          "show_card_ids": [
+            "SC_02",
+            "SC_03",
+            "SC_04"
+          ]
+        },
+        {
+          "airport_code": "GMP",
+          "airport_name_en": "Gimpo International Airport",
+          "service_ids": [
+            "KR_AIRPORT_INFO_REGIONAL",
+            "KR_RAIL_AREX",
+            "KR_BUS_AIRPORT_LIMO",
+            "KR_MAP_NAVER",
+            "KR_MAP_KAKAO"
+          ],
+          "show_card_ids": [
+            "SC_02",
+            "SC_03",
+            "SC_04"
+          ]
+        },
+        {
+          "airport_code": "PUS",
+          "airport_name_en": "Gimhae International Airport (Busan)",
+          "service_ids": [
+            "KR_AIRPORT_INFO_REGIONAL",
+            "KR_BUS_AIRPORT_LIMO",
+            "KR_MAP_NAVER",
+            "KR_MAP_KAKAO"
+          ],
+          "show_card_ids": [
+            "SC_02",
+            "SC_03",
+            "SC_04"
+          ]
+        },
+        {
+          "airport_code": "CJU",
+          "airport_name_en": "Jeju International Airport",
+          "service_ids": [
+            "KR_AIRPORT_INFO_REGIONAL",
+            "KR_BUS_AIRPORT_LIMO",
+            "KR_MAP_NAVER",
+            "KR_MAP_KAKAO"
+          ],
+          "show_card_ids": [
+            "SC_02",
+            "SC_04"
+          ]
+        },
+        {
+          "airport_code": "OTHER_AIRPORT",
+          "airport_name_en": "Other Regional Airports (CJJ, TAE, MWX, YNY, etc.)",
+          "service_ids": [
+            "KR_AIRPORT_INFO_REGIONAL",
+            "KR_BUS_AIRPORT_LIMO",
+            "KR_TRAIN_KORAIL",
+            "KR_MAP_NAVER",
+            "KR_MAP_KAKAO"
+          ],
+          "show_card_ids": [
+            "SC_02",
+            "SC_03",
+            "SC_04"
+          ]
+        }
+      ],
+      "service_ids": [
+        "KR_AIRPORT_INFO_ICN",
+        "KR_AIRPORT_INFO_REGIONAL",
+        "KR_RAIL_AREX",
+        "KR_BUS_AIRPORT_LIMO",
+        "KR_MAP_NAVER",
+        "KR_MAP_KAKAO"
+      ],
+      "show_card_ids": [
+        "SC_02",
+        "SC_03",
+        "SC_04"
+      ]
+    },
+    {
+      "step_number": 5,
+      "step_id": "STEP_05",
+      "title_en": "Accommodation Check-in",
+      "title_ko": "숙소 체크인 및 종이 주소 사본 보관",
+      "estimated_duration_reference": "15–30 min (Reference only)",
+      "actions": [
+        "Present passport and reservation details at check-in.",
+        "Keep a paper copy or hotel card with Korean street address and 112/119/1330 numbers in your wallet."
+      ],
+      "service_ids": [],
+      "show_card_ids": [
+        "SC_05"
+      ]
+    },
+    {
+      "step_number": 6,
+      "step_id": "STEP_06",
+      "title_en": "Emergency Readiness",
+      "title_ko": "긴급 연락처 및 대사관 대응 준비",
+      "estimated_duration_reference": "10–15 min (Reference only)",
+      "actions": [
+        "Review separated emergency numbers: 112 (Police), 119 (Fire & Ambulance), 1330 (Non-emergency Travel Helpline).",
+        "Locate your embassy/consulate contact details in case of passport loss.",
+        "Never place test calls to 112 or 119."
+      ],
+      "service_ids": [
+        "KR_SOS_112",
+        "KR_SOS_119",
+        "KR_HELP_1330",
+        "KR_HELP_EMBASSY_DIR"
+      ],
+      "show_card_ids": [
+        "SC_10",
+        "SC_11",
+        "SC_12",
+        "SC_15"
+      ]
+    }
+  ]
+}

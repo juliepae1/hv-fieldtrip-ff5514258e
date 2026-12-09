@@ -1,0 +1,63 @@
+{
+  "project_version": "2.1.0-mvp",
+  "data_origin": "RECOVERED_ORIGINAL_MASTER_SEC_07_AND_V2",
+  "country_code": "kr",
+  "offline_status": {
+    "offline_required": true,
+    "offline_implemented": false,
+    "offline_tested": false
+  },
+  "boss_approved_safety_statement": {
+    "origin": "MASTER_COMMAND_V1_SEC_07_BOSS_APPROVED",
+    "en": "South Korea is generally a very safe country for travelers. However, unexpected situations can happen anywhere in the world. A little preparation can make your journey safer and more enjoyable. Travel Smart. Travel Safe.",
+    "ko": "한국은 여행자에게 대체로 매우 안전한 나라입니다. 하지만 세계 어디에서든 예상치 못한 일은 생길 수 있습니다. 작은 준비가 여러분의 여행을 더욱 안전하고 즐겁게 만들어 줍니다."
+  },
+  "single_source_emergency_numbers": [
+    {
+      "channel_id": "EMG_KR_112",
+      "service_id": "KR_SOS_112",
+      "number": "112",
+      "role": "POLICE_EMERGENCY",
+      "is_emergency_dispatch": true,
+      "test_call_prohibited": true,
+      "label_en": "Police Emergency (112)",
+      "label_ko": "경찰 범죄신고 (112)",
+      "disclaimer": "For crime and police emergencies only. Do not place test calls."
+    },
+    {
+      "channel_id": "EMG_KR_119",
+      "service_id": "KR_SOS_119",
+      "number": "119",
+      "role": "FIRE_AND_MEDICAL_AMBULANCE",
+      "is_emergency_dispatch": true,
+      "test_call_prohibited": true,
+      "label_en": "Fire, Rescue & Ambulance (119)",
+      "label_ko": "화재 · 구조 · 구급 (119)",
+      "disclaimer": "For medical emergencies, rescue, and fire only. Do not place test calls."
+    },
+    {
+      "channel_id": "HELP_KR_1330",
+      "service_id": "KR_HELP_1330",
+      "number": "1330",
+      "role": "NON_EMERGENCY_TRAVEL_HELPLINE",
+      "is_emergency_dispatch": false,
+      "test_call_prohibited": false,
+      "label_en": "Korea Travel Helpline (1330 — Non-emergency)",
+      "label_ko": "관광통역안내 1330 (비긴급 안내)",
+      "disclaimer": "Non-emergency tourism helpline and interpretation. Does not replace 112 or 119 emergency dispatch."
+    }
+  ],
+  "backup_phone_guideline": {
+    "headline": "ALWAYS CARRY A BACKUP PHONE",
+    "strongly_recommended": true,
+    "required_to_use_app": false,
+    "esim_voice_limitation": "Data-only eSIM plans restrict standard voice calls. Emergency voice call connection cannot be guaranteed.",
+    "checklist": [
+      "Keep a backup phone charged, locked, and stored separately from your primary phone.",
+      "Verify whether your SIM/eSIM supports voice calls.",
+      "Carry a paper copy of your accommodation Korean address and emergency contacts (112, 119, 1330).",
+      "Keep encrypted travel document backups and store recovery codes separately.",
+      "If unable to place a call, ask hotel staff, convenience store clerks, station staff, or nearby people for help."
+    ]
+  }
+}

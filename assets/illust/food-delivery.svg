@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" fill="none" stroke="#14225F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<!-- HELLO VOYAGER original illustration (CLO, 2026.12.07). Placeholder until a rights-cleared photo (JULIE) is chosen. -->
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1F2FF"/><stop offset="1" stop-color="#DCDDFB"/></linearGradient></defs>
+<rect width="240" height="150" fill="url(#g)" stroke="none"/>
+<circle cx="40" cy="128" r="46" fill="#fff" fill-opacity=".35" stroke="none"/><circle cx="212" cy="22" r="34" fill="#fff" fill-opacity=".4" stroke="none"/>
+<rect x="104" y="40" width="54" height="46" rx="6" fill="#fff"/><path d="M104 54h54M124 40v14" stroke-width="2.6"/>
+<path d="M82 96h70l14-10h18"/><circle cx="94" cy="108" r="12" fill="#fff"/><circle cx="174" cy="108" r="12" fill="#fff"/>
+<path d="M184 86l-8-26h-10" /><path d="M30 70h40M40 84h30M50 98h20" stroke="#E0263A" stroke-width="2.6"/>
+</svg>

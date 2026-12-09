@@ -1,0 +1,598 @@
+{
+  "mission_id": "MISSION_11",
+  "route_name_ko": "대한민국 한 바퀴 해안·접경 순환 루트 (THE GREAT KOREA LOOP)",
+  "route_name_en": "The Great Korea Loop — One Country, Three Seas, One Journey",
+  "status": "ROMI_CONDITIONAL_IMPLEMENTATION_REVIEW",
+  "ui_rules_applied": {
+    "hide_pending_in_ui": true,
+    "reuse_existing_spot_ids": true,
+    "verified_content_only": true,
+    "unverified_photos_excluded": true
+  },
+  "loop_structure": {
+    "origin_and_return": {
+      "ko": "서울 (출발 및 귀환)",
+      "en": "Seoul (Departure & Return)"
+    },
+    "four_segments": [
+      {
+        "segment_id": "LOOP_SEG_01",
+        "title_ko": "1. 동해안 구간 (EAST COAST)",
+        "title_en": "1. East Coast Segment",
+        "corridor_ko": "서울 → 고성 → 속초 → 강릉 → 삼척 → 울진 → 포항 → 경주 → 울산 → 부산",
+        "corridor_en": "Seoul → Goseong → Sokcho → Gangneung → Samcheok → Uljin → Pohang → Gyeongju → Ulsan → Busan",
+        "korea_dulle_trail_link": {
+          "trail_name_ko": "해파랑길 (부산 오륙도 해맞이공원 ~ 강원 고성 통일전망대, 총 50개 코스)",
+          "trail_name_en": "Haeparang Trail (Oryukdo Sunrise Park, Busan to Goseong Unification Observatory, 50 courses)",
+          "direction_note_ko": "해파랑길 공식 번호는 남쪽(부산)에서 북쪽(고성)으로 올라가며, 본 루트는 북쪽(고성·속초)에서 남쪽(부산)으로 해안선을 따라 내려옵니다.",
+          "direction_note_en": "Official Haeparang Trail numbering runs south-to-north from Busan to Goseong, while this loop travels north-to-south along the East Sea coast."
+        },
+        "reused_spot_ids": [
+          "GANGWON_01",
+          "GANGWON_02",
+          "GANGWON_03",
+          "GANGWON_04",
+          "POHANG_01",
+          "POHANG_02",
+          "POHANG_03",
+          "ULSAN_01",
+          "ULSAN_02",
+          "BUSAN_01",
+          "BUSAN_02",
+          "BUSAN_06"
+        ],
+        "key_hub_cities": [
+          "속초 (Sokcho)",
+          "강릉 (Gangneung)",
+          "포항 (Pohang)",
+          "경주 (Gyeongju)",
+          "부산 (Busan)"
+        ]
+      },
+      {
+        "segment_id": "LOOP_SEG_02",
+        "title_ko": "2. 남해안 구간 (SOUTH COAST)",
+        "title_en": "2. South Coast Segment",
+        "corridor_ko": "부산 → 거제 → 통영 → 남해 → 여수 → 순천 → 보성 → 해남",
+        "corridor_en": "Busan → Geoje → Tongyeong → Namhae → Yeosu → Suncheon → Boseong → Haenam",
+        "korea_dulle_trail_link": {
+          "trail_name_ko": "남파랑길 (부산 오륙도 해맞이공원 ~ 전남 해남 땅끝마을, 총 90개 코스)",
+          "trail_name_en": "Namparang Trail (Oryukdo Sunrise Park, Busan to Ttangkkeut Village, Haenam, 90 courses)",
+          "direction_note_ko": "부산에서 시작해 리아스식 다도해 해안을 따라 한반도 육지 최남단 해남 땅끝마을까지 이어지는 구간입니다.",
+          "direction_note_en": "Follows the ria coastline and southern archipelago from Busan west to Ttangkkeut Village in Haenam."
+        },
+        "reused_spot_ids": [
+          "BUSAN_03",
+          "BUSAN_05",
+          "BUSAN_07",
+          "NAMHAE_01",
+          "NAMHAE_02",
+          "YEOSU_01",
+          "YEOSU_02",
+          "SUNCHEON_01",
+          "SUNCHEON_02",
+          "BOSEONG_01",
+          "BOSEONG_02",
+          "HAENAM_01",
+          "HAENAM_02"
+        ],
+        "key_hub_cities": [
+          "부산 (Busan)",
+          "통영·거제 (Tongyeong/Geoje)",
+          "여수 (Yeosu)",
+          "순천 (Suncheon)",
+          "해남 (Haenam)"
+        ]
+      },
+      {
+        "segment_id": "LOOP_SEG_03",
+        "title_ko": "3. 서해안 구간 (WEST COAST)",
+        "title_en": "3. West Coast Segment",
+        "corridor_ko": "해남 → 목포 → 신안 → 부안 → 군산 → 태안 → 인천 → 강화",
+        "corridor_en": "Haenam → Mokpo → Sinan → Buan → Gunsan → Taean → Incheon → Ganghwa",
+        "korea_dulle_trail_link": {
+          "trail_name_ko": "서해랑길 (전남 해남 땅끝마을 ~ 인천 강화 평화전망대, 총 109개 코스)",
+          "trail_name_en": "Seohaerang Trail (Ttangkkeut Village, Haenam to Ganghwa Peace Observatory, Incheon, 109 courses)",
+          "direction_note_ko": "해남 땅끝마을에서 시작해 다도해·갯벌·방조제를 거쳐 인천 강화도까지 올라가는 서해안 종주 구간입니다.",
+          "direction_note_en": "Runs north from Ttangkkeut Village past tidal mudflats, island bridges, and seawalls to Ganghwa Island in Incheon."
+        },
+        "reused_spot_ids": [
+          "MOKPO_01",
+          "MOKPO_02",
+          "SINAN_01",
+          "SINAN_02",
+          "BUAN_01",
+          "BUAN_02",
+          "GUNSAN_01",
+          "GUNSAN_02",
+          "TAEAN_01",
+          "TAEAN_02"
+        ],
+        "key_hub_cities": [
+          "목포 (Mokpo)",
+          "군산 (Gunsan)",
+          "태안 (Taean)",
+          "인천·강화 (Incheon/Ganghwa)"
+        ]
+      },
+      {
+        "segment_id": "LOOP_SEG_04",
+        "title_ko": "4. 평화·역사 접경 구간 (PEACE & HISTORY)",
+        "title_en": "4. Peace & History Border Segment",
+        "corridor_ko": "강화 → 파주 → 서울 귀환",
+        "corridor_en": "Ganghwa → Paju → Return to Seoul",
+        "korea_dulle_trail_link": {
+          "trail_name_ko": "DMZ 평화의 길 (인천 강화 ~ 강원 고성 횡단 노선 서부 구간 연계)",
+          "trail_name_en": "DMZ Peace Trail (Western section linking Ganghwa, Incheon and Paju, Gyeonggi-do)",
+          "direction_note_ko": "서해랑길 종점인 강화에서 한강 하구와 임진강 접경 지역(파주 임진각 일대)을 거쳐 서울로 복귀하며 순환을 완성합니다.",
+          "direction_note_en": "Completes the loop from Ganghwa along the Han and Imjin River border corridor through Paju back to Seoul."
+        },
+        "reused_spot_ids": [
+          "SEOUL_EYE_01",
+          "SEOUL_EYE_02",
+          "SCREEN_SEOUL_02"
+        ],
+        "border_access_rules_ko": "접경지역은 장소별 출입 요건과 당일 통제 여부를 공식 안내에서 확인해야 합니다. 민통선 이북 관광은 지정 절차와 신분증 또는 여권이 필요할 수 있습니다.",
+        "border_access_rules_en": "Check official access requirements and current restrictions for each border-area site. Sites beyond the Civilian Control Line may require authorized procedures and valid ID or passport.",
+        "key_hub_cities": [
+          "강화 (Ganghwa)",
+          "파주 (Paju)",
+          "서울 (Seoul)"
+        ]
+      }
+    ]
+  },
+  "itineraries": {
+    "7_days": {
+      "duration_ko": "7일 하이라이트 코어 루트 (KTX·고속버스 중심 핵심 거점 순환)",
+      "duration_en": "7-Day Highlight Core Loop (High-Speed Rail & Express Bus Hubs)",
+      "concept_ko": "거점 도시(강릉·부산·여수·목포·서울) 중심으로 이동 시간을 최소화해 세 바다의 핵심 풍경을 압축 경험하는 일정입니다.",
+      "concept_en": "A fast-paced rail and express-bus circuit linking major coastal hubs to sample all three seas in one week.",
+      "daily_plan": [
+        {
+          "day": 1,
+          "route_ko": "서울 → 강릉 (강릉선 KTX) | 안목해변 커피거리·정동진 바다부채길",
+          "route_en": "Seoul → Gangneung (KTX) | Anmok Beach Coffee Street & Jeongdongjin Trail",
+          "overnight_hub": "강릉 (Gangneung)",
+          "spot_ids": [
+            "GANGWON_03",
+            "GANGWON_04"
+          ]
+        },
+        {
+          "day": 2,
+          "route_ko": "강릉 → 포항 (동해안 시외버스/철도 환승) → 경주 | 스페이스워크·구룡포·경주 야경",
+          "route_en": "Gangneung → Pohang → Gyeongju | Space Walk, Guryongpo & Gyeongju",
+          "overnight_hub": "경주 또는 포항 (Gyeongju or Pohang)",
+          "spot_ids": [
+            "POHANG_01",
+            "POHANG_03"
+          ]
+        },
+        {
+          "day": 3,
+          "route_ko": "경주/포항 → 부산 (KTX·시외버스) | 해운대·감천문화마을·자갈치시장",
+          "route_en": "Gyeongju/Pohang → Busan | Haeundae, Gamcheon Culture Village & Jagalchi Market",
+          "overnight_hub": "부산 (Busan)",
+          "spot_ids": [
+            "BUSAN_01",
+            "BUSAN_03",
+            "BUSAN_05"
+          ]
+        },
+        {
+          "day": 4,
+          "route_ko": "부산 → 순천 → 여수 (시외버스·전라선 KTX) | 순천만습지·여수 오동도",
+          "route_en": "Busan → Suncheon → Yeosu | Suncheonman Bay Wetland & Odongdo Island",
+          "overnight_hub": "여수 (Yeosu)",
+          "spot_ids": [
+            "SUNCHEON_01",
+            "YEOSU_01"
+          ]
+        },
+        {
+          "day": 5,
+          "route_ko": "여수 → 보성 → 목포 (경전선·시외버스 연계) | 보성 녹차밭·목포 해상케이블카",
+          "route_en": "Yeosu → Boseong → Mokpo | Boseong Green Tea Fields & Mokpo Marine Cable Car",
+          "overnight_hub": "목포 (Mokpo)",
+          "spot_ids": [
+            "BOSEONG_01",
+            "MOKPO_01"
+          ]
+        },
+        {
+          "day": 6,
+          "route_ko": "목포 → 군산 (서해안 시외버스 연계) | 군산 시간여행마을·선유도",
+          "route_en": "Mokpo → Gunsan | Gunsan Time Travel Village & Seonyudo Island",
+          "overnight_hub": "군산 (Gunsan)",
+          "spot_ids": [
+            "GUNSAN_02",
+            "GUNSAN_01"
+          ]
+        },
+        {
+          "day": 7,
+          "route_ko": "군산 → 파주 임진각(서울 환승) → 서울 귀환 | 서해에서 접경 평화 권역으로 마무리",
+          "route_en": "Gunsan → Paju Border Corridor (via Seoul) → Return to Seoul",
+          "overnight_hub": "서울 (Seoul)",
+          "spot_ids": [
+            "SEOUL_EYE_01"
+          ]
+        }
+      ]
+    },
+    "14_days": {
+      "duration_ko": "14일 표준 균형 루트 (동해·남해·서해·접경 4대 권역 완주)",
+      "duration_en": "14-Day Balanced Loop (Complete 4-Segment Coastal & Border Circuit)",
+      "concept_ko": "자동차 또는 대중교통으로 주요 해안 도시에서 1~2박씩 머물며 섬 연륙교와 국립공원, 역사 거점을 균형 있게 둘러보는 추천 표준 일정입니다.",
+      "concept_en": "The recommended two-week circuit allowing 1 to 2 nights per coastal hub to explore bridged islands, national parks, and border heritage.",
+      "daily_plan": [
+        {
+          "day": 1,
+          "route_ko": "서울 → 속초·고성 (고속·시외버스) | 설악산 국립공원·속초 아바이마을",
+          "route_en": "Seoul → Sokcho/Goseong | Seoraksan National Park & Abai Village",
+          "overnight_hub": "속초 (Sokcho)",
+          "spot_ids": [
+            "GANGWON_01",
+            "GANGWON_02"
+          ]
+        },
+        {
+          "day": 2,
+          "route_ko": "속초 → 강릉 | 안목해변 커피거리·정동진 바다부채길",
+          "route_en": "Sokcho → Gangneung | Anmok Coffee Street & Jeongdongjin Trail",
+          "overnight_hub": "강릉 (Gangneung)",
+          "spot_ids": [
+            "GANGWON_03",
+            "GANGWON_04"
+          ]
+        },
+        {
+          "day": 3,
+          "route_ko": "강릉 → 삼척·울진 경유 → 포항 (동해안 국도 7호선/철도·버스 연계) | 호미곶·구룡포",
+          "route_en": "Gangneung → Samcheok/Uljin → Pohang | Homigot & Guryongpo",
+          "overnight_hub": "포항 (Pohang)",
+          "spot_ids": [
+            "POHANG_02",
+            "POHANG_03"
+          ]
+        },
+        {
+          "day": 4,
+          "route_ko": "포항 스페이스워크 → 경주 → 울산 | 태화강 국가정원·대왕암공원",
+          "route_en": "Pohang Space Walk → Gyeongju → Ulsan | Taehwagang Garden & Daewangam Park",
+          "overnight_hub": "울산 또는 부산 (Ulsan or Busan)",
+          "spot_ids": [
+            "POHANG_01",
+            "ULSAN_02",
+            "ULSAN_01"
+          ]
+        },
+        {
+          "day": 5,
+          "route_ko": "부산 해안 탐방 | 해운대·광안리·해동용궁사",
+          "route_en": "Busan Coast | Haeundae, Gwangalli & Haedong Yonggungsa",
+          "overnight_hub": "부산 (Busan)",
+          "spot_ids": [
+            "BUSAN_01",
+            "BUSAN_02",
+            "BUSAN_06"
+          ]
+        },
+        {
+          "day": 6,
+          "route_ko": "부산 원도심 → 거제·통영 경유 → 남해 | 감천문화마을·남해 독일마을",
+          "route_en": "Busan Old Town → Geoje/Tongyeong → Namhae | Gamcheon & German Village",
+          "overnight_hub": "남해 (Namhae)",
+          "spot_ids": [
+            "BUSAN_03",
+            "NAMHAE_01"
+          ]
+        },
+        {
+          "day": 7,
+          "route_ko": "남해 금산 보리암 → 여수 | 오동도·돌산 향일암",
+          "route_en": "Namhae Boriam → Yeosu | Odongdo Island & Hyangiram Hermitage",
+          "overnight_hub": "여수 (Yeosu)",
+          "spot_ids": [
+            "NAMHAE_02",
+            "YEOSU_01",
+            "YEOSU_02"
+          ]
+        },
+        {
+          "day": 8,
+          "route_ko": "여수 → 순천 → 보성 | 순천만습지·순천만국가정원·보성 녹차밭",
+          "route_en": "Yeosu → Suncheon → Boseong | Suncheonman Bay & Boseong Tea Fields",
+          "overnight_hub": "보성 또는 순천 (Boseong or Suncheon)",
+          "spot_ids": [
+            "SUNCHEON_01",
+            "SUNCHEON_02",
+            "BOSEONG_01"
+          ]
+        },
+        {
+          "day": 9,
+          "route_ko": "보성 → 해남 → 목포 | 땅끝마을·두륜산 대흥사",
+          "route_en": "Boseong → Haenam → Mokpo | Ttangkkeut Village & Daeheungsa Temple",
+          "overnight_hub": "목포 (Mokpo)",
+          "spot_ids": [
+            "HAENAM_01",
+            "HAENAM_02"
+          ]
+        },
+        {
+          "day": 10,
+          "route_ko": "목포 & 신안 연도교 | 목포근대역사관·신안 퍼플섬",
+          "route_en": "Mokpo & Sinan Bridges | Modern History Museum & Purple Island",
+          "overnight_hub": "목포 (Mokpo)",
+          "spot_ids": [
+            "MOKPO_02",
+            "SINAN_01"
+          ]
+        },
+        {
+          "day": 11,
+          "route_ko": "신안 증도 태평염전 → 부안 변산반도 | 채석강·내소사",
+          "route_en": "Sinan Jeungdo Salt Farm → Buan Byeonsan | Chaeseokgang & Naesosa",
+          "overnight_hub": "부안 또는 군산 (Buan or Gunsan)",
+          "spot_ids": [
+            "SINAN_02",
+            "BUAN_01",
+            "BUAN_02"
+          ]
+        },
+        {
+          "day": 12,
+          "route_ko": "군산 → 태안 안면도 | 군산 시간여행마을·선유도·꽃지해수욕장",
+          "route_en": "Gunsan → Taean Anmyeondo | Time Travel Village, Seonyudo & Kkotji Beach",
+          "overnight_hub": "태안 (Taean)",
+          "spot_ids": [
+            "GUNSAN_01",
+            "GUNSAN_02",
+            "TAEAN_01"
+          ]
+        },
+        {
+          "day": 13,
+          "route_ko": "태안 신두리 해안사구 → 인천 → 강화도 | 강화 평화전망대 방면",
+          "route_en": "Taean Sinduri Sand Dune → Incheon → Ganghwa Island",
+          "overnight_hub": "강화 또는 파주 (Ganghwa or Paju)",
+          "spot_ids": [
+            "TAEAN_02"
+          ]
+        },
+        {
+          "day": 14,
+          "route_ko": "강화 → 파주 임진각 접경 권역 → 서울 귀환 | 경복궁·북촌 한옥마을 마무리",
+          "route_en": "Ganghwa → Paju Border Zone → Return to Seoul | Gyeongbokgung & Bukchon",
+          "overnight_hub": "서울 (Seoul)",
+          "spot_ids": [
+            "SEOUL_EYE_01",
+            "SEOUL_EYE_02"
+          ]
+        }
+      ]
+    },
+    "30_days": {
+      "duration_ko": "30일 슬로우 한 달 살기 순환 루트 (권역별 거점 체류 + 코리아둘레길 트레킹 + 섬 확장)",
+      "duration_en": "30-Day Slow Immersion Loop (Multi-Night Coastal Stays, Dulle Trail Walks & Island Extensions)",
+      "concept_ko": "매일 이동하는 피로 대신 6대 베이스캠프 도시에서 3~5박씩 머물며 코리아둘레길 구간 도보와 로컬 시장·계절 미식을 깊이 즐기는 장기 체류형 루트입니다.",
+      "concept_en": "Designed around 3 to 5-night basecamps rather than daily hotel changes, combining Korea Dulle Trail day walks, local markets, and optional island extensions.",
+      "phases": [
+        {
+          "phase": "Days 1–7",
+          "title_ko": "1주차: 동해안 북부~중부 (고성·속초·강릉·삼척·울진)",
+          "title_en": "Week 1: Northern & Central East Coast (Goseong, Sokcho, Gangneung, Samcheok, Uljin)",
+          "basecamps": [
+            "속초 3박",
+            "강릉·삼척 3박"
+          ],
+          "focus_ko": "설악산 계곡 산책, 아바이마을·중앙시장 로컬 식도락, 안목 커피거리, 정동진 바다부채길 및 해파랑길 해안 구간 도보.",
+          "focus_en": "Seoraksan valley walks, Sokcho market food culture, Anmok coffee culture, and Haeparang Trail coastal walks.",
+          "spot_ids": [
+            "GANGWON_01",
+            "GANGWON_02",
+            "GANGWON_03",
+            "GANGWON_04"
+          ]
+        },
+        {
+          "phase": "Days 8–14",
+          "title_ko": "2주차: 동해안 남부 & 부산권 (포항·경주·울산·부산)",
+          "title_en": "Week 2: Southern East Coast & Busan (Pohang, Gyeongju, Ulsan, Busan)",
+          "basecamps": [
+            "포항·경주 3박",
+            "부산 4박"
+          ],
+          "focus_ko": "포항 호미곶·구룡포·스페이스워크, 경주 신라 유적 연계, 울산 대왕암·태화강 국가정원, 부산 해운대·광안리·흰여울문화마을 체류.",
+          "focus_en": "Pohang coast, Gyeongju heritage, Ulsan riverside bamboo grove, and a 4-night stay in Busan.",
+          "spot_ids": [
+            "POHANG_01",
+            "POHANG_02",
+            "POHANG_03",
+            "ULSAN_01",
+            "ULSAN_02",
+            "BUSAN_01",
+            "BUSAN_02",
+            "BUSAN_07"
+          ]
+        },
+        {
+          "phase": "Days 15–21",
+          "title_ko": "3주차: 남해안 다도해 (거제·통영·남해·여수·순천·보성·해남)",
+          "title_en": "Week 3: South Coast Archipelago (Geoje, Tongyeong, Namhae, Yeosu, Suncheon, Boseong, Haenam)",
+          "basecamps": [
+            "통영·남해 3박",
+            "여수·순천 3박",
+            "해남 1박"
+          ],
+          "focus_ko": "남해 독일마을·보리암, 여수 오동도·향일암, 순천만습지·국가정원, 보성 녹차밭과 율포 해변, 해남 땅끝마을과 대흥사 완주.",
+          "focus_en": "South Sea bridges, coastal hermitages, Suncheonman wetlands, Boseong tea hills, and Land's End in Haenam.",
+          "spot_ids": [
+            "NAMHAE_01",
+            "NAMHAE_02",
+            "YEOSU_01",
+            "YEOSU_02",
+            "SUNCHEON_01",
+            "SUNCHEON_02",
+            "BOSEONG_01",
+            "HAENAM_01",
+            "HAENAM_02"
+          ]
+        },
+        {
+          "phase": "Days 22–27",
+          "title_ko": "4주차: 서해안 갯벌·섬·근대항구 (목포·신안·부안·군산·태안)",
+          "title_en": "Week 4: West Coast Mudflats, Islands & Historic Ports (Mokpo, Sinan, Buan, Gunsan, Taean)",
+          "basecamps": [
+            "목포 3박",
+            "군산·태안 3박"
+          ],
+          "focus_ko": "목포 근대역사거리와 신안 퍼플섬·증도 염전, 부안 채석강·내소사, 군산 선유도와 시간여행마을, 태안 꽃지 낙조와 신두리 해안사구.",
+          "focus_en": "Mokpo old port, Sinan bridged islands, Byeonsan sea cliffs, Gunsan archipelago, and Taean sunsets.",
+          "spot_ids": [
+            "MOKPO_01",
+            "MOKPO_02",
+            "SINAN_01",
+            "SINAN_02",
+            "BUAN_01",
+            "BUAN_02",
+            "GUNSAN_01",
+            "GUNSAN_02",
+            "TAEAN_01",
+            "TAEAN_02"
+          ]
+        },
+        {
+          "phase": "Days 28–30",
+          "title_ko": "마무리: 인천·강화·파주 접경 평화 루트 → 서울 귀환",
+          "title_en": "Finale: Incheon, Ganghwa & Paju Peace Corridor → Return to Seoul",
+          "basecamps": [
+            "강화·파주 1박",
+            "서울 2박"
+          ],
+          "focus_ko": "서해랑길 종점 강화도에서 한강·임진강 하구 접경 지역(파주 임진각 일대)을 거쳐 서울로 복귀하며 한 바퀴 완주 기념.",
+          "focus_en": "From Ganghwa Island along the Imjin River peace corridor in Paju back into Seoul.",
+          "spot_ids": [
+            "SEOUL_EYE_01",
+            "SCREEN_SEOUL_02"
+          ]
+        }
+      ]
+    }
+  },
+  "transport_modes_comparison": {
+    "self_drive_car": {
+      "title_ko": "자동차 여행 (렌터카·자가용)",
+      "title_en": "Self-Drive Road Trip",
+      "strengths_ko": "동해안 국도 7호선, 남해안 연륙교(남해·여수), 서해안 방조제·연도교(신안 퍼플섬·증도·군산 선유도·태안 안면도) 구간을 환승 없이 직통으로 연결할 수 있어 일몰·일출 시간대 및 외곽 해안 명소 접근성이 압도적으로 유리합니다.",
+      "strengths_en": "Connects coastal highways (Route 7) and island bridges (Namhae, Yeosu, Sinan, Gunsan, Taean) seamlessly without bus transfers, making sunrise, sunset, and remote cape visits effortless.",
+      "notes_ko": "군산(고군산군도)과 남해·여수·태안의 주말 성수기 해안 도로는 정체가 잦으며, 구간별 정확한 주행 시간은 출발 시각과 도로 정체에 따라 달라지므로 내비게이션(카카오내비·티맵·네이버지도) 실시간 안내를 기준으로 일정을 잡아야 합니다."
+    },
+    "public_transit": {
+      "title_ko": "대중교통 여행 (KTX·일반열차·고속/시외버스·농어촌버스·택시)",
+      "title_en": "Public Transit Loop (Rail, Express/Intercity Buses & Local Taxis)",
+      "strengths_ko": "거점 도시 간 이동은 KTX(강릉선·경부선·전라선·호남선)와 시외버스망이 촘촘해 장거리 운전 피로가 없습니다.",
+      "strengths_en": "Intercity travel between major hubs is comfortable and reliable using Korea's KTX rail lines and express bus network.",
+      "notes_ko": "해안 외곽 명소(포항 호미곶, 해남 땅끝, 신안 섬 지역, 태안 신두리 등)는 군내·농어촌버스 배차 간격이 길므로, 거점 터미널이나 역까지 대중교통으로 이동한 뒤 마지막 구간은 택시(카카오 T·우버)를 조합하는 하이브리드 방식이 가장 실용적입니다. 구간별 상세 소요시간과 운임은 노선 개편 및 교통 상황에 따라 변동되므로 코레일 및 시외버스 공식 예매 앱에서 출발 직전 확인해야 합니다."
+    }
+  },
+  "seasonal_safety_guidelines": [
+    {
+      "season_ko": "봄 (3~5월)",
+      "season_en": "Spring (Mar–May)",
+      "caution_ko": "동해안과 해안 사구·방파제 일대는 봄철 건조한 강풍(양간지풍 등)이 불 수 있으며 일교차가 크므로 얇은 방풍 외투가 필요합니다.",
+      "caution_en": "Strong spring coastal winds and wide daily temperature swings require windproof layers along beaches and sea cliffs."
+    },
+    {
+      "season_ko": "여름 (6~8월)",
+      "season_en": "Summer (Jun–Aug)",
+      "caution_ko": "장마철 집중호우와 태풍 특보 발효 시 해안 데크길(정동진 바다부채길, 대왕암 출렁다리 등)과 여객선 운항이 전면 통제됩니다. 폭염 시 그늘이 적은 방조제·해안 산책로에서는 수분 보충과 자외선 차단이 필수입니다.",
+      "caution_en": "Monsoon rains and typhoons trigger immediate closures of coastal boardwalks, suspension bridges, and ferries; hydrate and protect against sun on exposed seawalls."
+    },
+    {
+      "season_ko": "가을 (9~11월)",
+      "season_en": "Autumn (Sep–Nov)",
+      "caution_ko": "단풍철(설악산·내소사·대흥사) 주말 진입 정체가 심하며, 9~10월 초까지는 가을 태풍 및 너울성 파도 예보를 확인해야 합니다.",
+      "caution_en": "Peak autumn foliage brings heavy weekend traffic near mountain parks; monitor early-autumn typhoon and coastal swell advisories."
+    },
+    {
+      "season_ko": "겨울 (12~2월)",
+      "season_en": "Winter (Dec–Feb)",
+      "caution_ko": "동해안·서해안 해풍으로 체감온도가 매우 낮으며, 영동 지역 폭설 시 산간 도로 결빙과 통제에 유의해야 합니다. 해안 바위(채석강·대왕암)와 계단(스페이스워크·향일암) 결빙 시 미끄럼 방지 신발이 필수입니다.",
+      "caution_en": "Coastal wind chill is sharp across all three seas; watch for black ice on mountain passes after East Coast snowfall and wear non-slip footwear on icy coastal rocks and stairs."
+    },
+    {
+      "season_ko": "연중 공통 (서해·남해 조수간만 안전)",
+      "season_en": "Year-Round (South & West Coast Tidal Safety)",
+      "caution_ko": "부안 채석강, 태안 꽃지해수욕장 할미·할아비바위, 신안 갯벌 일대는 밀물 시 바닷물이 빠르게 차오르므로 반드시 물때표(간조·만조 시각)를 확인하고 지정된 탐방로를 벗어나지 않아야 합니다.",
+      "caution_en": "At Chaeseokgang, Kkotji Beach, and Sinan mudflats, incoming tides rise rapidly; always check local tide tables and stay within marked walkways."
+    }
+  ],
+  "island_extensions": [
+    {
+      "island_id": "EXT_JEJU",
+      "name_ko": "제주도 확장 옵션 (남해안·목포·여수·부산 연계)",
+      "name_en": "Jeju Island Extension (Linked from South Coast Ports or Domestic Flights)",
+      "connection_ko": "순환 루트 중 부산·여수·목포 등 남해안 주요 항구의 연안여객선 또는 김포·김해·청주·광주 등 국내선 항공편으로 확장 연결할 수 있습니다. (여객선 운항 및 항공 스케줄은 기상과 시기에 따라 변동되므로 공식 선사·항공사에서 확인 필요)",
+      "connection_en": "Connects easily via coastal ferries from Busan, Yeosu, or Mokpo, or via frequent domestic flights. (Verify ferry and flight schedules directly with operators due to seasonal and weather adjustments.)",
+      "reused_spot_ids": [
+        "JEJU_01",
+        "JEJU_02",
+        "JEJU_03",
+        "JEJU_04",
+        "JEJU_05",
+        "JEJU_06",
+        "JEJU_07",
+        "JEJU_08",
+        "JEJU_LOCAL_FOOD_01"
+      ]
+    },
+    {
+      "island_id": "EXT_ULLEUNG",
+      "name_ko": "울릉도·독도 확장 옵션 (동해안 강릉·묵호·후포·포항 연계)",
+      "name_en": "Ulleungdo & Dokdo Extension (Linked from East Coast Ferry Ports)",
+      "connection_ko": "동해안 구간(강릉항, 동해 묵호항, 울진 후포항, 포항 영일만항 등)에서 출항하는 여객선을 통해 왕복 확장할 수 있습니다. 동해 기상(풍랑특보)에 따라 결항이 잦으므로 순환 일정 중 예비일(버퍼 데이)을 확보한 상태에서 계획하는 것이 안전합니다.",
+      "connection_en": "Accessible via passenger ferries departing East Coast ports (Gangneung, Mukho, Hupo, or Pohang). Because East Sea swells frequently cause cancellations, build flexible buffer days into your itinerary.",
+      "reused_spot_ids": []
+    }
+  ],
+  "official_sources": [
+    {
+      "name": "한국관광공사 두루누비 (코리아둘레길 공식 포털)",
+      "url": "https://www.durunubi.kr"
+    },
+    {
+      "name": "한국철도공사 코레일",
+      "url": "https://www.letskorail.com"
+    },
+    {
+      "name": "국립공원공단",
+      "url": "https://www.knps.or.kr"
+    },
+    {
+      "name": "파주시 DMZ 평화관광 안내",
+      "url": "https://tour.paju.go.kr"
+    },
+    {
+      "name": "강화군 문화관광",
+      "url": "https://www.ganghwa.go.kr/open_content/tour"
+    },
+    {
+      "name": "VisitKorea DMZ access guidance",
+      "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=201636"
+    }
+  ],
+  "romi_review_date": "2026-12-08",
+  "romi_review": {
+    "scope": "Partial editorial and factual review; no blanket verification. Preserve original research separately. Only independently checked fields may be displayed; hide unverified operational details, links, prices, photos and unresolved IDs.",
+    "implementation_status": "PENDING_CLO_TEST",
+    "constraints": [
+      "All itineraries are planning drafts, not validated schedules. 7-day route is a highlights sampler; 14-day route requires route/time validation; 30-day route requires consistent 29-night allocation and fixed basecamps. Do not publish day-by-day schedules until validated.",
+      "Reuse existing IDs only after resolving them to actual records and matching names; do not assign Seoul IDs to Paju. Missing towns remain route waypoints, not invented attractions.",
+      "Jeju and Ulleung/Dokdo are separate optional extensions; verify live ferry routes before displaying port names.",
+      "This route is distinct from official Korea Dulle Trail; do not imply completion of official walking trail."
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_about": "HELLO VOYAGER classification for SEOUL_TOP_100_PART_01 (CLO draft from signature_items and tagline, 2026.12.07; ROMI review pending). The original file is not changed. Area comes from each place's district field; types are listed here.",
+  "status": "CLO_DRAFT_PENDING_ROMI_REVIEW",
+  "areas": {
+    "Jongno-gu": { "ko": "종로", "en": "Jongno" },
+    "Jung-gu": { "ko": "중구", "en": "Jung-gu" },
+    "Yongsan-gu": { "ko": "용산", "en": "Yongsan" },
+    "Mapo-gu": { "ko": "마포", "en": "Mapo" },
+    "Seongdong-gu": { "ko": "성동", "en": "Seongdong" },
+    "Seocho-gu": { "ko": "서초", "en": "Seocho" },
+    "Eunpyeong-gu": { "ko": "은평", "en": "Eunpyeong" }
+  },
+  "food_types": {
+    "soup": { "ko": "국물 · 탕", "en": "Soups & stews" },
+    "noodle": { "ko": "면 · 만두", "en": "Noodles & dumplings" },
+    "bbq": { "ko": "고기구이", "en": "Korean BBQ" },
+    "seafood": { "ko": "게장 · 해산물", "en": "Crab & seafood" },
+    "chinese": { "ko": "중식", "en": "Chinese" },
+    "vegan": { "ko": "채식 · 비건", "en": "Vegetarian & vegan" }
+  },
+  "cafe_types": {
+    "hanok": { "ko": "한옥 · 전통", "en": "Hanok & traditional" },
+    "view": { "ko": "뷰 · 루프탑", "en": "Views & rooftops" },
+    "bakery": { "ko": "베이커리 · 디저트", "en": "Bakery & desserts" },
+    "coffee": { "ko": "스페셜티 커피", "en": "Specialty coffee" },
+    "space": { "ko": "공간 · 건축", "en": "Design spaces" }
+  },
+  "places": {
+    "SEOUL_FOOD_01": ["noodle"], "SEOUL_FOOD_02": ["soup"], "SEOUL_FOOD_03": ["soup"], "SEOUL_FOOD_04": ["soup"],
+    "SEOUL_FOOD_05": ["noodle"], "SEOUL_FOOD_06": ["noodle"], "SEOUL_FOOD_07": ["noodle"], "SEOUL_FOOD_08": ["noodle"],
+    "SEOUL_FOOD_09": ["soup"], "SEOUL_FOOD_10": ["soup"], "SEOUL_FOOD_11": ["soup"], "SEOUL_FOOD_12": ["soup"],
+    "SEOUL_FOOD_13": ["soup"], "SEOUL_FOOD_14": ["chinese"], "SEOUL_FOOD_15": ["vegan"], "SEOUL_FOOD_16": ["soup"],
+    "SEOUL_FOOD_17": ["vegan", "noodle"], "SEOUL_FOOD_18": ["bbq"], "SEOUL_FOOD_19": ["seafood"], "SEOUL_FOOD_20": ["bbq"],
+    "SEOUL_CAFE_01": ["hanok"], "SEOUL_CAFE_02": ["hanok", "bakery"], "SEOUL_CAFE_03": ["hanok", "bakery"], "SEOUL_CAFE_04": ["view", "coffee"],
+    "SEOUL_CAFE_05": ["view", "coffee"], "SEOUL_CAFE_06": ["view", "bakery"], "SEOUL_CAFE_07": ["hanok", "bakery"], "SEOUL_CAFE_08": ["hanok", "coffee"],
+    "SEOUL_CAFE_09": ["hanok", "view"], "SEOUL_CAFE_10": ["bakery", "space"], "SEOUL_CAFE_11": ["space", "coffee"], "SEOUL_CAFE_12": ["bakery", "space"],
+    "SEOUL_CAFE_13": ["bakery"], "SEOUL_CAFE_14": ["coffee", "space"], "SEOUL_CAFE_15": ["coffee", "space"], "SEOUL_CAFE_16": ["coffee"],
+    "SEOUL_CAFE_17": ["coffee", "space"], "SEOUL_CAFE_18": ["hanok", "space"], "SEOUL_CAFE_19": ["bakery"], "SEOUL_CAFE_20": ["view"]
+  }
+}

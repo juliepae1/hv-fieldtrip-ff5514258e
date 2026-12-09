@@ -1,0 +1,774 @@
+{
+  "schema_ref": "../../schemas/service.schema.json",
+  "project_version": "2.1.0-mvp",
+  "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+  "country_code": "kr",
+  "inventory_status": {
+    "authored_core_records": 20,
+    "expected_full_batch001_records": 27,
+    "missing_batch001_records": "PENDING_ROMI_RECOVERY"
+  },
+  "services": [
+    {
+      "service_id": "KR_VISA_KETA",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "BEFORE_YOU_GO",
+      "name": {
+        "en": "K-ETA (Korea Electronic Travel Authorization)",
+        "ko": "대한민국 전자여행허가제 (K-ETA)"
+      },
+      "official_url": "https://www.k-eta.go.kr",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ALL"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": true,
+        "notes": "Applicability depends on nationality, passport type, visa/residence status, and arrival date (including temporary exemption periods)."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://www.k-eta.go.kr",
+        "source_title": "Ministry of Justice K-ETA Official Portal"
+      }
+    },
+    {
+      "service_id": "KR_ENTRY_ARRIVAL_CARD",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "BEFORE_YOU_GO",
+      "name": {
+        "en": "Korea e-Arrival Card & Entry Declaration",
+        "ko": "대한민국 전자입국신고서 안내"
+      },
+      "official_url": "https://www.e-arrivalcard.go.kr",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ALL"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": null,
+        "notes": "Required for eligible foreign travelers without valid K-ETA or Korean ARC, depending on nationality and entry status."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://www.e-arrivalcard.go.kr",
+        "source_title": "Korea e-Arrival Card Official Portal"
+      }
+    },
+    {
+      "service_id": "KR_CONN_AIRPORT_WIFI",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "FIRST_24_HOURS",
+      "name": {
+        "en": "Airport Free Wi-Fi & Terminal Connectivity",
+        "ko": "공항 무료 Wi-Fi 및 통신 안내"
+      },
+      "official_url": "https://www.airport.kr",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ICN",
+        "GMP",
+        "PUS",
+        "CJU",
+        "OTHER_AIRPORT"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": null,
+        "notes": "Connect to official airport Wi-Fi upon arrival to cache offline guides and check transport routes. Beware of captive portal login screens."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://www.airport.kr",
+        "source_title": "Incheon International Airport Official Portal"
+      }
+    },
+    {
+      "service_id": "KR_CONN_SIM_ESIM",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "FIRST_24_HOURS",
+      "name": {
+        "en": "Airport SIM / eSIM Roaming Centers",
+        "ko": "공항 유심·eSIM 로밍센터 안내"
+      },
+      "official_url": "https://www.airport.kr",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ICN",
+        "GMP",
+        "PUS",
+        "CJU",
+        "OTHER_AIRPORT"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": null,
+        "foreign_card_supported": true,
+        "notes": "Data-only eSIM plans restrict standard voice calls (112/119/1330). Confirm whether your plan includes a Korean voice number."
+      },
+      "emergency_disclaimer": "Data-only eSIM restricts standard voice calls. Emergency voice call connection cannot be guaranteed.",
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://www.airport.kr",
+        "source_title": "Airport Arrival Connectivity Guide"
+      }
+    },
+    {
+      "service_id": "KR_AIRPORT_INFO_ICN",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "FIRST_24_HOURS",
+      "name": {
+        "en": "Incheon International Airport (ICN) Official Transport",
+        "ko": "인천국제공항 공식 교통 안내"
+      },
+      "official_url": "https://www.airport.kr",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ICN"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": null,
+        "notes": "Official terminal T1/T2 schedules for AREX, airport limousine buses, and taxi stands."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://www.airport.kr",
+        "source_title": "Incheon International Airport Corp"
+      }
+    },
+    {
+      "service_id": "KR_AIRPORT_INFO_REGIONAL",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "FIRST_24_HOURS",
+      "name": {
+        "en": "Korea Airports Corp (GMP, PUS, CJU & Regional Airports)",
+        "ko": "한국공항공사 (김포·김해·제주 및 지방공항 공식 안내)"
+      },
+      "official_url": "https://www.airport.co.kr",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "GMP",
+        "PUS",
+        "CJU",
+        "OTHER_AIRPORT"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": null,
+        "notes": "Official transport and terminal information for Gimpo, Gimhae, Jeju, Cheongju, Daegu, Muan, Yangyang, and other regional airports."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://www.airport.co.kr",
+        "source_title": "Korea Airports Corporation"
+      }
+    },
+    {
+      "service_id": "KR_RAIL_AREX",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "TRANSPORT",
+      "name": {
+        "en": "AREX Airport Railroad (Incheon / Gimpo to Seoul)",
+        "ko": "공항철도 AREX (인천·김포공항 ↔ 서울역)"
+      },
+      "official_url": "https://www.arex.or.kr",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ICN",
+        "GMP"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": null,
+        "foreign_card_supported": null,
+        "notes": "Express Train requires reserved seat ticket; All-Stop Train accepts T-money transit card."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://www.arex.or.kr",
+        "source_title": "Airport Railroad Co., Ltd."
+      }
+    },
+    {
+      "service_id": "KR_TRAIN_KORAIL",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "TRANSPORT",
+      "name": {
+        "en": "KORAIL (KTX & Intercity Train Booking)",
+        "ko": "코레일 (KTX 및 일반열차 예매)"
+      },
+      "official_url": "https://www.letskorail.com",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ICN",
+        "GMP",
+        "PUS",
+        "OTHER_AIRPORT"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": null,
+        "foreign_card_supported": null,
+        "notes": "Check departure station (Seoul, Yongsan, Suseo, etc.) and foreign credit card payment rules on official portal."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": true,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": "2026-12-04",
+        "next_review_at": "2026-12-10",
+        "source_url": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27228",
+        "source_title": "KORAIL Official Press Release (2026-08-31)"
+      }
+    },
+    {
+      "service_id": "KR_TRAIN_SRT",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "TRANSPORT",
+      "name": {
+        "en": "SRT High-Speed Rail Portal (Transition Verification Pending)",
+        "ko": "SRT 고속열차 안내 (통합 전환 독립 검증 대기)"
+      },
+      "official_url": "https://etk.srail.kr",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ICN",
+        "GMP",
+        "PUS"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": null,
+        "foreign_card_supported": null,
+        "notes": "SR Notice No. 909 announced KTX-SRT integration effective 2026-09-01; standalone portal closure status is pending independent link verification."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": true,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": "2026-12-04",
+        "next_review_at": "2026-12-10",
+        "source_url": "https://etk.srail.kr/cms/article/view.do?postNo=909&pageId=TK0502000000",
+        "source_title": "SR Official Notice No. 909 (2026-08-03)"
+      }
+    },
+    {
+      "service_id": "KR_BUS_AIRPORT_LIMO",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "TRANSPORT",
+      "name": {
+        "en": "Airport Limousine Bus Official Info (Separated from KOBUS)",
+        "ko": "공항 리무진버스 공식 안내 (코버스와 분리)"
+      },
+      "official_url": "https://www.airport.kr",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ICN",
+        "GMP",
+        "PUS",
+        "CJU",
+        "OTHER_AIRPORT"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": null,
+        "notes": "Airport limousine buses use airport ticket counters/kiosks or T-money depending on route; separate from KOBUS intercity express terminals."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://www.airport.kr",
+        "source_title": "Official Airport Bus Guide"
+      }
+    },
+    {
+      "service_id": "KR_BUS_KOBUS",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "TRANSPORT",
+      "name": {
+        "en": "KOBUS (Intercity Express Bus Terminal Booking)",
+        "ko": "고속버스 예매 코버스 (시외·고속터미널 전용)"
+      },
+      "official_url": "https://www.kobus.co.kr",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ALL"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": null,
+        "foreign_card_supported": null,
+        "notes": "For intercity express bus terminals; verify foreign credit card support before relying on online booking."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://www.kobus.co.kr",
+        "source_title": "KOBUS Official Portal"
+      }
+    },
+    {
+      "service_id": "KR_TRANSIT_TMONEY",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "TRANSPORT",
+      "name": {
+        "en": "T-money Transit Card (Physical Cash Top-up vs Mobile)",
+        "ko": "티머니 교통카드 (실물 현금충전 vs 모바일 결제 구분)"
+      },
+      "official_url": "https://www.t-money.co.kr",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ALL"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": null,
+        "notes": "Physical T-money cards require KRW cash for convenience store reload. Mobile T-money payment depends on OS and foreign card compatibility."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://www.t-money.co.kr",
+        "source_title": "T-money Co., Ltd."
+      }
+    },
+    {
+      "service_id": "KR_MAP_NAVER",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "EXPLORE_AND_MAPS",
+      "name": {
+        "en": "NAVER Map",
+        "ko": "네이버 지도"
+      },
+      "official_url": "https://map.naver.com",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ALL"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": null,
+        "notes": "Recommended for walking, transit, and driving directions in South Korea. External link only; not an official partnership."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://map.naver.com",
+        "source_title": "NAVER Map Web Portal"
+      }
+    },
+    {
+      "service_id": "KR_MAP_KAKAO",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "EXPLORE_AND_MAPS",
+      "name": {
+        "en": "KakaoMap",
+        "ko": "카카오맵"
+      },
+      "official_url": "https://map.kakao.com",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ALL"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": null,
+        "notes": "Recommended local navigation map in South Korea. External link only; not an official partnership."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://map.kakao.com",
+        "source_title": "KakaoMap Web Portal"
+      }
+    },
+    {
+      "service_id": "KR_LIFE_PAPAGO",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "DAILY_LIFE",
+      "name": {
+        "en": "NAVER Papago Translator",
+        "ko": "네이버 파파고 번역"
+      },
+      "official_url": "https://papago.naver.com",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ALL"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": null,
+        "notes": "Supports Korean-English text, voice, and menu image translation when online."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://papago.naver.com",
+        "source_title": "NAVER Papago Official Web"
+      }
+    },
+    {
+      "service_id": "KR_MED_EGEN",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "DAILY_LIFE",
+      "name": {
+        "en": "E-Gen National Emergency Medical Portal",
+        "ko": "응급의료포털 E-Gen (병원·약국 찾기)"
+      },
+      "official_url": "https://www.e-gen.or.kr",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ALL"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": null,
+        "notes": "Official Ministry of Health and Welfare portal to locate open hospitals, emergency rooms, and pharmacies."
+      },
+      "emergency_disclaimer": "For life-threatening emergencies, call 119 immediately instead of searching web portals.",
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://www.e-gen.or.kr",
+        "source_title": "National Emergency Medical Center"
+      }
+    },
+    {
+      "service_id": "KR_SOS_112",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "HELP_AND_SOS",
+      "name": {
+        "en": "Police Emergency (112)",
+        "ko": "경찰청 범죄신고 112"
+      },
+      "official_url": "https://www.police.go.kr",
+      "phone_number": "112",
+      "is_official_partnership": false,
+      "requires_online": false,
+      "airport_codes": [
+        "ALL"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": null,
+        "notes": "Direct voice call required. Data-only eSIMs cannot make standard voice calls; ask hotel staff or nearby people to dial 112."
+      },
+      "emergency_disclaimer": "112 is for Police emergencies only. Web links and show cards do not replace emergency dispatch. Never place test calls to 112.",
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://www.police.go.kr",
+        "source_title": "Korean National Police Agency"
+      }
+    },
+    {
+      "service_id": "KR_SOS_119",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "HELP_AND_SOS",
+      "name": {
+        "en": "Fire, Rescue & Medical Ambulance (119)",
+        "ko": "소방청 화재·구조·구급 119"
+      },
+      "official_url": "https://www.nfa.go.kr",
+      "phone_number": "119",
+      "is_official_partnership": false,
+      "requires_online": false,
+      "airport_codes": [
+        "ALL"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": null,
+        "notes": "Direct voice call required. Data-only eSIMs cannot make standard voice calls; ask hotel staff or nearby people to dial 119."
+      },
+      "emergency_disclaimer": "119 is for Fire and Medical Ambulance emergencies only. Web links and show cards do not replace emergency dispatch. Never place test calls to 119.",
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://www.nfa.go.kr",
+        "source_title": "National Fire Agency"
+      }
+    },
+    {
+      "service_id": "KR_HELP_1330",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "HELP_AND_SOS",
+      "name": {
+        "en": "Korea Travel Helpline (1330 — Non-emergency)",
+        "ko": "한국관광공사 관광통역안내 1330 (비긴급)"
+      },
+      "official_url": "https://english.visitkorea.or.kr",
+      "phone_number": "1330",
+      "is_official_partnership": false,
+      "requires_online": false,
+      "airport_codes": [
+        "ALL"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": null,
+        "notes": "24/7 tourism information, interpretation, and tourist complaint helpline. Language-specific hours require verification."
+      },
+      "emergency_disclaimer": "1330 is a non-emergency travel helpline, not an emergency dispatch replacement for 112 or 119.",
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://english.visitkorea.or.kr",
+        "source_title": "Korea Tourism Organization"
+      }
+    },
+    {
+      "service_id": "KR_HELP_EMBASSY_DIR",
+      "legacy_batch001_id": null,
+      "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+      "country_code": "kr",
+      "category": "HELP_AND_SOS",
+      "name": {
+        "en": "Foreign Embassies & Consulates in Korea",
+        "ko": "주한 외국공관·대사관 연락처 안내"
+      },
+      "official_url": "https://www.mofa.go.kr",
+      "phone_number": null,
+      "is_official_partnership": false,
+      "requires_online": true,
+      "airport_codes": [
+        "ALL"
+      ],
+      "access_conditions": {
+        "lookup_without_login": true,
+        "account_required_for_booking": false,
+        "foreign_card_supported": null,
+        "notes": "Contact your national embassy or consulate in South Korea for emergency travel documents or lost passport assistance."
+      },
+      "emergency_disclaimer": null,
+      "verification": {
+        "official_doc_verified": null,
+        "link_checked": null,
+        "signup_tested": null,
+        "booking_tested": null,
+        "payment_tested": null,
+        "live_user_tested": null,
+        "last_verified_at": null,
+        "next_review_at": "2026-12-10",
+        "source_url": "https://www.mofa.go.kr",
+        "source_title": "Ministry of Foreign Affairs Republic of Korea"
+      }
+    }
+  ]
+}

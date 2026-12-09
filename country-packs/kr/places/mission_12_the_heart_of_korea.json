@@ -1,0 +1,905 @@
+{
+  "mission_id": "MISSION_12",
+  "route_name_ko": "대한민국 내륙 역사·문화·자연 여행 (THE HEART OF KOREA)",
+  "route_name_en": "The Heart of Korea — Inland History, Culture & Nature",
+  "status": "ROMI_CONDITIONAL_IMPLEMENTATION_REVIEW",
+  "ui_rules_applied": {
+    "hide_pending_in_ui": true,
+    "individual_map_buttons": true,
+    "verified_content_only": true,
+    "unverified_photos_excluded": true
+  },
+  "regions": [
+    {
+      "order": 1,
+      "region_id": "GYEONGJU",
+      "region_name_ko": "경주시",
+      "region_name_en": "Gyeongju",
+      "spots": [
+        {
+          "id": "GYEONGJU_01",
+          "name_ko": "불국사 & 석굴암",
+          "name_en": "Bulguksa Temple & Seokguram Grotto",
+          "unesco_status": {
+            "is_unesco": true,
+            "heritage_type": "UNESCO World Heritage (문화유산)",
+            "official_inscription_ko": "석굴암과 불국사 (1995년 등재)",
+            "official_inscription_en": "Seokguram Grotto and Bulguksa Temple (Inscribed 1995)"
+          },
+          "summary_ko": "통일신라 시대 불교 건축과 조각 예술의 정수를 보여주는 유네스코 세계유산입니다. 청운교·백운교와 다보탑·석가탑이 조화를 이루는 불국사와 토함산 중턱 인공 석굴 속 본존불을 모신 석굴암이 함께 등재되어 있습니다.",
+          "summary_en": "Inscribed as a UNESCO World Heritage site in 1995, Bulguksa Temple and Seokguram Grotto showcase the height of Unified Silla Buddhist architecture and stone sculpture. Visitors can admire Bulguksa's stone bridges and twin pagodas before ascending Mount Tohamsan to view Seokguram's serene granite Buddha.",
+          "key_experiences": [
+            {
+              "ko": "불국사 대웅전 앞 다보탑·석가탑과 청운교·백운교 관람하기",
+              "en": "View the Dabotap and Seokgatap pagodas alongside the Cheongungyo and Baegungyo stone bridges at Bulguksa."
+            },
+            {
+              "ko": "토함산 석굴암 전실 관람 및 동해 방면 산능선 조망하기",
+              "en": "Visit the glass-fronted viewing chamber of Seokguram Grotto on Mount Tohamsan."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "경주 불국사",
+              "label_en": "Bulguksa Temple",
+              "address_ko": "경상북도 경주시 불국로 385",
+              "address_en": "385 Bulguk-ro, Gyeongju-si, Gyeongsangbuk-do",
+              "map_query": "경주 불국사"
+            },
+            {
+              "label_ko": "경주 석굴암",
+              "label_en": "Seokguram Grotto",
+              "address_ko": "경상북도 경주시 불국로 873-243",
+              "address_en": "873-243 Bulguk-ro, Gyeongju-si, Gyeongsangbuk-do",
+              "map_query": "경주 석굴암"
+            }
+          ],
+          "transit_ko": "KTX 경주역 또는 경주시외버스터미널·경주고속버스터미널에서 불국사 방면 시내버스나 택시로 이동하며, 불국사 주차장에서 석굴암까지는 순환 시내버스 또는 택시로 연계합니다.",
+          "transit_en": "Take a city bus or taxi from KTX Gyeongju Station or the intercity/express bus terminals to Bulguksa Temple, then connect via local shuttle bus or taxi up to Seokguram Grotto.",
+          "safety_cautions_ko": "석굴암 석굴 내부는 문화유산 보존을 위해 사진 촬영이 엄격히 금지됩니다. 토함산 고지대에 위치해 경주 시내보다 기온이 낮고 계단 구간이 있으므로 방한 의류와 미끄럼 방지 신발을 착용해야 합니다.",
+          "safety_cautions_en": "Photography inside Seokguram Grotto is strictly prohibited to protect the monument; dress warmly and wear non-slip footwear for the higher mountain elevation and stone steps.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "경주시 문화관광",
+              "url": "https://www.gyeongju.go.kr/tour"
+            },
+            {
+              "name": "국가유산청 국가유산포털",
+              "url": "https://www.heritage.go.kr"
+            }
+          ]
+        },
+        {
+          "id": "GYEONGJU_02",
+          "name_ko": "동궁과 월지 (월성지구)",
+          "name_en": "Donggung Palace and Wolji Pond",
+          "unesco_status": {
+            "is_unesco": true,
+            "heritage_type": "UNESCO World Heritage (문화유산)",
+            "official_inscription_ko": "경주역사유적지구 — 월성지구 (2000년 등재)",
+            "official_inscription_en": "Gyeongju Historic Areas — Wolseong Belt (Inscribed 2000)"
+          },
+          "summary_ko": "신라 왕궁의 별궁 터이자 인공 연못으로, 유네스코 세계유산 경주역사유적지구에 속한 대표 유적입니다. 연못 수면 위로 누각 건축물과 조명이 비치는 야간 경관으로 널리 알려져 있습니다.",
+          "summary_en": "Part of the UNESCO World Heritage Gyeongju Historic Areas, Donggung Palace and Wolji Pond served as a secondary palace complex of the Silla royal court. Its lakeside pavilions are especially celebrated for their illuminated reflections across the water at night.",
+          "key_experiences": [
+            {
+              "ko": "연못 둘레 산책로를 걸으며 물에 비친 임해전 복원 누각 야경 감상하기",
+              "en": "Walk the pond perimeter path to admire the night reflections of the reconstructed pavilions."
+            },
+            {
+              "ko": "인근 첨성대·대릉원(경주역사유적지구)과 연계해 도보 야간 산책하기",
+              "en": "Combine with nearby Cheomseongdae Observatory and Daereungwon Tomb Complex on foot."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "동궁과 월지",
+              "label_en": "Donggung Palace and Wolji Pond",
+              "address_ko": "경상북도 경주시 원화로 102",
+              "address_en": "102 Wonhwa-ro, Gyeongju-si, Gyeongsangbuk-do",
+              "map_query": "경주 동궁과 월지"
+            }
+          ],
+          "transit_ko": "경주시외버스·고속버스터미널에서 시내버스 또는 택시로 도심 사적지 권역까지 빠르게 이동할 수 있으며, 첨성대·월정교와 도보 연계가 가능합니다.",
+          "transit_en": "Easily reached by city bus or a short taxi ride from Gyeongju's bus terminals, and within walking distance of Cheomseongdae and Woljeonggyo Bridge.",
+          "safety_cautions_ko": "일몰 직후 야간 조명이 점등되는 시간대에는 매표소와 산책로가 매우 혼잡하며, 연못 가장자리는 난간이 낮거나 수변과 가까우므로 야간 보행 시 발밑에 주의해야 합니다.",
+          "safety_cautions_en": "Walkways become crowded right after sunset when lights turn on; watch your step near the water's edge in low light.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "경주시 문화관광 동궁과 월지",
+              "url": "https://www.gyeongju.go.kr/tour"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "GJ_FOOD_01",
+        "name_ko": "경주 황남빵 & 찰보리빵",
+        "name_en": "Gyeongju Hwangnam-ppang & Chalbori-ppang (Red Bean & Barley Pastries)",
+        "description_ko": "얇은 밀가루 피 속에 팥앙금을 가득 채워 구운 황남빵과 경주산 찰보리 가루로 만든 폭신한 찰보리빵은 경주를 대표하는 전통 제과 별미입니다.",
+        "description_en": "Traditional Gyeongju pastries featuring thin-crusted sweet red bean buns (Hwangnam-ppang) and soft glutinous barley pancakes (Chalbori-ppang)."
+      }
+    },
+    {
+      "order": 2,
+      "region_id": "ANDONG",
+      "region_name_ko": "안동시",
+      "region_name_en": "Andong",
+      "spots": [
+        {
+          "id": "ANDONG_01",
+          "name_ko": "안동 하회마을",
+          "name_en": "Andong Hahoe Folk Village",
+          "unesco_status": {
+            "is_unesco": true,
+            "heritage_type": "UNESCO World Heritage (문화유산)",
+            "official_inscription_ko": "한국의 역사마을: 하회와 양동 (2010년 등재)",
+            "official_inscription_en": "Historic Villages of Korea: Hahoe and Yangdong (Inscribed 2010)"
+          },
+          "summary_ko": "낙동강이 S자로 휘감아 도는 지형 안에 조선 시대 기와집과 초가집이 원형대로 보존된 유네스코 세계유산 씨족 마을입니다. 현재도 후손들이 실제 거주하며 유교적 전통과 하회별신굿탈놀이 문화를 이어가고 있습니다.",
+          "summary_en": "Encircled by an S-shaped bend of the Nakdonggang River, Hahoe is a UNESCO World Heritage clan village preserving Joseon-era tiled mansions and thatched homes where descendants still reside today.",
+          "key_experiences": [
+            {
+              "ko": "만송정 솔숲과 낙동강 백사장, 고택 골목길 산책하기",
+              "en": "Walk along the Mansongjeong pine grove, riverside sandbars, and historic mansion lanes."
+            },
+            {
+              "ko": "하회세계탈박물관 관람 및 하회별신굿탈놀이 상설공연 일정 확인 후 관람하기",
+              "en": "Visit the Hahoe World Mask Museum and check schedules for traditional mask dance performances."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "안동 하회마을",
+              "label_en": "Andong Hahoe Folk Village",
+              "address_ko": "경상북도 안동시 풍천면 전서로 186 (하회마을관리사무소 일대)",
+              "address_en": "186 Jeonseo-ro, Pungcheon-myeon, Andong-si, Gyeongsangbuk-do",
+              "map_query": "안동 하회마을"
+            }
+          ],
+          "transit_ko": "중앙선 KTX 안동역 및 안동터미널에서 하회마을 방면 시내버스를 타고 하회마을 매표소 정류장에 하차한 뒤, 마을 셔틀버스로 내부 입구까지 이동합니다.",
+          "transit_en": "Take a city bus bound for Hahoe Village from KTX Andong Station or Andong Bus Terminal to the ticket office, then ride the village shuttle bus into the village entrance.",
+          "safety_cautions_ko": "실제 주민이 거주하는 생활 공간이므로 대문이 닫힌 가옥 내부에 무단 출입하지 않아야 하며, 마을 내부는 차량 통행이 제한되고 흙길·돌길이 많습니다.",
+          "safety_cautions_en": "Because residents actively live in the village, do not enter private courtyards; expect unpaved dirt and stone lanes.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "안동 하회마을 공식 홈페이지",
+              "url": "https://www.hahoe.or.kr"
+            },
+            {
+              "name": "안동관광 공식 포털",
+              "url": "https://www.tourandong.com"
+            }
+          ]
+        },
+        {
+          "id": "ANDONG_02",
+          "name_ko": "안동 병산서원",
+          "name_en": "Andong Byeongsan Seowon Confucian Academy",
+          "unesco_status": {
+            "is_unesco": true,
+            "heritage_type": "UNESCO World Heritage (문화유산)",
+            "official_inscription_ko": "한국의 서원 (2019년 등재)",
+            "official_inscription_en": "Seowon, Korean Neo-Confucian Academies (Inscribed 2019)"
+          },
+          "summary_ko": "유네스코 세계유산 '한국의 서원' 9곳 중 하나로, 서애 류성룡 선생을 배향하고 후학을 양성하던 조선 시대 성리학 교육 기관입니다. 낙동강과 병풍처럼 펼쳐진 병산을 정면으로 바라보는 누각 만대루의 건축미가 돋보입니다.",
+          "summary_en": "One of nine academies inscribed under the UNESCO World Heritage 'Seowon, Korean Neo-Confucian Academies,' Byeongsan Seowon honors scholar-statesman Ryu Seong-ryong. Its open-air Mandaeru Pavilion frames panoramic views of the Nakdonggang River and cliffside hills.",
+          "key_experiences": [
+            {
+              "ko": "만대루 누각 너머로 펼쳐지는 낙동강과 병산의 자연 차경 감상하기",
+              "en": "Admire the borrowed scenery of the Nakdonggang River and cliff peaks framed through Mandaeru Pavilion."
+            },
+            {
+              "ko": "강학 공간(입교당)과 제향 공간(존덕사)의 절제된 목조 건축 살펴보기",
+              "en": "Explore the restrained wooden lecture halls and shrine courtyards of this Joseon academy."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "안동 병산서원",
+              "label_en": "Andong Byeongsan Seowon",
+              "address_ko": "경상북도 안동시 풍천면 병산길 386",
+              "address_en": "386 Byeongsan-gil, Pungcheon-myeon, Andong-si, Gyeongsangbuk-do",
+              "map_query": "안동 병산서원"
+            }
+          ],
+          "transit_ko": "하회마을과 인접해 있어 하회마을에서 시내버스(일부 경유 노선) 또는 택시로 연계 이동하는 것이 가장 편리합니다.",
+          "transit_en": "Located close to Hahoe Village; best reached by connecting via local bus or a short taxi ride from Hahoe.",
+          "safety_cautions_ko": "진입 도로 일부 구간이 좁은 강변 비포장·단선 도로이므로 차량 교행에 유의하고, 문화유산 보호를 위해 누각 상부 출입 제한 안내를 준수해야 합니다.",
+          "safety_cautions_en": "The final approach follows a narrow riverside road; drive carefully and respect restricted access rules on historic wooden pavilions.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "한국의 서원 통합보존관리단 병산서원",
+              "url": "https://k-seowon.or.kr"
+            },
+            {
+              "name": "안동관광 유네스코세계유산",
+              "url": "https://www.tourandong.com/public/sub2/sub8.cshtml"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "AD_FOOD_01",
+        "name_ko": "안동찜닭",
+        "name_en": "Andong Jjimdak (Braised Chicken with Glass Noodles)",
+        "description_ko": "토막 낸 닭고기와 당면, 감자, 당근, 건고추를 달콤짭짤한 간장 양념에 센 불로 조려낸 안동 구시장 유래 대표 요리입니다.",
+        "description_en": "Braised chicken simmered with chewy sweet-potato glass noodles, potatoes, carrots, and dried chilies in a rich soy-based sauce."
+      }
+    },
+    {
+      "order": 3,
+      "region_id": "JEONJU",
+      "region_name_ko": "전주시",
+      "region_name_en": "Jeonju",
+      "spots": [
+        {
+          "id": "JEONJU_01",
+          "name_ko": "전주 한옥마을",
+          "name_en": "Jeonju Hanok Village",
+          "unesco_status": {
+            "is_unesco": false,
+            "heritage_type": "Non-UNESCO (국내 전통문화보존지구 / 전주시는 유네스코 음식창의도시)",
+            "official_inscription_ko": "유네스코 세계유산 아님 (전주시 유네스코 음식창의도시 지정)",
+            "official_inscription_en": "Not a UNESCO World Heritage site (Jeonju is a UNESCO Creative City of Gastronomy)"
+          },
+          "summary_ko": "도심 속에 수백 채의 전통 한옥이 군락을 이루고 있는 국내 최대 규모의 도심 한옥 지구입니다. 한옥 골목 산책과 전통 공예, 한복 체험, 길거리 미식을 한 공간에서 즐길 수 있습니다.",
+          "summary_en": "Home to hundreds of preserved traditional wooden courtyard houses in central Jeonju, Jeonju Hanok Village offers walkable heritage lanes, craft workshops, and vibrant street food.",
+          "key_experiences": [
+            {
+              "ko": "태조로와 은행로 한옥 골목길 산책 및 오목대 언덕에서 한옥 지붕 전경 조망하기",
+              "en": "Walk along Taejo-ro and Eunhaeng-ro lanes and climb Omokdae Pavilion for panoramic views over tiled Hanok roofs."
+            },
+            {
+              "ko": "한옥 찻집에서 전통차 마시기 또는 한지·부채 등 전통 공예 체험하기",
+              "en": "Sip traditional Korean tea in a courtyard teahouse or try Hanji paper crafting."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "전주 한옥마을 (오목대·태조로 일대)",
+              "label_en": "Jeonju Hanok Village",
+              "address_ko": "전북특별자치도 전주시 완산구 기린대로 99 일대",
+              "address_en": "Around 99 Girin-daero, Wansan-gu, Jeonju-si, Jeonbuk",
+              "map_query": "전주 한옥마을"
+            }
+          ],
+          "transit_ko": "전라선 KTX 전주역 또는 전주고속·시외버스터미널에서 시내버스나 택시로 도심 한옥마을 입구까지 편리하게 이동할 수 있습니다.",
+          "transit_en": "Easily reached by city bus or taxi from KTX Jeonju Station or Jeonju Express/Intercity Bus Terminals.",
+          "safety_cautions_ko": "주말에는 일부 구간이 차 없는 거리로 운영되며 보행 인파가 집중됩니다. 기와지붕과 목조 담장 보호를 위해 사유지 한옥 진입을 삼가야 합니다.",
+          "safety_cautions_en": "Main lanes become pedestrian-only and crowded on weekends; respect private residential courtyards.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "전주 한옥마을 공식 관광포털",
+              "url": "https://hanok.jeonju.go.kr"
+            }
+          ]
+        },
+        {
+          "id": "JEONJU_02",
+          "name_ko": "전주 경기전",
+          "name_en": "Gyeonggijeon Shrine",
+          "unesco_status": {
+            "is_unesco": false,
+            "heritage_type": "Non-UNESCO (대한민국 사적 제339호)",
+            "official_inscription_ko": "유네스코 세계유산 아님 (국가지정문화유산 사적)",
+            "official_inscription_en": "Not a UNESCO World Heritage site (National Historic Site)"
+          },
+          "summary_ko": "조선 왕조를 개창한 태조 이성계의 어진(초상화)을 봉안하기 위해 1410년에 건립된 왕실 사당입니다. 한옥마을 중심부에 자리해 울창한 대나무 숲길과 고즈넉한 조선 초기 목조 건축미를 보여줍니다.",
+          "summary_en": "Built in 1410 at the heart of Jeonju Hanok Village to enshrine the royal portrait of King Taejo, founder of the Joseon Dynasty, Gyeonggijeon features serene bamboo groves and early Joseon architecture.",
+          "key_experiences": [
+            {
+              "ko": "정전과 어진박물관에서 조선 왕실 초상화 문화 관람하기",
+              "en": "View royal portrait heritage inside the main shrine and the Royal Portrait Museum."
+            },
+            {
+              "ko": "경기전 경내 대나무 숲길과 돌담길 산책하기",
+              "en": "Walk along the tranquil bamboo grove and stone wall paths inside the compound."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "전주 경기전",
+              "label_en": "Gyeonggijeon Shrine",
+              "address_ko": "전북특별자치도 전주시 완산구 태조로 44",
+              "address_en": "44 Taejo-ro, Wansan-gu, Jeonju-si, Jeonbuk",
+              "map_query": "전주 경기전"
+            }
+          ],
+          "transit_ko": "전주 한옥마을 정문(태조로 입구) 바로 안쪽에 위치해 한옥마을 내 도보로 즉시 접근할 수 있습니다.",
+          "transit_en": "Located directly inside the main Taejo-ro entrance of Jeonju Hanok Village, easily accessible on foot.",
+          "safety_cautions_ko": "목조 문화유산 보호를 위해 경내 전역이 금연이며, 전각 내부 및 어진박물관 전시실 내 촬영 규정을 준수해야 합니다.",
+          "safety_cautions_en": "Smoking is strictly prohibited across the wooden heritage complex; follow photography rules inside exhibition halls.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "전주 한옥마을 경기전 안내",
+              "url": "https://hanok.jeonju.go.kr"
+            },
+            {
+              "name": "국가유산청 국가유산포털",
+              "url": "https://www.heritage.go.kr"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "JJ_FOOD_01",
+        "name_ko": "전주비빔밥 & 콩나물국밥",
+        "name_en": "Jeonju Bibimbap & Bean Sprout Soup (Kongnamul Gukbap)",
+        "description_ko": "사골 육수로 지은 밥 위에 황포묵, 나물, 육회와 고추장을 올린 전주비빔밥과 맑고 시원한 콩나물국밥은 전주 미식을 대표하는 메뉴입니다.",
+        "description_en": "Jeonju's signature rice bowl topped with colorful seasoned vegetables, mung-bean jelly, and chili paste, alongside refreshing bean sprout soup."
+      }
+    },
+    {
+      "order": 4,
+      "region_id": "DAMYANG",
+      "region_name_ko": "담양군",
+      "region_name_en": "Damyang",
+      "spots": [
+        {
+          "id": "DAMYANG_01",
+          "name_ko": "담양 죽녹원",
+          "name_en": "Juknokwon Bamboo Forest",
+          "unesco_status": {
+            "is_unesco": false,
+            "heritage_type": "Non-UNESCO (지방정원·산림휴양명소)",
+            "official_inscription_ko": "유네스코 세계유산 아님",
+            "official_inscription_en": "Not a UNESCO World Heritage site"
+          },
+          "summary_ko": "관방제림과 영산강 상류 옆 언덕에 조성된 울창한 대나무 정원으로, 8가지 테마의 죽림욕 산책로가 이어집니다. 사계절 내내 푸른 대숲 사이로 불어오는 바람 소리와 정자 풍경을 즐길 수 있습니다.",
+          "summary_en": "Set on a hillside beside the Yeongsangang River, Juknokwon is a dense bamboo garden offering eight themed walking trails through towering green stalks year-round.",
+          "key_experiences": [
+            {
+              "ko": "운수대통길·죽마고우길 등 울창한 대나무 숲 산책로 걷기",
+              "en": "Walk along shaded bamboo trails such as Unsu Daetong-gil and Jungmagou-gil."
+            },
+            {
+              "ko": "정문 앞 관방제림 고목 숲길과 국수거리 함께 둘러보기",
+              "en": "Stroll across the bridge to the historic Gwanbangjerim riverside trees and Noodle Street."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "담양 죽녹원",
+              "label_en": "Juknokwon Bamboo Forest",
+              "address_ko": "전라남도 담양군 담양읍 죽녹원로 119",
+              "address_en": "119 Jungnogwon-ro, Damyang-eup, Damyang-gun, Jeollanam-do",
+              "map_query": "담양 죽녹원"
+            }
+          ],
+          "transit_ko": "담양공용버스터미널에서 도보 또는 군내버스·택시로 이동 가능하며, 광주종합버스터미널(유·스퀘어)에서 담양행 농어촌버스를 이용하면 죽녹원 인근에 접근할 수 있습니다.",
+          "transit_en": "Accessible from Damyang Bus Terminal on foot or by taxi, or via direct intercity/rural buses from Gwangju U-Square Bus Terminal.",
+          "safety_cautions_ko": "대숲 내부는 구릉 지형으로 돌계단과 흙길 경사가 이어지며, 비나 눈이 내린 뒤에는 바닥이 미끄러우므로 운동화를 착용해야 합니다.",
+          "safety_cautions_en": "Hillside bamboo paths include stone steps and dirt slopes that become slippery after rain or snow; wear sturdy shoes.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "담양 죽녹원 공식 홈페이지",
+              "url": "https://www.juknokwon.go.kr"
+            }
+          ]
+        },
+        {
+          "id": "DAMYANG_02",
+          "name_ko": "담양 메타세쿼이아길",
+          "name_en": "Damyang Metasequoia-lined Road",
+          "unesco_status": {
+            "is_unesco": false,
+            "heritage_type": "Non-UNESCO (가로수길·산책명소)",
+            "official_inscription_ko": "유네스코 세계유산 아님",
+            "official_inscription_en": "Not a UNESCO World Heritage site"
+          },
+          "summary_ko": "1970년대 초반 가로수로 심어진 메타세쿼이아 나무들이 울창한 터널을 이루는 보행 전용 산책로입니다. 봄·여름의 짙은 녹음과 가을의 붉은 단풍이 인상적인 대표 자연 길입니다.",
+          "summary_en": "Planted in the early 1970s, towering metasequoia trees form a dramatic pedestrian tunnel prized for lush summer greens and vivid autumn foliage.",
+          "key_experiences": [
+            {
+              "ko": "차량이 통제된 메타세쿼이아 흙길 산책로 왕복 걷기",
+              "en": "Walk along the car-free dirt promenade beneath towering metasequoia trees."
+            },
+            {
+              "ko": "인접한 메타프로방스 마을과 개구리생태공원 함께 둘러보기",
+              "en": "Explore the adjacent Meta Provence village and ecological park."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "담양 메타세쿼이아길",
+              "label_en": "Damyang Metasequoia-lined Road",
+              "address_ko": "전라남도 담양군 담양읍 메타세쿼이아로 12",
+              "address_en": "12 Metasequoia-ro, Damyang-eup, Damyang-gun, Jeollanam-do",
+              "map_query": "담양 메타세쿼이아길"
+            }
+          ],
+          "transit_ko": "담양공용버스터미널에서 순창·메타세쿼이아길 방면 군내버스 또는 택시로 이동하며, 죽녹원에서 도보 또는 자전거로도 연계 가능합니다.",
+          "transit_en": "Take a local bus or short taxi ride from Damyang Bus Terminal, or walk/cycle over from Juknokwon.",
+          "safety_cautions_ko": "비포장 흙길 구간이 있어 우천 시 물웅덩이나 진흙이 생길 수 있으며, 겨울철에는 낙엽과 서리로 미끄러울 수 있습니다.",
+          "safety_cautions_en": "The unpaved dirt path can become muddy after rain or frosty in winter.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "담양군 문화관광",
+              "url": "https://www.damyang.go.kr/tour"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "DY_FOOD_01",
+        "name_ko": "담양 떡갈비 & 대통밥",
+        "name_en": "Damyang Grilled Short Rib Patties (Tteokgalbi) & Bamboo Rice",
+        "description_ko": "갈빗살을 곱게 다져 양념한 뒤 숯불에 구워낸 담양식 떡갈비와 대나무 통 속에 찹쌀·잡곡·견과류를 담아 쪄낸 대통밥의 조합이 대표적입니다.",
+        "description_en": "Charcoal-grilled minced beef short rib patties paired with sticky multigrain rice steamed inside fragrant bamboo stalks."
+      }
+    },
+    {
+      "order": 5,
+      "region_id": "GWANGJU",
+      "region_name_ko": "광주광역시",
+      "region_name_en": "Gwangju",
+      "spots": [
+        {
+          "id": "GWANGJU_01",
+          "name_ko": "국립아시아문화전당 (ACC)",
+          "name_en": "Asia Culture Center (ACC)",
+          "unesco_status": {
+            "is_unesco": false,
+            "heritage_type": "Non-UNESCO (국가 복합문화예술기관)",
+            "official_inscription_ko": "유네스코 세계유산 아님",
+            "official_inscription_en": "Not a UNESCO World Heritage site"
+          },
+          "summary_ko": "5·18민주광장 옆에 조성된 대형 복합문화예술기관으로, 지상의 공원 산책로(하늘마당)와 지하의 전시·공연 공간이 입체적으로 연결되어 있습니다. 아시아 현대미술 전시와 건축 공간을 함께 경험할 수 있습니다.",
+          "summary_en": "Situated beside May 18 Democracy Square, the Asia Culture Center blends sunken contemporary exhibition halls with an expansive rooftop park (Sky Plaza).",
+          "key_experiences": [
+            {
+              "ko": "문화창조원·복합전시관의 현대미술 및 미디어아트 전시 관람하기",
+              "en": "Explore contemporary art and media installations in the ACC Creation exhibition spaces."
+            },
+            {
+              "ko": "지상 잔디 언덕인 하늘마당과 인접한 5·18민주화운동기록관 둘러보기",
+              "en": "Walk across the Sky Plaza lawn and visit the nearby May 18 Archives."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "국립아시아문화전당 (ACC)",
+              "label_en": "Asia Culture Center (ACC)",
+              "address_ko": "광주광역시 동구 문화전당로 38",
+              "address_en": "38 Munhwajeondang-ro, Dong-gu, Gwangju",
+              "map_query": "국립아시아문화전당"
+            }
+          ],
+          "transit_ko": "광주 도시철도 1호선 문화전당역에서 하차하면 전당 입구로 바로 연결되며, KTX 광주송정역에서 도시철도 1호선으로 환승 없이 접근 가능합니다.",
+          "transit_en": "Directly connected to Culture Complex Station on Gwangju Subway Line 1, offering a direct subway ride from KTX GwangjuSongjeong Station.",
+          "safety_cautions_ko": "월요일 정기 휴관일을 확인하고 방문해야 하며, 건물 규모가 넓어 출입구(문화정보원·문화창조원·예술극장) 위치를 사전에 확인하면 이동이 편리합니다.",
+          "safety_cautions_en": "Closed on Mondays; check exhibition building entrances in advance as the sunken complex spans several blocks.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "국립아시아문화전당 공식 홈페이지",
+              "url": "https://www.acc.go.kr"
+            }
+          ]
+        },
+        {
+          "id": "GWANGJU_02",
+          "name_ko": "무등산국립공원 (증심사지구 & 무등산권 유네스코 세계지질공원)",
+          "name_en": "Mudeungsan National Park (Jeungsimsa & UNESCO Global Geopark)",
+          "unesco_status": {
+            "is_unesco": false,
+            "heritage_type": "Non-UNESCO World Heritage (유네스코 세계지질공원 지정 — UNESCO Global Geopark)",
+            "official_inscription_ko": "유네스코 세계유산 아님 (유네스코 세계지질공원 등재)",
+            "official_inscription_en": "Not a UNESCO World Heritage site (Designated UNESCO Global Geopark)"
+          },
+          "summary_ko": "광주 도심과 맞닿은 산악 국립공원이자 주상절리대(서석대·입석대)로 유네스코 세계지질공원에 지정된 명산입니다. 증심사지구 입구에서 계곡 숲길과 사찰, 미술관 구역을 완만하게 산책할 수 있습니다.",
+          "summary_en": "Rising directly beside downtown Gwangju, Mudeungsan National Park is a designated UNESCO Global Geopark renowned for its high-altitude columnar joints in volcanic tuff. The Jeungsimsa entrance offers forest and temple walks.",
+          "key_experiences": [
+            {
+              "ko": "증심사지구 계곡 탐방로를 따라 증심사와 의재미술관 산책하기",
+              "en": "Walk the forested valley trail in the Jeungsimsa area past Jeungsimsa Temple and Uijae Art Museum."
+            },
+            {
+              "ko": "무등산권 세계지질공원센터에서 주상절리 지질 유산 살펴보기",
+              "en": "Learn about Mudeungsan's columnar joint formations at the Geopark Visitor Center."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "무등산국립공원 증심사지구 (세계지질공원센터)",
+              "label_en": "Mudeungsan National Park (Jeungsimsa Geopark Center)",
+              "address_ko": "광주광역시 동구 증심사길 71",
+              "address_en": "71 Jeungsimsa-gil, Dong-gu, Gwangju",
+              "map_query": "무등산국립공원 증심사"
+            }
+          ],
+          "transit_ko": "국립아시아문화전당 인근 정류장 또는 광주 도심에서 증심사 종점 방면 시내버스나 택시로 이동합니다.",
+          "transit_en": "Take a city bus terminating at Jeungsimsa or a short taxi ride from downtown Gwangju / Asia Culture Center.",
+          "safety_cautions_ko": "정상부 서석대·입석대 등 고지대 산행은 급경사와 암반 구간이 이어지므로 등산화와 방한 장비가 필수이며, 계절별 입산 통제 시간을 확인해야 합니다.",
+          "safety_cautions_en": "High-altitude trails to Seoseokdae require sturdy hiking boots and warm layers; check seasonal trail entry cutoffs.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "국립공원공단 무등산국립공원",
+              "url": "https://www.knps.or.kr"
+            },
+            {
+              "name": "무등산권 유네스코 세계지질공원",
+              "url": "https://geopark.gwangju.go.kr"
+            },
+            {
+              "name": "Mudeungsan UNESCO Global Geopark",
+              "url": "https://www.unesco.org/en/iggp/mudeungsan-unesco-global-geopark"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "GJ_GWANGJU_FOOD_01",
+        "name_ko": "광주 오리탕 & 상추튀김",
+        "name_en": "Gwangju Duck Stew (Oritang) & Lettuce-Wrapped Fritters (Sangchu Twigim)",
+        "description_ko": "들깻가루와 미나리를 듬뿍 넣어 진하게 끓인 오리탕과 오징어·채소 튀김을 양파간장에 찍어 상추에 싸 먹는 광주 특유의 분식이 대표적입니다.",
+        "description_en": "Rich perilla-and-water-parsley duck stew alongside Gwangju's signature crispy squid fritters wrapped in fresh lettuce leaves."
+      }
+    },
+    {
+      "order": 6,
+      "region_id": "GONGJU_BUYEO",
+      "region_name_ko": "공주시 · 부여군",
+      "region_name_en": "Gongju & Buyeo",
+      "spots": [
+        {
+          "id": "GONGJU_BUYEO_01",
+          "name_ko": "공주 공산성 & 무령왕릉과 왕릉원",
+          "name_en": "Gongju Gongsanseong Fortress & Royal Tombs in Songsan-ri (Tomb of King Muryeong)",
+          "unesco_status": {
+            "is_unesco": true,
+            "heritage_type": "UNESCO World Heritage (문화유산)",
+            "official_inscription_ko": "백제역사유적지구 (2015년 등재)",
+            "official_inscription_en": "Baekje Historic Areas (Inscribed 2015)"
+          },
+          "summary_ko": "백제 웅진 시기(475~538년)의 왕도 유적으로 유네스코 세계유산 백제역사유적지구에 등재된 핵심 유산입니다. 금강을 내려다보는 산성 성곽길 공산성과 백제 왕실 고분군인 무령왕릉과 왕릉원이 인접해 있습니다.",
+          "summary_en": "Inscribed as part of the UNESCO World Heritage Baekje Historic Areas, these two sites preserve the Ungjin capital era of the Baekje Kingdom. Walk the riverside ramparts of Gongsanseong Fortress and explore the exhibition hall at the Tomb of King Muryeong.",
+          "key_experiences": [
+            {
+              "ko": "공산성 금서루에서 시작해 금강이 내려다보이는 성곽길 산책하기",
+              "en": "Enter through Geumseoru Gate and walk the fortress walls overlooking the Geumgang River."
+            },
+            {
+              "ko": "무령왕릉과 왕릉원 전시관에서 출토 유물 모형과 고분 축조 방식 관람하기",
+              "en": "Tour the Royal Tombs exhibition hall to see replicas of King Muryeong's tomb artifacts."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "공주 공산성",
+              "label_en": "Gongju Gongsanseong Fortress",
+              "address_ko": "충청남도 공주시 웅진로 280",
+              "address_en": "280 Ungjin-ro, Gongju-si, Chungcheongnam-do",
+              "map_query": "공주 공산성"
+            },
+            {
+              "label_ko": "공주 무령왕릉과 왕릉원",
+              "label_en": "Royal Tombs in Songsan-ri (Tomb of King Muryeong)",
+              "address_ko": "충청남도 공주시 왕릉로 37",
+              "address_en": "37 Wangneung-ro, Gongju-si, Chungcheongnam-do",
+              "map_query": "공주 무령왕릉과 왕릉원"
+            }
+          ],
+          "transit_ko": "공주종합버스터미널 또는 KTX 공주역에서 공산성·무령왕릉 방면 시내버스나 택시로 이동하며, 공산성과 무령왕릉 사이는 도보 또는 택시로 가깝게 연결됩니다.",
+          "transit_en": "Accessible by city bus or taxi from Gongju Bus Terminal or KTX Gongju Station; the fortress and royal tombs sit just minutes apart.",
+          "safety_cautions_ko": "공산성 성곽길은 돌계단과 경사가 가파르고 성벽 바깥쪽 난간이 낮으므로 우천·동절기 미끄럼에 각별히 주의해야 합니다. 무령왕릉 실제 고분 내부는 보존을 위해 출입이 통제되며 모형 전시관으로 관람합니다.",
+          "safety_cautions_en": "Fortress ramparts feature steep stone steps and low outer walls—watch your step in wet or icy weather. The original burial chambers are closed for preservation, with full-scale replicas open to visitors.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "공주시 문화관광",
+              "url": "https://www.gongju.go.kr/tour"
+            },
+            {
+              "name": "충남관광 백제역사유적지구",
+              "url": "https://tour.chungnam.go.kr"
+            }
+          ]
+        },
+        {
+          "id": "GONGJU_BUYEO_02",
+          "name_ko": "부여 부소산성 & 정림사지",
+          "name_en": "Buyeo Busosanseong Fortress & Jeongnimsa Temple Site",
+          "unesco_status": {
+            "is_unesco": true,
+            "heritage_type": "UNESCO World Heritage (문화유산)",
+            "official_inscription_ko": "백제역사유적지구 (2015년 등재)",
+            "official_inscription_en": "Baekje Historic Areas (Inscribed 2015)"
+          },
+          "summary_ko": "백제 사비 시기(538~660년)의 왕궁 후원 산성인 부소산성과 백제 석탑 건축의 원형을 간직한 정림사지로, 모두 유네스코 세계유산 백제역사유적지구에 속합니다. 부여 읍내 도보권에서 백제의 고도 풍경을 차분하게 걸으며 만날 수 있습니다.",
+          "summary_en": "Part of the UNESCO World Heritage Baekje Historic Areas, Buyeo's Sabi-era sites pair the forested riverside paths of Busosanseong Fortress with Jeongnimsa Temple Site's iconic five-story stone pagoda.",
+          "key_experiences": [
+            {
+              "ko": "부소산성 숲길을 따라 사자루와 백마강이 내려다보이는 낙화암 산책하기",
+              "en": "Walk through Busosanseong's wooded paths to Sajaru Pavilion and Nakhwaam Cliff above the Baekmagang River."
+            },
+            {
+              "ko": "정림사지 오층석탑과 정림사지박물관 관람하기",
+              "en": "View the Jeongnimsa Five-Story Stone Pagoda and explore the on-site museum."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "부여 부소산성",
+              "label_en": "Buyeo Busosanseong Fortress",
+              "address_ko": "충청남도 부여군 부여읍 부소로 31",
+              "address_en": "31 Buso-ro, Buyeo-eup, Buyeo-gun, Chungcheongnam-do",
+              "map_query": "부여 부소산성"
+            },
+            {
+              "label_ko": "부여 정림사지",
+              "label_en": "Buyeo Jeongnimsa Temple Site",
+              "address_ko": "충청남도 부여군 부여읍 정림로 83",
+              "address_en": "83 Jeongnim-ro, Buyeo-eup, Buyeo-gun, Chungcheongnam-do",
+              "map_query": "부여 정림사지"
+            }
+          ],
+          "transit_ko": "부여시외버스터미널에서 정림사지와 부소산성 입구까지 도보로 모두 이동할 수 있을 만큼 부여 읍내 중심부에 밀집해 있습니다.",
+          "transit_en": "Both Jeongnimsa Temple Site and Busosanseong Fortress lie within walking distance of Buyeo Intercity Bus Terminal.",
+          "safety_cautions_ko": "부소산성 낙화암 절벽 구간은 경사가 급하고 백마강 방향 절벽이 가파르므로 지정된 안전 울타리를 넘지 않아야 합니다.",
+          "safety_cautions_en": "The trail down to Nakhwaam Cliff is steep; remain strictly behind safety railings overlooking the river.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "부여군 문화관광",
+              "url": "https://www.buyeo.go.kr/tour"
+            },
+            {
+              "name": "백제세계유산센터",
+              "url": "https://www.baekje-heritage.or.kr"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "GB_FOOD_01",
+        "name_ko": "부여 연잎밥 & 공주 밤묵·알밤 요리",
+        "name_en": "Buyeo Lotus Leaf Rice (Yeonnip-bap) & Gongju Chestnut Dishes",
+        "description_ko": "부여 궁남지 일대의 향긋한 연잎에 찹쌀과 견과류를 싸서 찐 연잎밥과 특산물 공주 알밤을 활용한 정식·디저트가 두 고도의 대표 별미입니다.",
+        "description_en": "Fragrant sticky rice steamed inside lotus leaves in Buyeo, paired with Gongju's celebrated roasted and braised local chestnuts."
+      }
+    },
+    {
+      "order": 7,
+      "region_id": "DANYANG",
+      "region_name_ko": "단양군",
+      "region_name_en": "Danyang",
+      "spots": [
+        {
+          "id": "DANYANG_01",
+          "name_ko": "단양 도담삼봉",
+          "name_en": "Danyang Dodamsambong Peaks",
+          "unesco_status": {
+            "is_unesco": false,
+            "heritage_type": "Non-UNESCO World Heritage (대한민국 명승 제44호 / 단양 유네스코 세계지질공원 핵심 명소)",
+            "official_inscription_ko": "유네스코 세계유산 아님 (명승 제44호 · 단양 유네스코 세계지질공원)",
+            "official_inscription_en": "Not a UNESCO World Heritage site (National Scenic Site No. 44 / Danyang UNESCO Global Geopark)"
+          },
+          "summary_ko": "남한강 물줄기 한가운데 우뚝 솟은 세 개의 석회암 봉우리로, 가운데 장군봉 위의 정자 삼도정이 어우러진 단양 대표 경승지입니다. 강변 산책로에서 봉우리와 인근 석문을 함께 둘러볼 수 있습니다.",
+          "summary_en": "Three dramatic limestone peaks rising directly out of the Namhangang River—crowned by the small Samdojeong Pavilion on the central peak—form Danyang's signature river scenery.",
+          "key_experiences": [
+            {
+              "ko": "남한강 수변 광장에서 도담삼봉의 세 봉우리 감상하기",
+              "en": "View the three limestone peaks across the water from the Namhangang riverside plaza."
+            },
+            {
+              "ko": "도담삼봉 옆 계단길을 올라 자연 석회암 아치인 석문 조망하기",
+              "en": "Climb the riverside steps beside Dodamsambong to see Seokmun, a natural limestone stone arch."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "단양 도담삼봉",
+              "label_en": "Danyang Dodamsambong Peaks",
+              "address_ko": "충청북도 단양군 매포읍 삼봉로 644",
+              "address_en": "644 Sambong-ro, Maepo-eup, Danyang-gun, Chungcheongbuk-do",
+              "map_query": "단양 도담삼봉"
+            }
+          ],
+          "transit_ko": "중앙선 KTX 단양역 또는 단양시외버스터미널에서 매포·도담삼봉 방면 농어촌버스나 택시로 이동합니다.",
+          "transit_en": "Take a local bus or taxi bound for Maepo/Dodamsambong from KTX Danyang Station or Danyang Intercity Bus Terminal.",
+          "safety_cautions_ko": "도담삼봉에서 석문으로 올라가는 구간은 돌계단 경사가 가파르며, 겨울철 강변 바람이 차갑고 계단에 서리가 낄 수 있으므로 난간을 잡고 이동해야 합니다.",
+          "safety_cautions_en": "The stone stairs ascending from Dodamsambong to Seokmun Arch are steep and can become frosty in winter; hold handrails carefully.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "단양군 문화관광 도담삼봉",
+              "url": "https://www.danyang.go.kr/tour"
+            },
+            {
+              "name": "Republic of Korea delegation to UNESCO — Danyang Global Geopark designation 2025",
+              "url": "https://unesco.mofa.go.kr/unesco-en/brd/m_8666/view.do?seq=761013"
+            }
+          ]
+        },
+        {
+          "id": "DANYANG_02",
+          "name_ko": "단양 만천하스카이워크",
+          "name_en": "Danyang Mancheonha Skywalk",
+          "unesco_status": {
+            "is_unesco": false,
+            "heritage_type": "Non-UNESCO (전망 관광시설)",
+            "official_inscription_ko": "유네스코 세계유산 아님",
+            "official_inscription_en": "Not a UNESCO World Heritage site"
+          },
+          "summary_ko": "남한강 절벽 위 해발 고지대에 설치된 나선형 전망대로, 소백산 지류와 남한강이 굽이치는 단양 시내 전경을 360도로 조망할 수 있습니다. 정상부 유리 바닥 전망 구간(쓰리핑거)에서 탁 트인 개방감을 체감할 수 있습니다.",
+          "summary_en": "Built high on a cliff above the Namhangang River, this spiral observation tower offers 360-degree views over the winding river valley and Sobaeksan foothills, complete with glass-floored viewing decks.",
+          "key_experiences": [
+            {
+              "ko": "나선형 경사로를 따라 정상 전망대에 올라 남한강 S자 물길 조망하기",
+              "en": "Walk up the spiral ramp to the summit deck for panoramic views of the curving Namhangang River."
+            },
+            {
+              "ko": "투명 유리 바닥으로 된 전망 돌출부에서 절벽 아래 강물 내려다보기",
+              "en": "Step onto the glass-floored cantilever walkways high above the river gorge."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "단양 만천하스카이워크",
+              "label_en": "Danyang Mancheonha Skywalk",
+              "address_ko": "충청북도 단양군 적성면 옷바위길 10",
+              "address_en": "10 Otbawoi-gil, Jeokseong-myeon, Danyang-gun, Chungcheongbuk-do",
+              "map_query": "단양 만천하스카이워크"
+            }
+          ],
+          "transit_ko": "중앙선 KTX 단양역에서 하차 후 매표소까지 택시 또는 시내버스로 이동하며, 매표소에서 정상 전망대까지는 전용 셔틀버스로 올라갑니다.",
+          "transit_en": "Take a taxi or local bus from KTX Danyang Station to the lower ticket office, then ride the dedicated park shuttle bus up to the skywalk.",
+          "safety_cautions_ko": "강풍·폭설·우천·결빙 등 기상 악화 시 전망대 및 액티비티 운영이 즉시 중단되므로 방문 전 단양관광공사 공지를 확인해야 합니다. 유리 바닥 보호를 위해 덧신 착용 등 현장 안내를 준수해야 합니다.",
+          "safety_cautions_en": "Operations close immediately during strong winds, snow, rain, or ice; check Danyang Tourism Corporation notices before visiting and wear provided shoe covers on glass decks.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "단양관광공사 만천하스카이워크",
+              "url": "https://www.dytc.or.kr/mancheonha/98"
+            },
+            {
+              "name": "단양군 문화관광",
+              "url": "https://www.danyang.go.kr/tour"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "DY_DANYANG_FOOD_01",
+        "name_ko": "단양 마늘석갈비 & 마늘만두",
+        "name_en": "Danyang Garlic Grilled Pork Ribs & Garlic Dumplings",
+        "description_ko": "석회암 지대에서 자란 단양 황토마늘을 듬뿍 넣어 구워낸 마늘석갈비와 알싸한 마늘 향을 살린 마늘만두가 단양의 대표 특산 미식입니다.",
+        "description_en": "Charcoal-grilled pork ribs and steamed dumplings generously seasoned with Danyang's famous limestone-grown garlic."
+      }
+    },
+    {
+      "order": 8,
+      "region_id": "SUWON",
+      "region_name_ko": "수원시",
+      "region_name_en": "Suwon",
+      "spots": [
+        {
+          "id": "SUWON_01",
+          "name_ko": "수원 화성 (성곽길 & 방화수류정)",
+          "name_en": "Suwon Hwaseong Fortress (Ramparts & Banghwasuryujeong Pavilion)",
+          "unesco_status": {
+            "is_unesco": true,
+            "heritage_type": "UNESCO World Heritage (문화유산)",
+            "official_inscription_ko": "수원 화성 (1997년 등재)",
+            "official_inscription_en": "Hwaseong Fortress (Inscribed 1997)"
+          },
+          "summary_ko": "조선 정조 대왕이 축조한 18세기 근대 성곽 건축의 걸작으로, 동서양 축성술과 실학 기술이 결합된 유네스코 세계유산입니다. 장안문·화홍문·방화수류정으로 이어지는 성곽길을 따라 도심과 전통 성벽이 어우러진 산책을 즐길 수 있습니다.",
+          "summary_en": "Inscribed as a UNESCO World Heritage site in 1997, Suwon Hwaseong Fortress is an 18th-century defensive masterpiece built by King Jeongjo. Its walkable ramparts link monumental gates like Janganmun with the scenic lakeside Banghwasuryujeong Pavilion.",
+          "key_experiences": [
+            {
+              "ko": "화홍문과 연못 용연이 내려다보이는 방화수류정 성곽 산책하기",
+              "en": "Walk the fortress walls around Hwahongmun Gate and Banghwasuryujeong Pavilion overlooking Yongyeon Pond."
+            },
+            {
+              "ko": "장안문에서 팔달산 서장대로 이어지는 성곽 능선길 걷기",
+              "en": "Follow the rampart trail climbing from Janganmun Gate up to Seojangdae Command Post."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "수원 화성 장안문",
+              "label_en": "Suwon Hwaseong Janganmun Gate",
+              "address_ko": "경기도 수원시 팔달구 정조로 910",
+              "address_en": "910 Jeongjo-ro, Paldal-gu, Suwon-si, Gyeonggi-do",
+              "map_query": "수원 화성 장안문"
+            },
+            {
+              "label_ko": "방화수류정 (동북각루)",
+              "label_en": "Banghwasuryujeong Pavilion",
+              "address_ko": "경기도 수원시 팔달구 수원천로392번길 44-6",
+              "address_en": "44-6 Suwoncheon-ro 392beon-gil, Paldal-gu, Suwon-si, Gyeonggi-do",
+              "map_query": "수원 방화수류정"
+            }
+          ],
+          "transit_ko": "수도권 전철 1호선·수인분당선 및 KTX·일반열차가 정차하는 수원역에서 화성행궁·장안문 방면 시내버스로 환승해 쉽게 접근할 수 있습니다.",
+          "transit_en": "Take a local city bus bound for Hwaseong Haenggung or Janganmun from Suwon Station (served by Subway Line 1, Suin-Bundang Line, and KTX/regular trains).",
+          "safety_cautions_ko": "팔달산 서장대 방면 성곽길은 경사와 돌계단이 가파르며 성벽 바깥쪽은 높이가 높으므로 지정된 보행로 안쪽으로 이동하고 동절기 결빙 시 주의해야 합니다.",
+          "safety_cautions_en": "Rampart sections climbing Mount Paldalsan have steep stone stairs and high outer walls; stay inside designated walkways and watch for winter ice.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "수원문화재단 수원화성관광",
+              "url": "https://www.swcf.or.kr"
+            },
+            {
+              "name": "국가유산청 국가유산포털",
+              "url": "https://www.heritage.go.kr"
+            }
+          ]
+        },
+        {
+          "id": "SUWON_02",
+          "name_ko": "화성행궁 & 행리단길",
+          "name_en": "Hwaseong Haenggung Palace & Haengnidan-gil",
+          "unesco_status": {
+            "is_unesco": null,
+            "heritage_type": "Related attraction; individual World Heritage boundary status not verified",
+            "official_inscription_ko": "수원 화성과 연계 관광지. 개별 세계유산 표기 보류.",
+            "official_inscription_en": "Related to Hwaseong Fortress; individual World Heritage label withheld."
+          },
+          "summary_ko": "정조가 현륭원 참배 시 머물던 행궁입니다. 인근 공방거리와 행리단길에서 전통 건축과 현대 카페 문화를 함께 즐길 수 있습니다.",
+          "summary_en": "Hwaseong Haenggung served as a temporary royal residence for King Jeongjo. Nearby craft streets and Haengnidan-gil combine traditional architecture with contemporary cafe culture.",
+          "key_experiences": [
+            {
+              "ko": "신풍루와 봉수당 등 행궁 정전 관람 및 무예24기 시범공연 일정 확인하기",
+              "en": "Tour the main palace halls of Hwaseong Haenggung and check schedules for the Martial Arts 24 demonstration."
+            },
+            {
+              "ko": "화성행궁 옆 행궁동 공방거리·행리단길 골목 산책하기",
+              "en": "Stroll the adjacent craft workshops and boutique cafes along Haengnidan-gil."
+            }
+          ],
+          "locations": [
+            {
+              "label_ko": "화성행궁",
+              "label_en": "Hwaseong Haenggung Palace",
+              "address_ko": "경기도 수원시 팔달구 정조로 825",
+              "address_en": "825 Jeongjo-ro, Paldal-gu, Suwon-si, Gyeonggi-do",
+              "map_query": "수원 화성행궁"
+            }
+          ],
+          "transit_ko": "수원역(1호선·수인분당선) 또는 매교역(수인분당선)에서 화성행궁 정류장 방면 시내버스로 환승해 하차 후 도보로 바로 진입합니다.",
+          "transit_en": "Transfer at Suwon Station (Line 1 / Suin-Bundang Line) or Maegyo Station to a city bus stopping right outside Hwaseong Haenggung.",
+          "safety_cautions_ko": "목조 전각 보호를 위해 경내 금연 및 화기 반입이 금지되며, 주말 오후에는 행리단길 골목이 혼잡하므로 보행 안전에 유의해야 합니다.",
+          "safety_cautions_en": "Smoking and open flames are strictly prohibited inside the wooden palace grounds; expect busy pedestrian alleys along Haengnidan-gil on weekends.",
+          "photo": null,
+          "official_sources": [
+            {
+              "name": "수원문화재단 화성행궁 안내",
+              "url": "https://www.swcf.or.kr/?p=68"
+            }
+          ]
+        }
+      ],
+      "signature_food": {
+        "id": "SW_FOOD_01",
+        "name_ko": "수원 왕갈비 & 통닭거리",
+        "name_en": "Suwon King-Size Beef Short Ribs (Wang-galbi) & Fried Chicken Street",
+        "description_ko": "큼직한 소갈비에 소금·간장 양념을 재워 숯불에 구워내는 수원 왕갈비와 팔달문 인근 시장 골목에서 가마솥에 통째로 튀겨내는 수원 통닭이 대표 미식입니다.",
+        "description_en": "Generously cut charcoal-grilled beef short ribs alongside whole cauldron-fried chicken from Suwon's historic Paldalmun chicken alley."
+      }
+    }
+  ],
+  "romi_review_date": "2026-12-08",
+  "romi_review": {
+    "scope": "Partial editorial and factual review; no blanket verification. Preserve original research separately. Only independently checked fields may be displayed; hide unverified operational details, links, prices, photos and unresolved IDs.",
+    "implementation_status": "PENDING_CLO_TEST",
+    "constraints": [
+      "Distinguish UNESCO World Heritage, Global Geopark, and Creative City; do not show unverified property boundaries.",
+      "For Gwangju, retain May 18 Democracy Square and Archives context; confirm separate map destination before enabling.",
+      "Do not advertise raw meat as safe; recommend fully cooked alternatives.",
+      "Remove unverified superlatives, exact distances, access guarantees and operating conditions from display."
+    ]
+  }
+}

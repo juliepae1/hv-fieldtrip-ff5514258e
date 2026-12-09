@@ -1,0 +1,504 @@
+{
+  "pack_id": "SEOUL_THROUGH_FOREIGN_EYES_MISSION_01",
+  "version": "1.0.0-beta",
+  "updated_at": "2026-12-08T08:45:00+09:00",
+  "owner": "HELLO VOYAGER GLOBAL (JULIE & ROMI)",
+  "researcher": "GEMINI",
+  "technical_spec": {
+    "image_per_place": 1,
+    "recommended_resolution": "640x400",
+    "target_format": "WebP",
+    "max_file_size_kb": 60,
+    "copyright_policy": "STRICT_VERIFIED_ONLY_NO_UNVERIFIED_DOWNLOAD"
+  },
+  "places": [
+    {
+      "id": "SEOUL_EYE_01",
+      "category": "ICONIC_SEOUL",
+      "name_ko": "경복궁",
+      "name_en": "Gyeongbokgung Palace",
+      "app_display": {
+        "intro_en": "Built in 1395 as the main royal palace of the Joseon Dynasty, Gyeongbokgung offers a striking contrast where centuries-old wooden pavilions stand directly against Seoul's modern skyline and Bugaksan Mountain.",
+        "intro_ko": "1395년 창건된 조선 왕조의 법궁으로, 600년 고궁의 기품과 현대 빌딩 숲이 극적인 대비를 이룹니다. 서울의 시간과 공간이 만나는 가장 상징적인 장소입니다.",
+        "key_experiences": [
+          "Watch the Royal Guard Changing Ceremony at Gwanghwamun Gate",
+          "Walk around Gyeonghoeru Pavilion reflected on the pond",
+          "Explore the palace courtyards framed by Bugaksan Mountain"
+        ],
+        "nearest_subway": "Gyeongbokgung Station (Line 3) / Gwanghwamun Station (Line 5)",
+        "estimated_cost": "KRW 3,000 (Adults) / Free with Hanbok (Details PENDING)",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/경복궁",
+          "google": "https://maps.google.com/?q=37.5796,126.9770",
+          "kakao": "https://map.kakao.com/link/map/경복궁,37.5796,126.9770"
+        },
+        "primary_photo": {
+          "status": "PENDING_SELECTION",
+          "target_spec": "640x400 WebP <= 60KB",
+          "candidate_subject": "Gyeonghoeru Pavilion reflection view",
+          "license_source": "Korea Tourism Organization Photo Gallery (KOGL Type 1 - Commercial Permitted with Attribution) or BOSS Original Photo"
+        }
+      },
+      "internal_research": {
+        "fact_check_notes": "Founded in 1395; reconstructed in 1867 during King Gojong's reign. Exaggerated claims removed.",
+        "foreign_preference_basis": "Consistently ranks as Seoul's #1 landmark in Seoul Metropolitan Government Foreign Visitor Survey and Korea Tourism Organization inbound statistics.",
+        "verified_sources": [
+          "https://royal.khs.go.kr (Korea Heritage Service - Royal Palaces and Tombs Center)"
+        ],
+        "pending_items": [
+          "Exact subway exit numbers",
+          "Seasonal closing hours and Tuesday closure schedule verification"
+        ]
+      }
+    },
+    {
+      "id": "SEOUL_EYE_02",
+      "category": "ICONIC_SEOUL",
+      "name_ko": "N서울타워 & 남산공원",
+      "name_en": "N Seoul Tower & Namsan Park",
+      "app_display": {
+        "intro_en": "Rising from the center of Seoul, Namsan Park and N Seoul Tower reveal how the Han River divides the metropolis into north and south with 360-degree panoramic views.",
+        "intro_ko": "서울의 중심 남산 정상에 자리해 한강이 도시를 동서로 가르는 입체적 지형을 한눈에 조망합니다. 해 질 녘 도심의 불빛이 켜지는 순간이 가장 아름답습니다.",
+        "key_experiences": [
+          "Take in 360-degree city and Han River views at sunset",
+          "Walk the forested Namsan Dulle-gil trails up the mountain",
+          "Ride the Namsan Cable Car or eco-friendly circular bus"
+        ],
+        "nearest_subway": "Myeongdong Station (Line 4) / Chungmuro Station (Lines 3, 4)",
+        "estimated_cost": "Park Walk: Free / Observatory & Cable Car: KRW 15,000–21,000 (Exact fare PENDING)",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/N서울타워",
+          "google": "https://maps.google.com/?q=37.5512,126.9882",
+          "kakao": "https://map.kakao.com/link/map/N서울타워,37.5512,126.9882"
+        },
+        "primary_photo": {
+          "status": "PENDING_SELECTION",
+          "target_spec": "640x400 WebP <= 60KB",
+          "candidate_subject": "Golden hour skyline view of N Seoul Tower and Han River",
+          "license_source": "Seoul Metropolitan Government Official Media Hub (KOGL Type 1) or BOSS Original Photo"
+        }
+      },
+      "internal_research": {
+        "fact_check_notes": "Broadcast tower completed in 1971; opened to public observatory in 1980. Namsan Park is managed by Seoul Metropolitan Government.",
+        "foreign_preference_basis": "Top night-view destination cited in Seoul Tourism Organization (Visit Seoul) international visitor surveys.",
+        "verified_sources": [
+          "https://parks.seoul.go.kr",
+          "https://www.nseoultower.co.kr"
+        ],
+        "pending_items": [
+          "Exact Namsan Sunhwan Bus route numbers (01A/01B) and boarding exit numbers",
+          "Current observatory ticket pricing"
+        ]
+      }
+    },
+    {
+      "id": "SEOUL_EYE_03",
+      "category": "ICONIC_SEOUL",
+      "name_ko": "더현대 서울",
+      "name_en": "The Hyundai Seoul",
+      "app_display": {
+        "intro_en": "Opened in 2021, this flagship retail space dedicates nearly half its floor area to indoor gardens and sunlit walkways, showcasing contemporary Korean fashion, beauty, and food culture.",
+        "intro_ko": "2021년 개관한 서울 대표 복합문화공간으로, 전체 면적의 절반 가까이를 실내 정원과 휴식 공간으로 채웠습니다. 최신 K-패션·뷰티와 미식 트렌드를 한곳에서 경험할 수 있습니다.",
+        "key_experiences": [
+          "Stroll through Sounds Forest, a sunlit 5th-floor indoor garden",
+          "Browse emerging Korean designer fashion and K-beauty pop-ups",
+          "Sample local eateries at Tasty Seoul food hall on B1"
+        ],
+        "nearest_subway": "Yeouido Station (Lines 5, 9) / Yeouinaru Station (Line 5)",
+        "estimated_cost": "Free entry (Dining & shopping varies)",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/더현대서울",
+          "google": "https://maps.google.com/?q=37.5259,126.9284",
+          "kakao": "https://map.kakao.com/link/map/더현대서울,37.5259,126.9284"
+        },
+        "primary_photo": {
+          "status": "PENDING_SELECTION",
+          "target_spec": "640x400 WebP <= 60KB",
+          "candidate_subject": "5F Sounds Forest indoor garden atrium",
+          "license_source": "BOSS Original Photo or Wikimedia Commons CC-BY-SA (Commercial promotional images excluded without written consent)"
+        }
+      },
+      "internal_research": {
+        "fact_check_notes": "Opened February 2021 in Yeouido. Dedicates 49% of total floor area to resting spaces and indoor landscaping (Sounds Forest).",
+        "foreign_preference_basis": "High foreign tourist tax-refund share and pop-up store foot traffic reported in Seoul retail tourism data.",
+        "verified_sources": [
+          "https://www.ehyundai.com"
+        ],
+        "pending_items": [
+          "Underground walkway exit number from Yeouido Station",
+          "Department store regular monthly Monday closure date"
+        ]
+      }
+    },
+    {
+      "id": "SEOUL_EYE_04",
+      "category": "K_DRAMA_MOVIE",
+      "name_ko": "여의도 한강공원 & 한강 라면",
+      "name_en": "Yeouido Hangang Park & Hangang Ramyeon",
+      "app_display": {
+        "intro_en": "Experience a beloved Korean evening ritual seen in countless K-dramas: cooking instant ramyeon at a riverside convenience store and enjoying a picnic breeze beside the Han River.",
+        "intro_ko": "수많은 K-드라마 속 주인공처럼 편의점 즉석 조리기로 끓인 라면을 강바람과 함께 즐기는 서울만의 야외 문화입니다. 해 질 녘 도심 강변의 자유로운 일상을 경험할 수 있습니다.",
+        "key_experiences": [
+          "Cook instant Korean ramyeon using riverside convenience store machines",
+          "Enjoy a riverside sunset picnic overlooking Mapo Bridge",
+          "Walk or cycle along the illuminated Han River promenade"
+        ],
+        "nearest_subway": "Yeouinaru Station (Line 5)",
+        "estimated_cost": "Park: Free / Instant Ramyeon & Drink: KRW 4,000–7,000",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/여의도한강공원",
+          "google": "https://maps.google.com/?q=37.5284,126.9328",
+          "kakao": "https://map.kakao.com/link/map/여의도한강공원,37.5284,126.9328"
+        },
+        "primary_photo": {
+          "status": "PENDING_SELECTION",
+          "target_spec": "640x400 WebP <= 60KB",
+          "candidate_subject": "Sunset picnic along Yeouido Hangang Park riverside",
+          "license_source": "Korea Tourism Organization Photo Gallery (KOGL Type 1) or BOSS Original Photo"
+        }
+      },
+      "internal_research": {
+        "fact_check_notes": "Referenced as a cultural motif across K-dramas (e.g., Vincenzo, Crash Landing on You riverside scenes) rather than claiming one single exclusive filming spot. Guardrail: Do not advise leaving personal belongings unattended.",
+        "foreign_preference_basis": "Seoul Tourism Organization highlights 'Hangang Ramyeon' as a top experiential trend among FIT (Foreign Independent Tourists).",
+        "verified_sources": [
+          "https://hangang.seoul.go.kr"
+        ],
+        "pending_items": [
+          "Yeouinaru Station exit number",
+          "Seasonal designated picnic tent zone hours"
+        ]
+      }
+    },
+    {
+      "id": "SEOUL_EYE_05",
+      "category": "K_DRAMA_MOVIE",
+      "name_ko": "창신동 절벽마을 & 낙산성곽길",
+      "name_en": "Changsin-dong Cliff Village & Naksan Fortress Trail",
+      "app_display": {
+        "intro_en": "Steep hillside alleys from Seoul's 1970s garment district meet the 600-year-old Hanyangdoseong City Wall, creating a dramatic urban backdrop featured in acclaimed Korean dramas and films.",
+        "intro_ko": "1970년대 봉제공장 골목과 600년 한양도성이 맞닿아 서울의 가장 입체적인 풍경을 만듭니다. 드라마 〈나의 아저씨〉, 〈무빙〉 등 수많은 작품이 담아낸 진짜 서울의 골목입니다.",
+        "key_experiences": [
+          "Walk the illuminated Naksan section of the Seoul City Wall at dusk",
+          "View central Seoul from the Changsin-Sungin Quarry Observatory",
+          "Explore steep hillside stairways and quiet neighborhood cafes"
+        ],
+        "nearest_subway": "Dongmyo Station (Lines 1, 6) / Changsin Station (Line 6)",
+        "estimated_cost": "Free (Cafe & local bus fare separate)",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/창신숭인채석장전망대",
+          "naver_naksan": "https://map.naver.com/p/search/낙산공원",
+          "google": "https://maps.google.com/?q=37.5758,127.0135",
+          "google_naksan": "https://maps.google.com/?q=37.5806,127.0075",
+          "kakao": "https://map.kakao.com/link/map/창신숭인채석장전망대,37.5758,127.0135",
+          "kakao_naksan": "https://map.kakao.com/link/map/낙산공원,37.5806,127.0075"
+        },
+        "primary_photo": {
+          "status": "PENDING_SELECTION",
+          "target_spec": "640x400 WebP <= 60KB",
+          "candidate_subject": "Seoul City Wall Naksan trail overlooking hillside neighborhood at twilight",
+          "license_source": "Seoul Metropolitan Government Official Media Hub (KOGL Type 1) or BOSS Original Photo"
+        }
+      },
+      "internal_research": {
+        "fact_check_notes": "Confirmed filming locations in Changsin-dong/Naksan area: My Mister (tvN, 2018), Moving (Disney+, 2023), Miss Granny (2014). Separate map links provided for Quarry Observatory and Naksan Park.",
+        "foreign_preference_basis": "Strong international fandom interest in filming locations of My Mister and Moving, plus night-walking tours of Hanyangdoseong.",
+        "verified_sources": [
+          "https://seoulcitywall.seoul.go.kr",
+          "https://tour.jongno.go.kr"
+        ],
+        "pending_items": [
+          "Jongno 03 village bus stop exit numbers",
+          "Quarry Observatory cafe operating hours"
+        ]
+      }
+    },
+    {
+      "id": "SEOUL_EYE_06",
+      "category": "K_DRAMA_MOVIE",
+      "name_ko": "백인제가옥 & 북촌 한옥마을",
+      "name_en": "Baek In-je's House & Bukchon Hanok Village",
+      "app_display": {
+        "intro_en": "Built in 1913, Baek In-je's House blends traditional Korean hanok architecture with early 20th-century modern elements, standing inside a historic neighborhood featured in major Korean period films.",
+        "intro_ko": "1913년 건립된 근대 한옥의 정수를 보여주는 백인제가옥과 역사가 살아 숨 쉬는 북촌 골목입니다. 영화 〈암살〉의 실제 촬영지로, 기와지붕 너머 서울 도심을 조망할 수 있습니다.",
+        "key_experiences": [
+          "Tour the preserved courtyard and elevated Sarangchae of Baek In-je's House",
+          "Admire traditional tiled roofs set against N Seoul Tower",
+          "Respect local residents by visiting quietly during designated hours"
+        ],
+        "nearest_subway": "Anguk Station (Line 3)",
+        "estimated_cost": "Free admission (Visitor rules apply)",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/백인제가옥",
+          "naver_bukchon": "https://map.naver.com/p/search/북촌한옥마을",
+          "google": "https://maps.google.com/?q=37.5824,126.9849",
+          "google_bukchon": "https://maps.google.com/?q=37.5826,126.9830",
+          "kakao": "https://map.kakao.com/link/map/백인제가옥,37.5824,126.9849",
+          "kakao_bukchon": "https://map.kakao.com/link/map/북촌한옥마을,37.5826,126.9830"
+        },
+        "primary_photo": {
+          "status": "PENDING_SELECTION",
+          "target_spec": "640x400 WebP <= 60KB",
+          "candidate_subject": "Traditional courtyard and wooden eaves of Baek In-je's House",
+          "license_source": "Seoul Museum of History Official Archive (KOGL Type 1) or BOSS Original Photo"
+        }
+      },
+      "internal_research": {
+        "fact_check_notes": "Baek In-je's House built in 1913 (Seoul Folklore Cultural Heritage No. 22); verified filming location for film Assassination (2015). Bukchon Tourist Visiting Hours Regulation (Special Management Area curfew 17:00–10:00 enacted by Jongno-gu) noted.",
+        "foreign_preference_basis": "Top heritage neighborhood visited by international travelers seeking traditional architecture and K-period drama aesthetics.",
+        "verified_sources": [
+          "https://museum.seoul.go.kr",
+          "https://tour.jongno.go.kr"
+        ],
+        "pending_items": [
+          "Exact 2026 Jongno-gu Bukchon curfew enforcement fines and zone boundaries",
+          "Baek In-je's House guided tour reservation requirement and Anguk Station exit number"
+        ]
+      }
+    },
+    {
+      "id": "SEOUL_EYE_07",
+      "category": "HISTORY_IDENTITY",
+      "name_ko": "서대문형무소역사관",
+      "name_en": "Seodaemun Prison History Hall",
+      "app_display": {
+        "intro_en": "Opened in 1908 during the Japanese colonial era, this preserved prison honors the Korean independence activists imprisoned here and offers profound insight into Korea's struggle for sovereignty.",
+        "intro_ko": "1908년 일제강점기 개소된 근대 감옥이 원형 그대로 보존된 역사의 현장입니다. 조국의 독립과 자유를 위해 헌신한 평범한 사람들의 용기와 대한민국의 정체성을 깊이 이해할 수 있습니다.",
+        "key_experiences": [
+          "Walk through the preserved red-brick prison blocks and watchtowers",
+          "Read archival records of the 1919 March 1st Independence Movement",
+          "Visit the neighboring Independence Gate (Dongnimmun) across the park"
+        ],
+        "nearest_subway": "Dongnimmun Station (Line 3)",
+        "estimated_cost": "KRW 3,000 (Adults)",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/서대문형무소역사관",
+          "google": "https://maps.google.com/?q=37.5743,126.9561",
+          "kakao": "https://map.kakao.com/link/map/서대문형무소역사관,37.5743,126.9561"
+        },
+        "primary_photo": {
+          "status": "PENDING_SELECTION",
+          "target_spec": "640x400 WebP <= 60KB",
+          "candidate_subject": "Historic red-brick prison building and watchtower at Seodaemun Independence Park",
+          "license_source": "Korea Heritage Service Portal (KOGL Type 1) or BOSS Original Photo"
+        }
+      },
+      "internal_research": {
+        "fact_check_notes": "Opened October 21, 1908 as Gyeongseong Prison; designated Historic Site No. 324. Guardrail: Objective historical presentation without glorifying colonialism or inciting hostility.",
+        "foreign_preference_basis": "Highly rated by international visitors on TripAdvisor and Google Maps for English-language historical interpretation and emotional authenticity.",
+        "verified_sources": [
+          "https://sphh.sscmc.or.kr",
+          "https://www.khs.go.kr"
+        ],
+        "pending_items": [
+          "Dongnimmun Station exit number",
+          "Monday closure and seasonal last-admission time"
+        ]
+      }
+    },
+    {
+      "id": "SEOUL_EYE_08",
+      "category": "HISTORY_IDENTITY",
+      "name_ko": "전쟁기념관",
+      "name_en": "The War Memorial of Korea",
+      "app_display": {
+        "intro_en": "Documenting the 1950–1953 Korean War and Korea's postwar recovery, this national memorial honors UN allied nations while illuminating the resilience behind modern South Korea.",
+        "intro_ko": "1950년 한국전쟁의 역사와 UN 참전국 22개국의 연대, 그리고 폐허를 딛고 일어난 대한민국의 재건 과정을 기록한 공간입니다. 오늘날 평화와 번영의 뿌리를 객관적 사료로 만날 수 있습니다.",
+        "key_experiences": [
+          "Explore the Korean War Room chronicling 1950–1953 history",
+          "Pay respects at the Monument Gallery honoring UN allied troops",
+          "Walk through the outdoor exhibition of historic aircraft and vehicles"
+        ],
+        "nearest_subway": "Samgakji Station (Lines 4, 6) / Namyeong Station (Line 1)",
+        "estimated_cost": "Free admission (Special exhibitions separate)",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/전쟁기념관",
+          "google": "https://maps.google.com/?q=37.5366,126.9771",
+          "kakao": "https://map.kakao.com/link/map/전쟁기념관,37.5366,126.9771"
+        },
+        "primary_photo": {
+          "status": "PENDING_SELECTION",
+          "target_spec": "640x400 WebP <= 60KB",
+          "candidate_subject": "Main ceremonial plaza and War Memorial of Korea building",
+          "license_source": "War Memorial of Korea Official Press Archive (Attribution verified) or BOSS Original Photo"
+        }
+      },
+      "internal_research": {
+        "fact_check_notes": "Opened June 10, 1994 in Yongsan. Covers Korean War (June 25, 1950 – July 27, 1953 Armistice) and 22 UN sending states.",
+        "foreign_preference_basis": "Consistently ranks among top museums in Seoul for foreign visitors from UN allied countries and history travelers.",
+        "verified_sources": [
+          "https://www.warmemo.or.kr"
+        ],
+        "pending_items": [
+          "Samgakji Station exit number",
+          "Monday closure schedule"
+        ]
+      }
+    },
+    {
+      "id": "SEOUL_EYE_09",
+      "category": "HISTORY_IDENTITY",
+      "name_ko": "청계천 & 세운상가",
+      "name_en": "Cheonggyecheon Stream & Sewoon Sangga",
+      "app_display": {
+        "intro_en": "Once covered by postwar shanties and an elevated highway, Cheonggyecheon was restored in 2005 into an urban stream beside 1968's Sewoon Sangga, tracing Seoul's rapid transformation.",
+        "intro_ko": "전후 판자촌과 1970년대 산업화 고가도로를 거쳐 2005년 생태 하천으로 복원된 서울 현대사의 축소판입니다. 1968년 세워진 세운상가와 함께 압축 성장과 도시재생의 궤적을 보여줍니다.",
+        "key_experiences": [
+          "Walk the sunken stream path beneath downtown bridges from Cheonggye Plaza",
+          "View old workshops and modern towers from Sewoon Sangga's elevated deck",
+          "Visit the Cheonggyecheon Museum to see postwar reconstruction photos"
+        ],
+        "nearest_subway": "Gwanghwamun Station (Line 5) / Euljiro 3-ga Station (Lines 2, 3)",
+        "estimated_cost": "Free (Stream walk & Cheonggyecheon Museum)",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/청계광장",
+          "naver_sewoon": "https://map.naver.com/p/search/세운상가",
+          "google": "https://maps.google.com/?q=37.5691,126.9787",
+          "google_sewoon": "https://maps.google.com/?q=37.5688,126.9958",
+          "kakao": "https://map.kakao.com/link/map/청계광장,37.5691,126.9787",
+          "kakao_sewoon": "https://map.kakao.com/link/map/세운상가,37.5688,126.9958"
+        },
+        "primary_photo": {
+          "status": "PENDING_SELECTION",
+          "target_spec": "640x400 WebP <= 60KB",
+          "candidate_subject": "Cheonggyecheon urban stream flowing between downtown Seoul buildings",
+          "license_source": "Seoul Facilities Corporation / Seoul Media Hub (KOGL Type 1) or BOSS Original Photo"
+        }
+      },
+      "internal_research": {
+        "fact_check_notes": "Cheonggye Overpass built 1967–1976; Cheonggyecheon Restoration Project completed October 2005. Sewoon Sangga completed in 1968. Separate map links provided for Cheonggye Plaza and Sewoon Sangga.",
+        "foreign_preference_basis": "Globally studied urban regeneration benchmark and popular evening walking route for foreign visitors.",
+        "verified_sources": [
+          "https://www.sisul.or.kr",
+          "https://museum.seoul.go.kr"
+        ],
+        "pending_items": [
+          "Exact exit numbers for Gwanghwamun and Euljiro 3-ga stations",
+          "Sewoon Sangga rooftop/skywalk opening hours"
+        ]
+      }
+    },
+    {
+      "id": "SEOUL_EYE_10",
+      "category": "LIVE_LIKE_A_LOCAL",
+      "name_ko": "망원시장 & 망원한강공원",
+      "name_en": "Mangwon Market & Mangwon Hangang Park",
+      "app_display": {
+        "intro_en": "Loved by neighborhood residents for daily groceries and affordable snacks, Mangwon Market pairs authentic local food stalls with an easy ten-minute walk to a relaxed riverside park.",
+        "intro_ko": "관광객 인파 대신 동네 주민들이 장바구니를 들고 찾는 정겨운 생활 밀착형 전통시장입니다. 시장에서 고른 간식을 들고 도보 10분 거리의 망원한강공원에서 여유로운 피크닉을 즐길 수 있습니다.",
+        "key_experiences": [
+          "Taste local street snacks like dakgangjeong, croquettes, and tteokbokki",
+          "Browse side-dish shops and fruit stalls alongside neighborhood shoppers",
+          "Walk 10 minutes to Mangwon Hangang Park for a quiet riverside break"
+        ],
+        "nearest_subway": "Mangwon Station (Line 6)",
+        "estimated_cost": "KRW 5,000–15,000 (Street food & snacks)",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/망원시장",
+          "naver_park": "https://map.naver.com/p/search/망원한강공원",
+          "google": "https://maps.google.com/?q=37.5561,126.9056",
+          "google_park": "https://maps.google.com/?q=37.5559,126.8944",
+          "kakao": "https://map.kakao.com/link/map/망원시장,37.5561,126.9056",
+          "kakao_park": "https://map.kakao.com/link/map/망원한강공원,37.5559,126.8944"
+        },
+        "primary_photo": {
+          "status": "PENDING_SELECTION",
+          "target_spec": "640x400 WebP <= 60KB",
+          "candidate_subject": "Bustling covered arcade of Mangwon Market with local food stalls",
+          "license_source": "Korea Tourism Organization Photo Gallery (KOGL Type 1) or BOSS Original Photo"
+        }
+      },
+      "internal_research": {
+        "fact_check_notes": "Neighborhood traditional market in Mapo-gu; pedestrian distance to Mangwon Hangang Park is approx. 700–800m (~10 mins). Separate map links provided for market and park.",
+        "foreign_preference_basis": "Preferred by repeat foreign visitors seeking less crowded alternatives to Gwangjang Market.",
+        "verified_sources": [
+          "https://korean.visitkorea.or.kr",
+          "https://www.mapo.go.kr"
+        ],
+        "pending_items": [
+          "Mangwon Station exit number",
+          "Individual stall closing days and cash/card acceptance notes"
+        ]
+      }
+    },
+    {
+      "id": "SEOUL_EYE_11",
+      "category": "LIVE_LIKE_A_LOCAL",
+      "name_ko": "성수동 연무장길 & 서울숲",
+      "name_en": "Seongsu-dong Yeonmujang-gil & Seoul Forest",
+      "app_display": {
+        "intro_en": "Former shoe factories and red-brick warehouses now house Seoul's most creative cafes, design pop-ups, and galleries right next to the sprawling greenery of Seoul Forest.",
+        "intro_ko": "낡은 수제화 공장과 붉은 벽돌 창고가 서울 젊은 세대의 가장 감각적인 카페와 디자인 공간으로 변신한 동네입니다. 바로 옆 서울숲 산책로에서 현지인들의 주말 휴식 문화를 함께 느낄 수 있습니다.",
+        "key_experiences": [
+          "Explore red-brick factory alleys transformed into cafes and design spaces",
+          "Experience interactive K-beauty and lifestyle pop-ups on Yeonmujang-gil",
+          "Unwind under ginkgo trees alongside locals in Seoul Forest"
+        ],
+        "nearest_subway": "Seongsu Station (Line 2) / Ttukseom Station (Line 2) / Seoul Forest Station (Suin-Bundang Line)",
+        "estimated_cost": "Seoul Forest: Free / Cafe & pop-ups: KRW 6,000–20,000",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/성수동연무장길",
+          "naver_forest": "https://map.naver.com/p/search/서울숲",
+          "google": "https://maps.google.com/?q=37.5422,127.0568",
+          "google_forest": "https://maps.google.com/?q=37.5445,127.0374",
+          "kakao": "https://map.kakao.com/link/map/성수동연무장길,37.5422,127.0568",
+          "kakao_forest": "https://map.kakao.com/link/map/서울숲,37.5445,127.0374"
+        },
+        "primary_photo": {
+          "status": "PENDING_SELECTION",
+          "target_spec": "640x400 WebP <= 60KB",
+          "candidate_subject": "Red-brick streetscape of Seongsu-dong or Seoul Forest ginkgo tree path",
+          "license_source": "Seoul Metropolitan Government Official Media Hub (KOGL Type 1) or BOSS Original Photo"
+        }
+      },
+      "internal_research": {
+        "fact_check_notes": "Seongsu-dong retains designated red-brick architectural conservation areas; Seoul Forest opened in June 2005. Separate map links provided for Yeonmujang-gil and Seoul Forest.",
+        "foreign_preference_basis": "Fastest-growing neighborhood for young international travelers in Seoul Tourism Organization credit card spending reports.",
+        "verified_sources": [
+          "https://parks.seoul.go.kr",
+          "https://www.sd.go.kr"
+        ],
+        "pending_items": [
+          "Exact exit numbers for Seongsu, Ttukseom, and Seoul Forest stations"
+        ]
+      }
+    },
+    {
+      "id": "SEOUL_EYE_12",
+      "category": "LIVE_LIKE_A_LOCAL",
+      "name_ko": "경의선숲길 (연남동 구간)",
+      "name_en": "Gyeongui Line Forest Park (Yeonnam-dong)",
+      "app_display": {
+        "intro_en": "Built atop a former railway line, this linear neighborhood park serves as Yeonnam-dong's living room, lined with independent bookshops, small workshops, and locals walking their dogs.",
+        "intro_ko": "버려진 옛 철길을 지하화해 만든 선형 공원으로, 퇴근길 직장인과 산책하는 동네 주민들이 어우러지는 연남동의 거실 같은 공간입니다. 골목 안쪽 작은 독립서점과 로컬 식당을 발견하는 즐거움이 있습니다.",
+        "key_experiences": [
+          "Stroll the tree-lined railway park alongside neighborhood residents",
+          "Discover independent bookshops and small craft studios in side alleys",
+          "Relax on park benches with takeout coffee in the late afternoon"
+        ],
+        "nearest_subway": "Hongik Univ. Station (Line 2, Airport Railroad, Gyeongui-Jungang Line)",
+        "estimated_cost": "Free (Cafe & dining separate)",
+        "map_links": {
+          "naver": "https://map.naver.com/p/search/경의선숲길연남동",
+          "google": "https://maps.google.com/?q=37.5625,126.9245",
+          "kakao": "https://map.kakao.com/link/map/경의선숲길연남동,37.5625,126.9245"
+        },
+        "primary_photo": {
+          "status": "PENDING_SELECTION",
+          "target_spec": "640x400 WebP <= 60KB",
+          "candidate_subject": "Tree-lined walking path and waterway of Gyeongui Line Forest Park in Yeonnam-dong",
+          "license_source": "Seoul Metropolitan Government Official Media Hub (KOGL Type 1) or BOSS Original Photo"
+        }
+      },
+      "internal_research": {
+        "fact_check_notes": "Gyeongui Line underground project completed and Yeonnam-dong park section opened in 2015. Guardrail: Emphasize quiet residential park etiquette.",
+        "foreign_preference_basis": "High organic visitor retention near Hongik Univ. Station due to Airport Railroad (AREX) direct access and local cafe culture.",
+        "verified_sources": [
+          "https://parks.seoul.go.kr"
+        ],
+        "pending_items": [
+          "Hongik Univ. Station Exit 3 crowd advisory and exact trail distance"
+        ]
+      }
+    }
+  ]
+}

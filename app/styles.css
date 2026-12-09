@@ -1,0 +1,1557 @@
+/* HELLO VOYAGER ALPHA — built to the official design DESIGN_ROMI_FINAL_v1.png */
+:root {
+  color-scheme: light;
+  --navy: #14225F;
+  --navy-btn: #1A33A0;
+  --navy-btn-2: #0E2380;
+  --ink-soft: #4A5784;
+  --white: #FFFFFF;
+  --sos: #E3262F;
+  --sos-2: #C9161F;
+  --display: "Playfair Display", "Georgia", "Times New Roman", serif;
+  --body: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* Official photo background is pending (ROMI). Swap this one variable for the image later, e.g. url(../assets/bg-seoul.jpg) center bottom / cover. */
+  --hv-bg: linear-gradient(180deg, #3D55C4 0%, #6C7FDA 16%, #B7A6E6 34%, #EDB9D6 50%, #FFC79A 62%, #F4A3B8 70%, #6B5CA8 80%, #2A2C6E 100%);
+  /* Pastel glass card tints, read from the official image */
+  --t-blue: linear-gradient(160deg, #EEF4FF, #D3E2FF);
+  --t-peach: linear-gradient(160deg, #FFF6DD, #FFE3AE);
+  --t-mint: linear-gradient(160deg, #EFFFF6, #CDF1DF);
+  --t-lilac: linear-gradient(160deg, #F6F3FF, #E2DBFB);
+  --t-butter: linear-gradient(160deg, #FFF3D9, #FFDDA6);
+  --t-sky: linear-gradient(160deg, #F1F2FF, #DCDDFB);
+  --t-lemon: linear-gradient(160deg, #FFFCE5, #FFF0B3);
+  --t-rose: linear-gradient(160deg, #FFF1F4, #FFD9E2);
+}
+
+* { box-sizing: border-box; margin: 0; }
+html, body { min-height: 100%; }
+body {
+  font-family: var(--body);
+  color: var(--navy);
+  background: var(--hv-bg) fixed;
+  background-color: #6C7FDA;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+button, a { font: inherit; color: inherit; }
+button { cursor: pointer; border: 0; background: none; }
+a { text-decoration: none; }
+:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 2px; box-shadow: 0 0 0 6px var(--navy-btn); border-radius: 12px; }
+.icon { width: 1em; height: 1em; flex: none; }
+
+.hv-app { min-height: 100dvh; display: flex; justify-content: center; }
+main { width: 100%; max-width: 480px; min-height: 100dvh; outline: none; position: relative; }
+@media (min-width: 768px) { main { max-width: 760px; } }
+
+/* ---------- Shared header ---------- */
+.hv-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: max(18px, env(safe-area-inset-top)) 20px 0; }
+.logo-link { display: inline-flex; color: var(--white); filter: drop-shadow(0 2px 6px rgba(20, 34, 95, .35)); }
+.logo-svg { width: 172px; height: auto; }
+.header-actions { display: flex; align-items: center; gap: 8px; }
+.lang-pill { display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 12px 0 10px; border-radius: 999px;
+  background: rgba(255, 255, 255, .88); color: var(--navy); font-weight: 700; font-size: 15px; box-shadow: 0 4px 14px -6px rgba(20, 34, 95, .45); }
+.lang-pill .icon { width: 20px; height: 20px; }
+.lang-pill .icon.chev { width: 14px; height: 14px; }
+.round-btn { position: relative; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  background: rgba(255, 255, 255, .92); color: var(--navy); box-shadow: 0 4px 14px -6px rgba(20, 34, 95, .45); }
+.round-btn .icon { width: 22px; height: 22px; }
+.round-btn .dot { position: absolute; top: 9px; right: 10px; width: 8px; height: 8px; border-radius: 50%; background: var(--sos); border: 2px solid #fff; }
+
+/* ---------- Display titles ---------- */
+.display { font-family: var(--display); font-style: italic; font-weight: 800; color: var(--navy); letter-spacing: -.01em; line-height: .95; text-align: center; }
+.title-wrap { position: relative; display: inline-block; }
+.swoosh { position: absolute; left: 22%; bottom: -14px; width: 82%; height: 20px; }
+
+/* ---------- Welcome ---------- */
+.welcome { min-height: 100dvh; display: flex; flex-direction: column; }
+.welcome-body { flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding: clamp(36px, 9vh, 90px) 24px 24px; }
+.welcome-to { font-family: var(--display); font-style: italic; font-weight: 700; font-size: clamp(38px, 11vw, 56px); color: var(--navy); line-height: 1; }
+.welcome-korea { font-size: clamp(88px, 27vw, 140px); margin-top: 2px; }
+.welcome-sub { margin-top: 30px; font-size: clamp(17px, 5vw, 22px); font-weight: 600; line-height: 1.4; color: var(--navy); }
+.welcome-ctas { width: 100%; max-width: 360px; display: flex; flex-direction: column; gap: 14px; margin-top: 30px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 58px; padding: 0 26px; border-radius: 999px; font-weight: 700; font-size: 20px; }
+.btn .icon { width: 24px; height: 24px; }
+.btn-primary { background: linear-gradient(180deg, var(--navy-btn), var(--navy-btn-2)); color: #fff; box-shadow: 0 10px 24px -10px rgba(14, 35, 128, .8); }
+.btn-primary .btn-label { flex: 1; text-align: center; }
+.btn-outline { background: #fff; color: var(--navy); border: 2px solid var(--navy); }
+.welcome-foot { padding: 0 20px max(16px, env(safe-area-inset-bottom)); text-align: center; font-size: 12px; color: rgba(255, 255, 255, .85); }
+@media (min-width: 768px) { .welcome-ctas { max-width: 420px; } }
+
+/* ---------- Home ---------- */
+.home { padding-bottom: max(24px, env(safe-area-inset-bottom)); }
+.home-title { margin: 30px auto 0; text-align: center; }
+.home-title .display { font-size: clamp(42px, 13vw, 64px); }
+.search { display: flex; align-items: center; gap: 10px; margin: 32px 16px 0; min-height: 54px; padding: 0 8px 0 18px; border-radius: 999px;
+  background: #fff; box-shadow: 0 8px 22px -10px rgba(20, 34, 95, .5); }
+.search .icon { width: 24px; height: 24px; color: var(--navy); }
+.search input { flex: 1; min-width: 0; border: 0; background: none; font: inherit; font-size: 15px; color: var(--navy); outline: none; }
+.search input::placeholder { color: #3A4670; }
+.search .mic { width: 44px; height: 44px; display: grid; place-items: center; color: var(--navy); }
+.search .mic .icon { width: 24px; height: 24px; }
+
+.menu-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 22px 16px 0; }
+.menu-card { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 120px; padding: 12px 4px;
+  border-radius: 20px; text-align: center; color: var(--navy); border: 1px solid rgba(255, 255, 255, .85);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 8px 18px -12px rgba(20, 34, 95, .55); }
+.menu-card .icon { width: 40px; height: 40px; stroke-width: 1.6; }
+.menu-card .label { font-weight: 700; font-size: 15px; line-height: 1.15; letter-spacing: -.01em; }
+.menu-card:active { transform: scale(.97); }
+.tint-blue { background: var(--t-blue); } .tint-peach { background: var(--t-peach); } .tint-mint { background: var(--t-mint); }
+.tint-lilac { background: var(--t-lilac); } .tint-butter { background: var(--t-butter); } .tint-sky { background: var(--t-sky); }
+.tint-lemon { background: var(--t-lemon); } .tint-rose { background: var(--t-rose); }
+.empty-search { grid-column: 1 / -1; padding: 18px; border-radius: 18px; background: rgba(255, 255, 255, .9); text-align: center; font-weight: 600; }
+
+/* Bottom navigation (white bar, Help & SOS red tile at far right) */
+.bottom-nav { display: grid; grid-template-columns: repeat(4, 1fr) 1.15fr; align-items: stretch; gap: 2px; margin: 14px 16px 0; padding: 6px;
+  border-radius: 22px; background: rgba(255, 255, 255, .95); box-shadow: 0 10px 24px -12px rgba(20, 34, 95, .55); }
+.nav-item { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; min-height: 76px; padding: 6px 2px;
+  border-radius: 16px; font-weight: 600; font-size: 13px; line-height: 1.15; text-align: center; color: var(--navy); }
+.nav-item .icon { width: 26px; height: 26px; }
+.nav-sos { background: linear-gradient(180deg, var(--sos), var(--sos-2)); color: #fff; font-weight: 700; box-shadow: 0 6px 14px -6px rgba(201, 22, 31, .8); }
+.nav-sos .icon { width: 28px; height: 28px; }
+.is-fixed { position: sticky; bottom: max(10px, env(safe-area-inset-bottom)); z-index: 5; }
+
+/* ---------- Detail ---------- */
+.detail { padding-bottom: 130px; }
+.detail-top { display: flex; align-items: center; gap: 10px; padding: max(16px, env(safe-area-inset-top)) 16px 0; }
+.detail-top .back { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: rgba(255, 255, 255, .92); box-shadow: 0 4px 14px -6px rgba(20, 34, 95, .45); }
+.detail-top .back .icon { width: 22px; height: 22px; }
+.detail-top .spacer { flex: 1; }
+.detail-head { margin: 22px 16px 0; padding: 22px 20px; border-radius: 26px; background: rgba(255, 255, 255, .9); display: flex; align-items: center; gap: 14px; }
+.detail-head .badge { width: 58px; height: 58px; border-radius: 18px; display: grid; place-items: center; flex: none; }
+.detail-head .badge .icon { width: 32px; height: 32px; }
+.detail-head .badge.sos { background: linear-gradient(180deg, var(--sos), var(--sos-2)); color: #fff; }
+.detail-head h1 { font-family: var(--display); font-style: italic; font-weight: 800; font-size: clamp(28px, 8vw, 40px); line-height: 1.05; }
+.panel { margin: 12px 16px 0; padding: 18px 18px; border-radius: 22px; background: rgba(255, 255, 255, .93); }
+.panel h2 { font-size: 17px; font-weight: 800; margin-bottom: 10px; }
+.panel p { line-height: 1.55; color: var(--ink-soft); font-size: 15px; }
+.panel .note { font-size: 13px; }
+.list { list-style: none; padding: 0; display: grid; gap: 10px; }
+.service { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px; border-radius: 16px; background: #F4F6FD; min-height: 56px; }
+.service b { display: block; font-size: 15px; line-height: 1.3; }
+.service small { display: block; color: var(--ink-soft); font-size: 13px; margin-top: 2px; }
+.service .go { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px; background: var(--navy-btn); color: #fff; font-weight: 700; font-size: 14px; flex: none; }
+.service .go .icon { width: 16px; height: 16px; }
+.step { padding: 14px; border-radius: 16px; background: #F4F6FD; }
+.step b { font-size: 15px; }
+.step ul { margin-top: 6px; padding-left: 18px; color: var(--ink-soft); font-size: 14px; line-height: 1.5; }
+.card-show { padding: 14px; border-radius: 16px; background: #FFF8EC; border: 1px solid #F4E2BF; }
+.card-show b { display: block; font-size: 15px; }
+.card-show .ko { font-size: 19px; font-weight: 700; color: var(--navy); margin-top: 8px; line-height: 1.45; }
+.card-show .en { font-size: 14px; color: var(--ink-soft); margin-top: 4px; line-height: 1.45; }
+.sos-btn { width: 100%; display: grid; grid-template-columns: 88px 1fr; align-items: center; gap: 12px; padding: 16px; min-height: 84px; border-radius: 20px;
+  background: #FFECEE; text-align: left; border: 1px solid #F6C9CD; }
+.sos-btn strong { font-size: 36px; font-weight: 800; color: var(--sos-2); }
+.sos-btn b { display: block; font-size: 16px; }
+.sos-btn small { display: block; color: var(--ink-soft); font-size: 13px; margin-top: 3px; line-height: 1.4; }
+.coming { text-align: center; padding: 30px 18px; }
+.coming .icon { width: 44px; height: 44px; color: var(--ink-soft); }
+.coming h2 { margin: 12px 0 6px; }
+
+/* ---------- Sheet + toast ---------- */
+.sheet-scrim { position: fixed; inset: 0; background: rgba(14, 22, 60, .45); display: flex; align-items: flex-end; justify-content: center; z-index: 20; }
+.sheet { width: 100%; max-width: 480px; background: #fff; border-radius: 26px 26px 0 0; padding: 24px 22px max(26px, env(safe-area-inset-bottom)); position: relative; }
+.sheet h2 { font-family: var(--display); font-style: italic; font-weight: 800; font-size: 30px; }
+.sheet p { margin-top: 10px; color: var(--ink-soft); line-height: 1.55; }
+.sheet .close { position: absolute; top: 14px; right: 14px; width: 44px; height: 44px; display: grid; place-items: center; }
+.sheet .close .icon { width: 22px; height: 22px; }
+.toast { position: fixed; left: 50%; bottom: 120px; transform: translateX(-50%); background: var(--navy); color: #fff; padding: 12px 18px; border-radius: 14px;
+  font-size: 14px; max-width: min(88vw, 420px); text-align: center; opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 30; }
+.toast.show { opacity: 1; }
+
+/* ---------- Loading / error ---------- */
+.loading-state, .error-panel { min-height: 100dvh; display: grid; place-content: center; justify-items: center; gap: 14px; color: #fff; text-align: center; padding: 24px; }
+.loading-dot { width: 14px; height: 14px; border-radius: 50%; background: #fff; animation: pulse 1s ease-in-out infinite alternate; }
+@keyframes pulse { to { opacity: .3; transform: scale(.7); } }
+
+/* ---------- Small screens (Galaxy Fold cover ~344px) ---------- */
+@media (max-width: 380px) {
+  .logo-svg { width: 124px; }
+  .lang-pill { height: 38px; padding: 0 9px 0 8px; font-size: 14px; }
+  .round-btn { width: 40px; height: 40px; }
+  .menu-grid { gap: 7px; margin-inline: 10px; }
+  .menu-card { min-height: 104px; border-radius: 16px; padding: 10px 2px; }
+  .menu-card .icon { width: 32px; height: 32px; }
+  .menu-card .label { font-size: 13px; }
+  .bottom-nav { margin-inline: 10px; padding: 5px; }
+  .nav-item { font-size: 11px; min-height: 70px; }
+  .nav-item .icon { width: 22px; height: 22px; }
+  .search { margin-inline: 10px; }
+  .search input { font-size: 13px; }
+}
+@media (min-width: 768px) {
+  .menu-grid { gap: 16px; margin-inline: 24px; }
+  .menu-card { min-height: 150px; border-radius: 24px; }
+  .menu-card .icon { width: 50px; height: 50px; }
+  .menu-card .label { font-size: 18px; }
+  .bottom-nav, .search { margin-inline: 24px; }
+  .nav-item { font-size: 15px; min-height: 88px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* ---------- Plan My Korea Trip ---------- */
+.plan-form { display: grid; gap: 14px; }
+.field { display: grid; gap: 6px; }
+.field label { font-size: 14px; font-weight: 700; color: var(--navy); }
+.field input, .field select {
+  width: 100%; min-height: 50px; padding: 0 14px; border-radius: 14px;
+  border: 1.5px solid #cdd3e6; background: #fff; color: var(--navy); font: inherit; font-size: 16px;
+}
+.field input:focus-visible, .field select:focus-visible { outline: 3px solid rgba(26, 51, 160, .35); border-color: var(--navy-btn); }
+.field [aria-invalid="true"] { border-color: var(--sos); }
+.field-error { min-height: 0; font-size: 13px; color: var(--sos) !important; }
+.field-error:empty { display: none; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.plan-form .btn { width: 100%; margin-top: 4px; }
+.privacy { font-size: 12.5px !important; text-align: center; }
+
+.plan-summary dl { display: grid; gap: 10px; }
+.plan-summary dt { font-size: 12.5px; color: var(--ink-soft); }
+.plan-summary dd { font-weight: 700; color: var(--navy); }
+.progress { height: 12px; margin-top: 16px; border-radius: 999px; background: #e4e8f4; overflow: hidden; }
+.progress-fill { display: block; height: 100%; width: 0; border-radius: inherit; background: linear-gradient(90deg, #E0263A, #1D3FB8); transition: width .3s ease; }
+.progress-text { margin-top: 6px; font-weight: 700; color: var(--navy) !important; }
+.plan-buttons { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 14px 0 8px; flex-wrap: wrap; }
+.btn-small { min-height: 42px; padding: 0 18px; font-size: 15px; border-width: 1.5px; }
+.btn-text { background: none; border: 0; padding: 8px 0; color: var(--ink-soft); font: inherit; font-size: 13.5px; text-decoration: underline; cursor: pointer; }
+
+.plan-stage h2 { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 10px; }
+.plan-stage h2 small { font-size: 13px; font-weight: 600; color: var(--ink-soft); }
+.visa-note { padding: 10px 12px; border-radius: 12px; background: #fff4e5; margin-bottom: 12px; }
+.countdown ol { list-style: none; display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 8px; scrollbar-width: thin; }
+.countdown li { flex: 0 0 auto; display: grid; gap: 2px; padding: 8px 10px; border-radius: 12px; background: #eef1fa; text-align: center; }
+.countdown b { color: var(--navy); font-size: 14px; }
+.countdown span { font-size: 11.5px; color: var(--ink-soft); }
+.plan-timing { font-size: 13px !important; margin: 6px 0 4px; }
+.pending-tag {
+  display: inline-block; padding: 1px 7px; border-radius: 6px; background: #fde8c8; color: #8a4b00;
+  font-size: 11px; font-weight: 800; letter-spacing: .02em; vertical-align: 1px;
+}
+.plan-list { list-style: none; padding: 0; display: grid; gap: 10px; margin-top: 12px; }
+.plan-item { display: grid; grid-template-columns: 28px 1fr; gap: 10px; padding: 12px; border-radius: 16px; background: #f5f7fc; }
+.plan-item input[type="checkbox"] { width: 24px; height: 24px; margin-top: 1px; accent-color: var(--navy-btn); }
+.plan-item label { font-weight: 700; color: var(--navy); cursor: pointer; }
+.plan-item.is-done label { text-decoration: line-through; text-decoration-color: rgba(20, 34, 95, .45); }
+.plan-item.is-done { background: #eef7f0; }
+.plan-actions { margin: 6px 0 0 18px; font-size: 14px; color: var(--ink-soft); line-height: 1.5; }
+.plan-note { font-size: 13.5px !important; margin-top: 4px; }
+.plan-go { display: inline-flex; margin-top: 8px; }
+.source { font-size: 12px !important; margin-top: 8px; word-break: break-word; }
+.source a { color: var(--navy-btn); }
+.plan-pending ul { list-style: none; display: grid; gap: 8px; margin-top: 10px; color: var(--navy); font-weight: 600; }
+.detail.plan { padding-bottom: 110px; }
+@media (max-width: 380px) { .field-row { grid-template-columns: 1fr; } }
+.plan-item .go { align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 999px; background: var(--navy-btn); color: #fff; font-weight: 700; font-size: 14px; justify-self: start; width: max-content; }
+.plan-item .go .icon { width: 16px; height: 16px; }
+
+/* ---------- Offline safety + full-screen show card (P6) ---------- */
+.card-full-btn { margin-top: 10px; color: var(--navy-btn); font-weight: 700; }
+.offline-status { padding: 12px 14px; border-radius: 14px; background: #fff4e5; font-size: 14px !important; }
+.offline-status.is-ready { background: #e9f7ee; color: #145c33 !important; }
+.card-full {
+  position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; justify-content: center; gap: 24px;
+  padding: 72px 28px 40px; background: #fff; color: #111; overflow-y: auto;
+}
+.card-full .close { position: absolute; top: 16px; right: 16px; width: 48px; height: 48px; border-radius: 50%; border: 0; background: #eef1fa; color: var(--navy); display: grid; place-items: center; }
+.card-full-ko { font-size: clamp(28px, 8vw, 48px); font-weight: 800; line-height: 1.4; color: var(--navy); word-break: keep-all; }
+.card-full-en { font-size: clamp(17px, 4.5vw, 24px); line-height: 1.5; color: #444; }
+.pending-services { list-style: none; padding: 0; display: grid; gap: 8px; margin-top: 10px; color: var(--navy); font-weight: 600; }
+
+/* ---------- VOYAGER Tips ---------- */
+.card-actions { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.tips-search { margin: 4px 0 8px; box-shadow: none; border: 1.5px solid #cdd3e6; }
+.tips-list { list-style: none; padding: 0; display: grid; gap: 10px; margin-top: 10px; }
+.tip { padding: 14px; border-radius: 16px; background: #f5f7fc; }
+.tip-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 10px; }
+.tip-head b { color: var(--navy); font-size: 15px; }
+.tip-badge { font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 6px; white-space: nowrap; }
+.badge-verified { background: #e2f3e8; color: #145c33; }
+.badge-experience_insight { background: #e6ecff; color: #1a33a0; }
+.badge-practical_tip { background: #eef1f6; color: #3d4a66; }
+.badge-pending { background: #fde8c8; color: #8a4b00; }
+.tip p { font-size: 14px !important; margin-top: 6px; }
+.tip-warn { color: #8a4b00 !important; font-weight: 600; }
+.tip-help { margin-top: 10px; padding: 12px; border-radius: 12px; background: #fff8ec; border: 1px solid #f4e2bf; }
+.tip-help .ko { font-size: 18px !important; font-weight: 700; color: var(--navy) !important; line-height: 1.45; }
+
+/* ---------- ROMI QC 04: readability and touch targets (min 13px text, 44px touch) ---------- */
+.lang-pill { height: 44px; }
+.round-btn { min-width: 44px; min-height: 44px; }
+.search input { align-self: stretch; min-height: 44px; }
+.btn-text, .card-full-btn { min-height: 44px; padding: 10px 0; }
+.plan-summary dt, .welcome-foot, .privacy, .source, .countdown span, .tip-badge, .pending-tag { font-size: 13px !important; }
+.bottom-nav .nav-item span { font-size: max(13px, 1em); }
+.tip-badge, .pending-tag { padding: 2px 8px; }
+@media (max-width: 380px) {
+  .lang-pill { height: 44px; }
+  .search input { font-size: 15px; }
+}
+/* Korean: Playfair has no Hangul, so the italic display face made Korean titles look slanted and synthetic. */
+html[lang="ko"] .detail-head h1 { font-family: var(--body); font-style: normal; font-weight: 800; letter-spacing: -0.02em; }
+html[lang="ko"] .panel p, html[lang="ko"] .tip p, html[lang="ko"] .plan-note { line-height: 1.65; word-break: keep-all; }
+.logo-link { min-height: 44px; display: inline-flex; align-items: center; }
+.logo-svg { width: clamp(118px, 36vw, 172px); }
+.header-actions { gap: 8px; }
+.hv-header { gap: 8px; }
+@media (max-width: 360px) {
+  .lang-pill .chev { display: none; }
+  .lang-pill { padding: 0 10px; gap: 4px; }
+  .header-actions { gap: 6px; }
+  .home-title { padding-left: 12px; padding-right: 12px; }
+  .home-title .display { font-size: clamp(30px, 11.5vw, 44px); }
+}
+.bottom-nav { grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.15fr); }
+@media (max-width: 360px) { .nav-item span { overflow-wrap: anywhere; } }
+
+/* ---------- Official Seoul background (SEOUL_WELCOME_FINAL_V1, optimized WebP copy) ---------- */
+/* Fixed layer instead of background-attachment: fixed, which breaks on iOS and some Android browsers. */
+body.bg-photo::before {
+  content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(255, 246, 250, .38) 0%, rgba(255, 240, 246, .12) 34%, rgba(255, 255, 255, 0) 52%, rgba(26, 24, 70, .18) 82%, rgba(26, 24, 70, .42) 100%),
+    url('../assets/seoul-welcome-1600.webp') 47% 0% / auto 150% no-repeat,
+    #F4A3B8;
+}
+body.bg-photo { background: #F4A3B8; }
+/* Wide screens (Fold open, laptop): keep the skyline in view and the tower near the center. */
+/* Portrait phones: image enlarged and top-aligned so the skyline and N Seoul Tower sit below the buttons. */
+@media (min-aspect-ratio: 4/5) { body.bg-photo::before { background-position: center, 50% 62%, center; background-size: auto, cover, auto; } }
+/* Readability on the photo: soft halo behind navy display text and the subtitle. */
+body.bg-photo .welcome-to, body.bg-photo .welcome-korea, body.bg-photo .home-display { text-shadow: 0 1px 18px rgba(255, 244, 248, .85), 0 0 2px rgba(255, 255, 255, .6); }
+body.bg-photo .welcome-sub { color: var(--navy); font-weight: 600; text-shadow: 0 1px 12px rgba(255, 246, 250, .95); }
+body.bg-photo .welcome-foot { color: #fff; text-shadow: 0 1px 6px rgba(0, 0, 0, .45); }
+
+/* ---------- Responsive by device (BOSS 2026.12.07) ----------
+   Phone (<600px): official design unchanged. Background image and colors unchanged on every device. */
+/* Search and logo legibility on every size */
+.search { border: 1.5px solid rgba(23, 33, 94, .14); }
+.search input::placeholder { color: #2F3B66; }
+
+/* Galaxy Fold unfolded (~600-767px) */
+@media (min-width: 600px) and (max-width: 767px) {
+  main { max-width: 640px; }
+  .logo-svg { width: 188px; }
+  .menu-grid { gap: 14px; margin-inline: 22px; }
+  .menu-card { min-height: 140px; border-radius: 22px; }
+  .menu-card .icon { width: 46px; height: 46px; }
+  .menu-card .label { font-size: 17px; }
+  .search, .bottom-nav { margin-inline: 22px; }
+  .search { min-height: 60px; }
+  .search input { font-size: 17px; }
+  .nav-item { font-size: 14px; min-height: 84px; }
+  .nav-item .icon { width: 28px; height: 28px; }
+}
+
+/* Tablet (768-1023px) */
+@media (min-width: 768px) {
+  .logo-svg { width: 204px; }
+  .lang-pill { height: 46px; font-size: 16px; padding: 0 14px 0 12px; }
+  .round-btn { width: 48px; height: 48px; }
+  .home-title .display { font-size: 72px; }
+  .search { min-height: 64px; padding-left: 22px; }
+  .search .icon { width: 26px; height: 26px; }
+  .search input { font-size: 18px; }
+  .menu-card { min-height: 164px; }
+  .menu-card .icon { width: 54px; height: 54px; }
+  .menu-card .label { font-size: 19px; }
+  .nav-item { font-size: 16px; min-height: 92px; }
+  .nav-item .icon { width: 30px; height: 30px; }
+  .welcome-to { font-size: 64px; }
+  .welcome-korea { font-size: 156px; }
+  .welcome-sub { font-size: 24px; }
+  .welcome-ctas { max-width: 440px; }
+}
+
+/* PC / LG Gram (1024px+): menu area grows with the window */
+@media (min-width: 1024px) {
+  main { max-width: min(1120px, 88vw); }
+  .hv-header { padding-inline: 32px; }
+  .logo-svg { width: 224px; }
+  .home-title { margin-top: 18px; }
+  .home-title .display { font-size: clamp(64px, 5.4vw, 84px); }
+  .search { max-width: 760px; margin: 26px auto 0; min-height: 66px; }
+  .search input { font-size: 19px; }
+  .menu-grid { max-width: 1040px; margin: 24px auto 0; gap: clamp(16px, 1.6vw, 24px); }
+  .menu-card { min-height: clamp(150px, 17vh, 196px); gap: 12px; }
+  .menu-card .icon { width: 58px; height: 58px; }
+  .menu-card .label { font-size: clamp(19px, 1.5vw, 22px); }
+  .bottom-nav { max-width: 1040px; margin: 18px auto 0; padding: 8px; }
+  .nav-item { font-size: 17px; min-height: 84px; flex-direction: row; gap: 10px; }
+  .nav-item .icon { width: 28px; height: 28px; }
+  .welcome-body { padding-top: clamp(40px, 8vh, 96px); }
+  .welcome-ctas { max-width: 460px; }
+  .btn { min-height: 62px; font-size: 21px; }
+}
+/* PC: keep N Seoul Tower visible between the title and the subtitle */
+@media (min-width: 1024px) and (min-aspect-ratio: 4/3) {
+  .welcome-body { padding-top: clamp(28px, 5vh, 64px); }
+  .welcome-sub { margin-top: max(24px, calc(57vh - 360px)); } /* tower tip ~46vh, hill ~55vh on cover crop */
+  .welcome-ctas { margin-top: 22px; }
+}
+@media (min-width: 1024px) and (min-aspect-ratio: 4/3) {
+  .welcome-sub { padding: 8px 22px; border-radius: 18px; background: rgba(255, 246, 250, .72); backdrop-filter: blur(4px); text-shadow: none; }
+}
+/* Galaxy Fold unfolded (near-square): crop lower so N Seoul Tower sits below the bottom bar */
+@media (min-width: 600px) and (max-width: 767px) and (min-aspect-ratio: 4/5) {
+  body.bg-photo::before { background-size: auto, auto 170%, auto; background-position: center, 47% 0%, center; }
+  .menu-card { min-height: 126px; }
+}
+
+/* ---------- BILINGUAL UPDATE 08 (BOSS 2026.12.07): quick menu never covers planner buttons, notes or fields ---------- */
+.detail.plan { padding-bottom: max(20px, env(safe-area-inset-bottom)); }
+.detail.plan .bottom-nav { margin-top: 22px; }
+/* While typing (phone keyboard open), the sticky quick menu steps back into the page instead of sitting on the field. */
+.detail:has(input:focus, select:focus, textarea:focus) .bottom-nav.is-fixed { position: static; }
+html { scroll-padding-bottom: 120px; }
+
+/* ---------- MAP INTEGRATION (2026.12.07): quick-search chips in the existing panel style ---------- */
+.map-panel .tips-search { margin: 14px 0 0; }
+.map-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.map-chip { min-height: 44px; padding: 0 16px; border-radius: 999px; background: #EEF0FF; color: var(--navy); font-weight: 700; font-size: 15px; border: 1px solid rgba(23, 33, 94, .12); }
+.map-chip:active { transform: scale(.97); }
+.map-links { margin-top: 10px; }
+.map-warn[hidden] { display: none; }
+
+/* ---------- COMPACT PASS (BOSS screen review, 2026.12.07 2nd session) ----------
+   Element by element, not a global zoom: titles about 12% smaller, shorter menu cards, less vertical padding.
+   Unchanged: Seoul background, colors, logo, menu order, features. Kept: body text 14-15px (min 13px), touch targets 44px+. */
+
+/* Phone (default) */
+.welcome-body { padding-top: clamp(28px, 7vh, 72px); }
+.welcome-to { font-size: clamp(34px, 9.8vw, 50px); }
+.welcome-korea { font-size: clamp(78px, 24vw, 124px); }
+.welcome-sub { margin-top: 24px; font-size: clamp(16px, 4.6vw, 20px); }
+.welcome-ctas { gap: 12px; margin-top: 24px; }
+.btn { min-height: 52px; font-size: 18px; }
+.home-title { margin-top: 18px; }
+.home-title .display { font-size: clamp(37px, 11.5vw, 56px); }
+.search { margin-top: 20px; min-height: 50px; }
+.menu-grid { gap: 8px; margin-top: 16px; }
+.menu-card { min-height: 98px; padding: 10px 4px; gap: 6px; border-radius: 18px; }
+.menu-card .icon { width: 34px; height: 34px; }
+.menu-card .label { font-size: 14px; }
+.bottom-nav { margin-top: 12px; padding: 5px; }
+.nav-item { min-height: 64px; gap: 4px; }
+.nav-item .icon { width: 24px; height: 24px; }
+.nav-sos .icon { width: 26px; height: 26px; }
+
+/* Detail screens: smaller header card, tighter panels, same text size */
+.detail { padding-bottom: 104px; }
+.detail-top { padding-top: max(12px, env(safe-area-inset-top)); }
+.detail-head { margin: 12px 16px 0; padding: 14px 16px; border-radius: 22px; gap: 12px; }
+.detail-head .badge { width: 46px; height: 46px; border-radius: 14px; }
+.detail-head .badge .icon { width: 26px; height: 26px; }
+.detail-head h1 { font-size: clamp(24px, 7vw, 34px); }
+.panel { margin-top: 10px; padding: 14px 16px; border-radius: 20px; }
+.panel h2 { font-size: 16px; margin-bottom: 8px; }
+.list, .tips-list { gap: 8px; }
+.service, .step, .tip, .card-show { padding: 11px 12px; border-radius: 14px; }
+.card-show .ko { font-size: 18px; margin-top: 6px; }
+.tip-help { margin-top: 8px; padding: 10px; }
+.sos-btn { min-height: 72px; padding: 12px; grid-template-columns: 76px 1fr; }
+.sos-btn strong { font-size: 32px; }
+.coming { padding: 22px 16px; }
+
+/* Fold-open sections: tap the title row to read more (tips, arrival steps) */
+.fold > summary { list-style: none; cursor: pointer; min-height: 44px; position: relative; padding-right: 26px; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary::after { content: ''; position: absolute; right: 4px; top: 14px; width: 8px; height: 8px;
+  border-right: 2px solid var(--ink-soft); border-bottom: 2px solid var(--ink-soft); transform: rotate(45deg); transition: transform .15s; }
+.fold[open] > summary::after { transform: rotate(-135deg); top: 18px; }
+.tip .fold > summary.tip-head { display: flex; align-items: center; }
+.step .fold > summary { display: grid; gap: 4px; align-content: center; }
+.fold-lead { font-size: 14px; line-height: 1.5; color: var(--ink-soft); }
+.step .fold > ul { margin-top: 4px; }
+
+@media (max-width: 380px) {
+  .menu-grid { gap: 6px; }
+  .menu-card { min-height: 88px; padding: 8px 2px; }
+  .menu-card .icon { width: 30px; height: 30px; }
+  .menu-card .label { font-size: 13px; }
+  .nav-item { min-height: 58px; }
+  .nav-item .icon { width: 22px; height: 22px; }
+  .detail-head { margin-inline: 10px; } .panel { margin-inline: 10px; padding-inline: 14px; }
+}
+
+/* Galaxy Fold unfolded (~600-767px) */
+@media (min-width: 600px) and (max-width: 767px) {
+  .menu-grid { gap: 12px; }
+  .menu-card { min-height: 116px; }
+  .menu-card .icon { width: 40px; height: 40px; }
+  .menu-card .label { font-size: 16px; }
+  .search { min-height: 54px; }
+  .search input { font-size: 16px; }
+  .nav-item { min-height: 70px; }
+  .nav-item .icon { width: 26px; height: 26px; }
+  .detail-head, .panel { margin-inline: 22px; }
+}
+@media (min-width: 600px) and (max-width: 767px) and (min-aspect-ratio: 4/5) { .menu-card { min-height: 106px; } }
+
+/* Tablet and up */
+@media (min-width: 768px) {
+  .home-title .display { font-size: 62px; }
+  .search { min-height: 56px; }
+  .search input { font-size: 17px; }
+  .menu-grid { gap: 14px; }
+  .menu-card { min-height: 132px; border-radius: 22px; }
+  .menu-card .icon { width: 44px; height: 44px; }
+  .menu-card .label { font-size: 17px; }
+  .nav-item { font-size: 15px; min-height: 74px; }
+  .nav-item .icon { width: 26px; height: 26px; }
+  .welcome-to { font-size: 56px; }
+  .welcome-korea { font-size: 138px; }
+  .welcome-sub { font-size: 21px; }
+  .detail-head, .panel { margin-inline: 24px; }
+}
+
+/* PC / LG Gram (1024px+): compact cards; detail text kept to a readable width instead of stretching across the screen */
+@media (min-width: 1024px) {
+  .home-title .display { font-size: clamp(56px, 4.7vw, 74px); }
+  .search { min-height: 58px; margin-top: 20px; }
+  .search input { font-size: 18px; }
+  .menu-grid { margin-top: 18px; }
+  .menu-card { min-height: clamp(122px, 14vh, 160px); gap: 10px; }
+  .menu-card .icon { width: 48px; height: 48px; }
+  .menu-card .label { font-size: clamp(17px, 1.3vw, 20px); }
+  .bottom-nav { margin-top: 14px; padding: 6px; }
+  .nav-item { font-size: 16px; min-height: 64px; }
+  .nav-item .icon { width: 26px; height: 26px; }
+  .btn { min-height: 56px; font-size: 19px; }
+  .detail-top, .detail-head, .detail > .panel { max-width: 880px; margin-inline: auto; }
+  .detail-top { padding-inline: 0; }
+  .detail > .bottom-nav { max-width: 880px; }
+}
+
+/* ---------- MAGAZINE DETAIL (ROMI design · BOSS "SMALL. SIMPLE. CHIC. SMART.", 2026.12.07) ----------
+   Photo, title, 2-3 line lead, one VOYAGER TIP, needed services; the rest under "More". Existing colors only. */
+.mag-map { padding: 0; overflow: hidden; }
+.mag-map > summary { display: flex; align-items: center; gap: 10px; min-height: 50px; padding: 0 16px; font-weight: 700; font-size: 15px; cursor: pointer; list-style: none; }
+.mag-map > summary::-webkit-details-marker { display: none; }
+.mag-map > summary .icon { width: 20px; height: 20px; }
+.mag-map > summary::after { content: ''; margin-left: auto; width: 8px; height: 8px; border-right: 2px solid var(--ink-soft); border-bottom: 2px solid var(--ink-soft); transform: rotate(45deg); }
+.mag-map[open] > summary::after { transform: rotate(-135deg); }
+.mag-map .map-panel { margin: 0; padding: 0 16px 14px; background: none; border-radius: 0; }
+.mag-map .map-panel > h2 { display: none; }
+
+.mag-grid { display: grid; gap: 12px; margin: 12px 16px 0; }
+.mag-card { border-radius: 20px; overflow: hidden; background: rgba(255, 255, 255, .95); box-shadow: 0 8px 20px -14px rgba(20, 34, 95, .55); display: flex; flex-direction: column; }
+.mag-photo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #EEF1FA; }
+.mag-body { padding: 12px 14px 4px; display: grid; gap: 7px; }
+.mag-body h2 { font-size: 16px; font-weight: 800; letter-spacing: -.01em; line-height: 1.3; color: var(--navy); }
+.mag-lead { font-size: 13.5px; line-height: 1.6; color: var(--ink-soft); }
+.mag-tip { font-size: 13px; line-height: 1.55; color: var(--navy); padding: 8px 10px; border-radius: 12px; background: #FFF8EC; border: 1px solid #F4E2BF; }
+.mag-tip b { font-size: 11px; font-weight: 800; letter-spacing: .06em; color: #8a4b00; margin-right: 2px; }
+.mag-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.mag-link { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; padding: 0 14px; border-radius: 999px; background: #EEF0FF; color: var(--navy-btn); font-weight: 700; font-size: 13px; }
+.mag-link .icon { width: 14px; height: 14px; }
+.mag-more > summary { display: flex; align-items: center; gap: 6px; min-height: 44px; font-size: 13px; font-weight: 700; color: var(--navy-btn); cursor: pointer; list-style: none; }
+.mag-more > summary::-webkit-details-marker { display: none; }
+.mag-more > summary::after { content: ''; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); margin-top: -3px; }
+.mag-more[open] > summary::after { transform: rotate(-135deg); margin-top: 3px; }
+.mag-more > ul { margin: 0 0 12px; }
+.mag-more .tip .fold > summary::after { display: none; }
+.mag-more .tip .fold > summary { padding-right: 0; cursor: default; pointer-events: none; }
+.mag-cards { margin-top: 8px !important; }
+.mag-note { margin: 12px 20px 0; font-size: 13px; line-height: 1.5; color: #fff; text-shadow: 0 1px 6px rgba(20, 34, 95, .5); }
+.mag-pending { margin: 6px 20px 0; font-size: 13px; color: #fff; text-shadow: 0 1px 6px rgba(20, 34, 95, .5); }
+html[lang="ko"] .mag-lead, html[lang="ko"] .mag-tip { word-break: keep-all; }
+
+@media (max-width: 380px) { .mag-grid { margin-inline: 10px; } }
+/* Fold open / tablet: two columns. PC: three columns, cards stay small. */
+@media (min-width: 600px) {
+  .mag-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-inline: 22px; align-items: start; }
+}
+@media (min-width: 768px) { .mag-grid { margin-inline: 24px; } }
+@media (min-width: 1024px) {
+  .detail.magazine .detail-top, .detail.magazine .detail-head, .detail.magazine .mag-map, .detail.magazine .mag-note, .detail.magazine .mag-pending { max-width: 1040px; margin-inline: auto; }
+  .detail.magazine .mag-note, .detail.magazine .mag-pending { padding-inline: 4px; }
+  .mag-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1040px; margin: 14px auto 0; gap: 16px; }
+  .detail.magazine > .bottom-nav { max-width: 1040px; }
+}
+/* Photo at a moderate size (BOSS): wide and short so the title and lead show on the first screen. */
+.mag-photo { aspect-ratio: 2.4 / 1; }
+@media (min-width: 600px) { .mag-photo { aspect-ratio: 2 / 1; } }
+
+/* ---------- SEOUL TOP 100 places (2026.12.07): existing chip / fold styles; only the selected state and detail rows are new ---------- */
+.map-chip[aria-pressed="true"] { background: var(--navy-btn); color: #fff; border-color: var(--navy-btn); }
+.place-head > span { display: grid; gap: 2px; min-width: 0; }
+.place-other { font-size: 13px; color: var(--ink-soft); }
+.place-meta { font-size: 13px; color: var(--ink-soft); font-weight: 600; }
+.place-row { font-size: 13.5px !important; line-height: 1.55; margin-top: 6px; }
+.place-row b { font-size: 13px; color: var(--navy); margin-right: 2px; }
+.place .mag-links { margin-top: 10px; }
+.place-row .card-full-btn { min-height: 44px; padding: 0 4px; }
+@media (min-width: 1024px) { .detail.magazine > .panel { max-width: 1040px; margin-inline: auto; } }
+.place-raw { margin-top: 8px; }
+.place-raw > summary { display: flex; align-items: center; gap: 6px; min-height: 44px; font-size: 13px; font-weight: 700; color: var(--navy-btn); cursor: pointer; list-style: none; }
+.place-raw > summary::-webkit-details-marker { display: none; }
+.place-raw > summary::after { content: ''; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); margin-top: -3px; }
+.place-raw[open] > summary::after { transform: rotate(-135deg); margin-top: 3px; }
+/* Situation guides: VOYAGER TIP and service links inside the existing fold list */
+.guide-tip { margin-top: 8px; }
+.guide-links { margin-top: 8px; }
+
+/* ---------- FROM SCREEN TO REAL LIFE (JULIE card design, 2026.12.08) — K-Experience menu only ----------
+   Existing magazine card; inside it, photo on the left (640x400 = 16:10), work + place + one line on the right, maps below. */
+.screen-group { margin-top: 14px; }
+.screen-group-title { margin: 0 20px; font-size: 15px; font-weight: 800; color: #fff; text-shadow: 0 1px 6px rgba(20, 34, 95, .5); }
+.screen-group .mag-grid { margin-top: 8px; }
+.screen-card { min-width: 0; }
+.screen-top { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 12px; padding: 12px 12px 0; align-items: start; }
+.screen-card .screen-photo { aspect-ratio: 16 / 10; border-radius: 14px; width: 100%; }
+.screen-ph { display: grid; place-items: center; color: #9AA6D6; }
+/* PHOTO PROJECT: credit line under a place photo (author · licence), small and quiet */
+.screen-figure { margin: 0; min-width: 0; }
+.photo-credit { margin-top: 4px; font-size: 10px; line-height: 1.3; color: #8A93B2; overflow-wrap: anywhere; }
+.photo-credit a { color: inherit; text-decoration: none; }
+.photo-credit a:hover { text-decoration: underline; }
+.screen-ph .icon { width: 30px; height: 30px; }
+.screen-body { padding: 0; gap: 4px; }
+.screen-work { font-size: 12px; font-weight: 800; letter-spacing: .02em; color: #C2410C; line-height: 1.35; }
+.screen-body h2 { font-size: 15px; }
+.screen-region { font-size: 12px; font-weight: 600; color: var(--ink-soft); }
+.screen-line { font-size: 13px; line-height: 1.5; }
+.screen-links { padding: 10px 12px 12px; align-items: center; }
+.screen-links + .screen-links { padding-top: 0; }
+.screen-map-label { flex-basis: 100%; font-size: 12px; font-weight: 800; color: var(--navy); }
+.screen-price { justify-self: start; font-size: 11.5px; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: #E8F6EE; color: #17663A; }
+.screen-price.is-paid { background: #EEF0FF; color: var(--navy-btn); }
+.screen-note { font-size: 12px; line-height: 1.45; color: var(--navy); padding: 6px 8px; border-radius: 10px; background: #FFF8EC; border: 1px solid #F4E2BF; }
+html[lang="ko"] .screen-note { word-break: keep-all; }
+
+/* ---------- WHERE TO STAY IN SEOUL (2026.12.08) — Stay menu: same card, hotels fold under each neighborhood ---------- */
+.stay-grid { display: grid; gap: 12px; margin-top: 10px; }
+@media (min-width: 600px) { .stay-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } }
+.stay-hotels { padding: 0 12px 6px; }
+.stay-hotel-list { display: grid; gap: 10px; margin: 0 0 8px; padding: 0; list-style: none; }
+.stay-hotel { display: grid; gap: 5px; padding: 10px; border-radius: 14px; background: #F5F7FF; }
+.stay-hotel > b { font-size: 14px; color: var(--navy); }
+.stay-official { background: var(--navy-btn); color: #fff; }
+.stay-price { margin: 0 0 8px; }
+html[lang="ko"] .stay-hotel .screen-line { word-break: keep-all; }
+.screen-links .mag-link { padding: 0 12px; font-size: 12.5px; }
+html[lang="ko"] .screen-line, html[lang="ko"] .screen-work { word-break: keep-all; }
+@media (min-width: 1024px) { .detail.magazine .screen-group-title, .detail.magazine .screen-intro { max-width: 1040px; margin-inline: auto; padding-inline: 4px; } }
+
+/* Top Picks / Four Seasons / K-Shopping (MISSIONS 05–07): same card, scoped additions only */
+.screen-group-intro { margin: 2px 20px 0; font-size: 12.5px; line-height: 1.45; color: #fff; text-shadow: 0 1px 6px rgba(20, 34, 95, .5); }
+.screen-items { font-size: 12px; line-height: 1.45; color: var(--navy); }
+.screen-items b { display: block; font-size: 11.5px; font-weight: 800; color: #C2410C; }
+.screen-items ul { margin: 2px 0 0; padding-left: 16px; }
+html[lang="ko"] .screen-items, html[lang="ko"] .screen-group-intro { word-break: keep-all; }
+.screen-cross { display: block; margin: 8px 20px 0; font-size: 13px; font-weight: 700; color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.panel .screen-group-title, .panel .screen-group-intro, .panel .screen-cross { margin-inline: 0; color: var(--navy); text-shadow: none; }
+.panel .screen-group .mag-grid { margin-inline: 0; }
+.shop-tax { margin-top: 14px; }
+
+/* DISCOVER KOREA regions (MISSION 08) */
+.region-list { display: grid; gap: 10px; margin-top: 10px; }
+@media (min-width: 600px) { .region-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.region-link { display: grid; gap: 3px; padding: 14px 16px; border-radius: 16px; background: #F3F6FF; border: 1px solid #DCE3FA; color: var(--navy); text-decoration: none; }
+.region-name { font-size: 17px; font-weight: 800; }
+.region-line { font-size: 13px; line-height: 1.45; color: var(--ink-soft); }
+.region-count { font-size: 12.5px; font-weight: 800; color: var(--navy-btn); }
+.region-transport { margin: 12px 16px 0; }
+.region-transport h2 { font-size: 15px; }
+.region-transport-lines { margin: 6px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.55; color: var(--navy); }
+html[lang="ko"] .region-line, html[lang="ko"] .region-transport-lines { word-break: keep-all; }
+@media (min-width: 1024px) { .region-transport { max-width: 1040px; margin-inline: auto; } }
+
+/* DISCOVER GANGWON (MISSION 08 PART 03): region guides and signature foods */
+.region-guide, .region-foods { margin-top: 14px; }
+.region-food-list { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 13px; line-height: 1.5; color: var(--navy); }
+.region-food-list b { display: block; font-size: 13.5px; }
+html[lang="ko"] .region-food-list { word-break: keep-all; }
+
+/* THE GREAT KOREA LOOP (MISSION 11): place links per segment, reusing the region panel look */
+.loop-way { margin: 0 0 10px; font-weight: 600; color: var(--navy, #1c2a6b); }
+.loop-places { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.loop-places a { display: inline-block; padding: 6px 12px; border-radius: 999px; background: rgba(60, 90, 220, 0.08); color: inherit; text-decoration: none; font-size: 0.92em; }
+
+/* ---------- PREMIUM HOME (DRAFT, ROMI order 2026.12.08) ----------
+   Deep navy and white over JULIE's aerial image of Korea and Jeju. No text in the image, no decoration on it.
+   Wide screens (PC, landscape): the image fills the screen behind a left-side navy veil; the peninsula and Jeju sit right of the copy.
+   Portrait (phones, Galaxy Fold): the image is its own block, cropped to its middle half, so the whole peninsula and Jeju stay in view. */
+body.hero-home { background: #0B1A3A; }
+body.hero-home::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: #0B1A3A; }
+.welcome-premium { --hero-navy: #0B1A3A; color: #fff; min-height: 100dvh; display: flex; flex-direction: column; }
+.welcome-premium .hv-header { position: relative; z-index: 2; }
+.welcome-premium .logo-svg { color: #fff; } /* the logo draws with currentColor */
+.hero-copy { padding: clamp(18px, 4vh, 40px) 24px 0; text-align: center; }
+.hero-brand { font-size: 13px; font-weight: 700; letter-spacing: .32em; color: rgba(255, 255, 255, .86); }
+.hero-brand span { margin-left: .6em; font-weight: 400; color: rgba(255, 255, 255, .62); }
+.hero-welcome { margin-top: clamp(18px, 3vh, 30px); font-family: var(--display); font-style: italic; font-weight: 600; font-size: clamp(22px, 6.4vw, 34px); letter-spacing: .14em; color: #fff; }
+.hero-korea { margin-top: 2px; font-family: var(--display); font-weight: 800; font-size: clamp(64px, 21vw, 116px); line-height: .95; letter-spacing: .06em; color: #fff; }
+.hero-tagline { margin-top: 12px; font-size: clamp(15px, 4.2vw, 19px); font-weight: 500; letter-spacing: .02em; color: rgba(255, 255, 255, .88); }
+/* Portrait: middle half of the image (peninsula x 30-73 %, Jeju x 30-42 %, y 80-88 %), blended into navy above and below. */
+.hero-map { position: relative; margin-top: 18px; width: 100%; aspect-ratio: 836 / 941; max-height: 62vh;
+  background: url('../assets/korea-hero-1600.webp') 50% 50% / auto 100% no-repeat, var(--hero-navy); }
+.hero-map::before, .hero-map::after { content: ''; position: absolute; left: 0; right: 0; height: 22%; pointer-events: none; }
+.hero-map::before { top: 0; background: linear-gradient(180deg, var(--hero-navy), rgba(11, 26, 58, 0)); }
+.hero-map::after { bottom: 0; background: linear-gradient(0deg, var(--hero-navy), rgba(11, 26, 58, 0)); }
+.hero-journeys { display: grid; gap: 12px; margin: 4px 20px 0; position: relative; z-index: 1; }
+.hero-journey { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2px 12px; padding: 16px 18px; min-height: 64px;
+  border-radius: 18px; color: #fff; text-decoration: none; background: rgba(11, 26, 58, .78); border: 1px solid rgba(255, 255, 255, .22); }
+.hero-journey b { font-size: 15px; letter-spacing: .08em; }
+.hero-journey span { grid-column: 1; font-size: 14px; color: rgba(255, 255, 255, .78); }
+.hero-journey svg { grid-row: 1 / span 2; grid-column: 2; width: 22px; height: 22px; }
+.hero-ctas { margin: 18px auto 0; padding: 0 20px; }
+.welcome-premium .btn-primary { background: #fff; color: var(--hero-navy); }
+.welcome-premium .btn-outline { color: #fff; border-color: rgba(255, 255, 255, .6); background: transparent; }
+.hero-philosophy { margin: 22px 0 max(18px, env(safe-area-inset-bottom)); text-align: center; font-size: 12px; font-weight: 700; letter-spacing: .4em; color: rgba(255, 255, 255, .7); }
+.welcome-premium .hero-korea, .welcome-premium .hero-welcome { text-shadow: 0 2px 24px rgba(0, 0, 0, .35); }
+/* Wide screens: full-screen image, copy and journeys in a left column over the sea. */
+@media (min-aspect-ratio: 1/1) and (min-width: 700px) {
+  body.hero-home::before { background:
+    linear-gradient(90deg, rgba(11, 26, 58, .86) 0%, rgba(11, 26, 58, .55) 28%, rgba(11, 26, 58, .12) 46%, rgba(11, 26, 58, 0) 60%),
+    linear-gradient(0deg, rgba(11, 26, 58, .55) 0%, rgba(11, 26, 58, 0) 26%),
+    url('../assets/korea-hero-1600.webp') 62% 50% / cover no-repeat, #0B1A3A; }
+  body.hero-home main { max-width: none; }
+  .hero-map { display: none; }
+  .hero-copy, .hero-journeys, .hero-ctas, .hero-philosophy { width: min(460px, 42vw); margin-left: clamp(24px, 6vw, 96px); text-align: left; padding-left: 0; padding-right: 0; }
+  .hero-copy { padding-top: clamp(24px, 6vh, 72px); }
+  .hero-korea { font-size: clamp(72px, 8vw, 120px); }
+  .hero-journeys { margin-top: 28px; }
+  .hero-ctas { margin-top: 18px; max-width: none; }
+  .hero-philosophy { margin-top: auto; padding-top: 24px; }
+}
+@media (min-aspect-ratio: 1/1) and (min-width: 700px) and (max-width: 1100px) {
+  body.hero-home::before { background-image:
+    linear-gradient(90deg, rgba(11, 26, 58, .86) 0%, rgba(11, 26, 58, .55) 28%, rgba(11, 26, 58, .12) 46%, rgba(11, 26, 58, 0) 60%),
+    linear-gradient(0deg, rgba(11, 26, 58, .55) 0%, rgba(11, 26, 58, 0) 26%),
+    url('../assets/korea-hero-960.webp'); }
+}
+/* Galaxy Fold unfolded and tablets in portrait (FOLD WIDE DESIGN CORRECTION, JULIE device check 2026.12.08):
+   split like the PC — brand, title and journeys on the left, the Korea image on the right.
+   The image keeps its middle-half crop (836:941), so the whole peninsula and Jeju stay in view; it is centred in its column and fades into navy.
+   Phones and the folded Fold (under 600px) stay vertical; landscape screens 700px+ use the PC layout above. */
+@media (min-width: 600px) and (max-aspect-ratio: 1/1), (min-width: 700px) and (max-width: 1100px) and (max-aspect-ratio: 3/2) {
+  /* also the Fold held sideways (841x673) and small tablets in landscape: a full-screen image there would hide Jeju under the menu */
+  body.hero-home::before { background: #0B1A3A; }
+  .hero-map { display: block; } /* height-capped below: the box only widens, the whole peninsula and Jeju stay in view */
+  .hero-copy, .hero-journeys, .hero-ctas, .hero-philosophy { width: auto; }
+  .hero-journey span { word-break: keep-all; }
+  .welcome-premium { display: grid; grid-template-columns: minmax(300px, .9fr) minmax(0, 1.1fr); grid-template-rows: auto 1fr auto auto auto 1fr auto;
+    column-gap: 4px; min-height: 100dvh; } /* the two 1fr rows centre the content block vertically: no empty bottom, no scroll */
+  .welcome-premium > .hv-header { grid-column: 1 / -1; grid-row: 1; }
+  .hero-copy { grid-column: 1; grid-row: 3; text-align: left; margin: 0; padding: 0 0 0 clamp(24px, 5vw, 48px); }
+  .hero-brand { font-size: 12px; letter-spacing: .26em; }
+  .hero-welcome { margin-top: clamp(14px, 2.4vh, 26px); font-size: clamp(20px, min(3.6vw, 3.4vh), 32px); }
+  .hero-korea { font-size: clamp(54px, min(10vw, 9vh), 96px); } /* stays inside the left column, also when the Fold is held sideways */
+  .hero-tagline { font-size: clamp(15px, 2.4vw, 19px); }
+  .hero-map { grid-column: 2; grid-row: 2 / 7; align-self: center; margin: 0; width: 100%; max-height: calc(100dvh - 170px); aspect-ratio: 836 / 941;
+    box-shadow: inset 28px 0 28px -10px var(--hero-navy), inset -20px 0 24px -12px var(--hero-navy); } /* soft side edges into the navy */
+  .hero-journeys { grid-column: 1; grid-row: 4; grid-template-columns: 1fr; margin: clamp(18px, 3vh, 30px) 0 0 clamp(24px, 5vw, 48px); }
+  .hero-journey { padding: 14px 16px; }
+  .hero-journey b { font-size: 14px; }
+  .hero-journey span { font-size: 13px; }
+  .hero-ctas { grid-column: 1; grid-row: 5; width: auto; max-width: none; margin: 14px 0 0 clamp(24px, 5vw, 48px); padding: 0; gap: 10px; }
+  .welcome-premium .hero-ctas .btn { min-height: 52px; font-size: 17px; }
+  .hero-philosophy { grid-column: 1 / -1; grid-row: 7; margin: 18px 0 max(16px, env(safe-area-inset-bottom)); padding-left: clamp(24px, 5vw, 48px); text-align: left; }
+}
+/* Galaxy Fold unfolded held sideways (and other short landscape screens): PC layout, tighter vertical spacing so it fits without scrolling. PC 900px+ tall is unchanged. */
+@media (min-aspect-ratio: 1/1) and (min-width: 700px) and (max-height: 720px) {
+  .hero-copy { padding-top: 8px; }
+  .hero-welcome { margin-top: 12px; }
+  .hero-journeys { margin-top: 16px; }
+  .hero-ctas { margin-top: 12px; }
+  .hero-philosophy { padding-top: 10px; margin-top: auto; margin-bottom: 12px; }
+}
+
+/* Region & journey photo cards on the Explore screen (ROMI design "한국 여행지의 푸른 여정", 2026.12.08).
+   ENGLISH HEADLINES, LOCAL LANGUAGE STORIES: English name + short story line on the photo, soft dark gradient at the bottom. */
+.explore-journeys > h2 { display: flex; align-items: center; gap: 12px; justify-content: center; letter-spacing: .16em; font-size: 15px; }
+.explore-journeys > h2::before, .explore-journeys > h2::after { content: ''; flex: 1; max-width: 90px; height: 1px; background: currentColor; opacity: .55; }
+.explore-regions > h2 { display: flex; align-items: center; gap: 14px; letter-spacing: .06em; }
+.explore-regions > h2::after { content: ''; flex: 1; height: 1px; background: currentColor; opacity: .45; }
+.cover-card { min-width: 0; display: grid; gap: 4px; }
+.cover-link { position: relative; display: block; overflow: hidden; border-radius: 18px; background: #1B2A5E; color: #fff; text-decoration: none;
+  box-shadow: 0 8px 20px rgba(30, 44, 110, .2); transition: transform .15s ease, box-shadow .15s ease; }
+.cover-link:hover, .cover-link:focus-visible { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(30, 44, 110, .28); }
+.cover-img { display: block; width: 100%; height: auto; object-fit: cover; background: #E8ECFA; }
+.cover-journey .cover-img { aspect-ratio: 16 / 9; }
+.cover-region .cover-img { aspect-ratio: 5 / 2; }
+.cover-overlay { position: absolute; inset: auto 0 0 0; display: grid; gap: 4px; padding: 56px 62px 14px 16px; color: #fff;
+  background: linear-gradient(to top, rgba(8, 16, 44, .82) 0%, rgba(8, 16, 44, .5) 45%, rgba(8, 16, 44, 0) 100%); }
+.cover-title { display: flex; align-items: center; gap: 6px; font-weight: 900; line-height: 1.05; text-transform: uppercase; letter-spacing: .01em;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, .4); }
+.cover-journey .cover-title { font-size: 25px; }
+.cover-region .cover-title { font-size: 22px; }
+.cover-title svg { width: 22px; height: 22px; flex: none; }
+.cover-line { font-size: 13.5px; line-height: 1.4; font-weight: 600; color: #fff; text-shadow: 0 1px 6px rgba(0, 0, 0, .45); }
+.cover-go { position: absolute; right: 14px; bottom: 14px; width: 34px; height: 34px; border-radius: 50%; background: #fff; color: var(--navy);
+  display: grid; place-items: center; box-shadow: 0 2px 8px rgba(0, 0, 0, .25); }
+.cover-go svg { width: 18px; height: 18px; }
+.cover-line:lang(ko) { word-break: keep-all; }
+.cover-credit { margin: 0 4px; font-size: 11px; opacity: .8; }
+@media (min-width: 600px) {
+  .cover-journey .cover-title { font-size: 27px; }
+  .cover-journey .cover-title span { max-width: 11ch; }
+  .cover-region .cover-title { font-size: 23px; }
+}
+@media (prefers-reduced-motion: reduce) { .cover-link { transition: none; } .cover-link:hover { transform: none; } }
+
+/* ARRIVAL IN KOREA (ROMI design "인천공항 도착 가이드 UI", 2026.12.08): airport photo on top, English title, step icons. */
+.arrival-hero { position: relative; margin: 14px 16px 0; display: grid; gap: 4px; }
+.arrival-hero-img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 24px;
+  box-shadow: 0 10px 26px rgba(30, 44, 110, .28); background: #2A2F6B; }
+.arrival-hero-text { position: absolute; left: 0; right: 0; top: 0; display: grid; gap: 2px; padding: 18px 20px 46px; color: #fff; border-radius: 24px 24px 0 0;
+  background: linear-gradient(to bottom, rgba(14, 18, 58, .62), rgba(14, 18, 58, 0)); text-shadow: 0 2px 10px rgba(0, 0, 0, .35); }
+.arrival-script { font: italic 600 19px/1.1 Georgia, 'Times New Roman', serif; letter-spacing: .01em; }
+.arrival-hero-text b { font-size: clamp(26px, 6.4vw, 44px); font-weight: 900; line-height: 1.02; letter-spacing: .01em; }
+.arrival-place { font-size: 12px; font-weight: 800; letter-spacing: .32em; opacity: .95; }
+.arrival-credit { margin: 0 6px; font-size: 11px; color: rgba(255, 255, 255, .88); }
+.arrival-credit a { color: inherit; }
+.arrival-head { flex-wrap: wrap; row-gap: 2px; }
+.arrival-head h1 { flex: 1 1 auto; }
+.arrival-head h1 { letter-spacing: .02em; }
+.arrival-local { font-size: 15px; font-weight: 800; color: var(--ink-soft); line-height: 1.1; }
+@media (max-width: 599px) { .arrival-local { flex-basis: 100%; padding-left: 2px; } }
+@media (min-width: 600px) { .arrival-local { padding-left: 14px; border-left: 2px solid currentColor; } }
+.arrival-steps .step .fold > summary { grid-template-columns: 46px 1fr; column-gap: 14px; }
+.arrival-steps .step-ico { grid-row: 1 / span 2; align-self: center; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center;
+  background: #EEF2FF; color: var(--navy); box-shadow: inset 0 0 0 1px #DDE4FB; }
+.arrival-steps .step-ico svg { width: 24px; height: 24px; }
+.arrival-steps .step .fold > ul { margin-left: 60px; }
+@media (min-width: 600px) { .arrival-script { font-size: 24px; } .arrival-hero-text { padding: 26px 30px 60px; } }
+
+/* Bottom menu never covers the text (ROMI × BOSS, 2026.12.08): while it floats, a soft frosted strip sits behind it so text
+   scrolls cleanly under a dock instead of showing through around the pill; the page end keeps room for the menu. */
+.detail > .bottom-nav.is-fixed { isolation: isolate; }
+.detail { overflow-x: clip; } /* the strip may never widen the page (phones would zoom out) */
+.detail > .bottom-nav.is-fixed::before { content: ''; position: absolute; z-index: -1; left: -40px; right: -40px; top: -18px;
+  bottom: calc(-1 * max(10px, env(safe-area-inset-bottom)) - 2px);
+  background: linear-gradient(to bottom, rgba(236, 240, 255, 0), rgba(236, 240, 255, .9) 18px, rgba(236, 240, 255, .96));
+  pointer-events: none; }
+.detail { padding-bottom: calc(118px + env(safe-area-inset-bottom)); }
+html { scroll-padding-bottom: 140px; }
+/* Arrival hero and dock on wide screens: same column as the panels; the dock strip spans the whole width (clipped by .detail). */
+.arrival-head h1 { font-family: var(--body); font-style: normal; font-weight: 900; }
+@media (min-width: 600px) {
+  .arrival-hero { max-width: 880px; margin-inline: auto; }
+  .arrival-hero-img { aspect-ratio: 5 / 2; }
+  .detail > .bottom-nav.is-fixed::before { left: -100vw; right: -100vw; }
+}
+
+/* ARRIVAL IN KOREA, closer to ROMI's design: the airport photo runs edge to edge under the top bar and the title card
+   overlaps its lower edge; title card and YOUR FIRST 24 HOURS read as one sheet. */
+.detail-arrival, .detail-city { position: relative; }
+.detail-arrival > .detail-top, .detail-city > .detail-top { position: absolute; left: 0; right: 0; top: 0; z-index: 4; margin-inline: auto; }
+.detail-arrival .arrival-hero { margin: 0; }
+.detail-arrival .arrival-hero-img { aspect-ratio: 4 / 3; border-radius: 0 0 30px 30px; box-shadow: none; }
+.detail-arrival .arrival-hero-text { padding-top: max(84px, calc(env(safe-area-inset-top) + 76px)); border-radius: 0;
+  background: linear-gradient(to bottom, rgba(14, 18, 58, .55), rgba(14, 18, 58, .25) 70%, rgba(14, 18, 58, 0)); }
+.detail-arrival .arrival-credit { position: absolute; right: 14px; bottom: 50px; margin: 0; text-shadow: 0 1px 4px rgba(0, 0, 0, .6); }
+.detail-arrival .arrival-head { position: relative; z-index: 2; margin-top: -36px; margin-bottom: 0; border-radius: 26px 26px 0 0;
+  background: rgba(255, 255, 255, .97); box-shadow: 0 -6px 24px -10px rgba(20, 34, 95, .35); }
+.detail-arrival .arrival-head + .panel { margin-top: 0; border-top-left-radius: 0; border-top-right-radius: 0; padding-top: 6px; background: rgba(255, 255, 255, .97); }
+@media (min-width: 600px) {
+  .detail-arrival .arrival-hero { max-width: 880px; margin-inline: auto; }
+  .detail-arrival .arrival-hero-img { aspect-ratio: 5 / 2; }
+}
+
+/* GYEONGJU city screen (ROMI design "경주 역사문화 여행 가이드", 2026.12.08) */
+.city-hero { position: relative; margin: 0; color: #fff; }
+.city-hero-img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0 0 30px 30px; background: #232a63; }
+.city-hero-text { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px;
+  padding: 84px 20px 26px; border-radius: 0 0 30px 30px;
+  background: linear-gradient(to top, rgba(12, 16, 52, .82), rgba(12, 16, 52, .35) 55%, rgba(12, 16, 52, .1)); text-shadow: 0 2px 10px rgba(0, 0, 0, .45); }
+.city-tagline { font: italic 600 17px/1.2 Georgia, 'Times New Roman', serif; opacity: .95; }
+.city-tagline:lang(ko) { font-family: var(--body); font-style: normal; font-weight: 700; letter-spacing: .02em; }
+.city-hero-text h1 { margin: 0; font-family: var(--body); font-style: normal; font-weight: 900; font-size: clamp(38px, 11vw, 60px); line-height: 1; letter-spacing: .02em;
+  display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.city-hero-text h1 small { font-size: .42em; font-weight: 800; letter-spacing: 0; opacity: .92; }
+.city-unesco { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 800; }
+.city-unesco svg { width: 22px; height: 22px; }
+.city-intro { margin: 2px 0 0; font-size: 14.5px; line-height: 1.5; font-weight: 600; max-width: 34em; }
+.city-intro:lang(ko), .city-hero-text :lang(ko) { word-break: keep-all; }
+.city-hero-credit { margin: 4px 18px 0; font-size: 11px; color: rgba(255, 255, 255, .88); }
+.city-hero-credit a { color: inherit; }
+.city-grid { display: grid; gap: 14px; margin: 14px 16px 0; }
+.city-card { min-width: 0; background: rgba(255, 255, 255, .96); border-radius: 24px; padding: 8px 8px 14px; box-shadow: 0 10px 26px -14px rgba(20, 34, 95, .45); }
+.city-figure { position: relative; }
+.city-photo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 18px; background: #E8ECFA; }
+.city-badge { position: absolute; left: 12px; top: 12px; padding: 6px 12px; border-radius: 999px; background: #FFF1C9; color: #3B2A06; font-size: 13px; font-weight: 800;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .2); }
+.city-credit { margin: 4px 8px 0; }
+.city-body { padding: 6px 10px 0; display: grid; gap: 8px; }
+.city-body h2 { margin: 4px 0 0; font-size: 24px; font-weight: 900; color: var(--navy); line-height: 1.2; }
+.city-line { margin: 0; font-size: 15px; line-height: 1.55; color: var(--ink); }
+.city-line:lang(ko), .city-tip p:lang(ko) { word-break: keep-all; }
+.city-tip { padding: 12px 14px; border-radius: 16px; background: linear-gradient(135deg, #FFF8EC, #F6F0FF); }
+.city-tip b { display: flex; align-items: center; gap: 6px; color: var(--navy); font-size: 15px; }
+.city-tip b svg { width: 20px; height: 20px; color: #E0A800; }
+.city-tip p { margin: 4px 0 0; font-size: 14px; line-height: 1.5; color: var(--ink-soft); }
+.city-links { margin: 0; }
+.city-maps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 16px 16px 0; }
+.city-map-btn { display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 10px 14px; border-radius: 18px; background: rgba(255, 255, 255, .95);
+  color: var(--navy); font-weight: 800; text-decoration: none; box-shadow: 0 6px 18px -10px rgba(20, 34, 95, .45); }
+.city-map-btn span { flex: 1; min-width: 0; }
+.city-map-btn svg { width: 20px; height: 20px; flex: none; }
+@media (min-width: 600px) {
+  .city-hero, .city-grid, .city-maps, .city-hero-credit { max-width: 880px; margin-inline: auto; }
+  .city-hero-img, .city-hero-text { aspect-ratio: auto; }
+  .city-hero-img { aspect-ratio: 5 / 2; }
+  .city-hero-text { padding: 90px 34px 30px; }
+  .city-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 18px; }
+  .city-maps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ---------- EXPLORE KOREA home (BOSS × ROMI final, 2026.12.08) ----------
+   Real Seoul photo (Seoul City Wall, downtown and N Seoul Tower; Seoul Tourism Organization, KOGL Type 1) in blue and navy;
+   no blossom or decoration. Official logo unchanged. English menu titles on ivory cards with navy icons; local name below. */
+body.bg-photo { background: #16285F; }
+body.bg-photo::before {
+  background:
+    linear-gradient(180deg, rgba(10, 24, 72, .55) 0%, rgba(14, 34, 96, .18) 30%, rgba(14, 34, 96, .05) 48%, rgba(10, 22, 70, .45) 78%, rgba(8, 18, 58, .8) 100%),
+    url('../assets/seoul-explore-1600.webp') 50% 100% / cover no-repeat,
+    #16285F;
+}
+@media (min-aspect-ratio: 4/5) { body.bg-photo::before { background-position: center, 50% 70%, center; background-size: auto, cover, auto; } }
+body.bg-photo .hv-header .logo-link { color: #fff; filter: drop-shadow(0 2px 8px rgba(0, 0, 0, .35)); }
+body.bg-photo .home-display { color: #fff; text-shadow: 0 4px 24px rgba(4, 12, 48, .55), 0 1px 2px rgba(4, 12, 48, .4); }
+body.bg-photo .home-title .swoosh { filter: drop-shadow(0 2px 6px rgba(0, 0, 0, .3)); }
+.home-tagline { margin: 14px 0 0; text-align: center; color: #fff; font-weight: 700; font-size: 15px; letter-spacing: .14em; text-transform: uppercase;
+  text-shadow: 0 2px 10px rgba(4, 12, 48, .6); }
+body.bg-photo .search { background: rgba(255, 255, 255, .96); border-color: rgba(255, 255, 255, .7); box-shadow: 0 12px 30px -14px rgba(4, 12, 48, .7); }
+body.bg-photo .menu-card { background: linear-gradient(160deg, #FFFDF7 0%, #FBF4E6 100%); color: var(--navy);
+  border: 1px solid rgba(255, 255, 255, .8); box-shadow: 0 12px 28px -16px rgba(4, 12, 48, .75); }
+body.bg-photo .menu-card .icon { color: var(--navy); }
+body.bg-photo .menu-card .label { font-weight: 800; font-size: 13.5px; letter-spacing: 0; text-align: center; overflow-wrap: normal; word-break: normal; hyphens: none; }
+.home-title { margin-bottom: 0; }
+.menu-local { font-size: 12px; font-weight: 600; color: #5A6490; line-height: 1.1; text-align: center; }
+body.bg-photo .bottom-nav { background: rgba(255, 255, 255, .97); }
+.nav-item span { letter-spacing: .01em; }
+.home-credit { margin: 10px 18px 0; text-align: center; color: rgba(255, 255, 255, .85); font-size: 11px; }
+.home-credit a { color: inherit; }
+/* Phone: no mid-word breaks in the menu and the bottom bar */
+.nav-item span { overflow-wrap: normal; word-break: normal; hyphens: none; }
+@media (max-width: 599px) {
+  body.bg-photo .menu-card { padding-inline: 3px; }
+  body.bg-photo .menu-card .label { font-size: 12.5px; }
+  .home-tagline { font-size: 12.5px; letter-spacing: .1em; }
+  .bottom-nav .nav-item span { font-size: 11px; line-height: 1.15; letter-spacing: -.01em; }
+}
+@media (min-width: 600px) {
+  body.bg-photo .menu-card .label { font-size: 16px; text-transform: uppercase; letter-spacing: .02em; }
+  .menu-local { font-size: 13.5px; }
+  .home-tagline { font-size: 17px; }
+}
+
+/* ---------- City screen, ROMI design "경주 여행 앱 디자인 가이드" (2026.12.09) ----------
+   Nationwide guide: Midnight Navy #0D1B38 + Ocean Blue #075B80 (no pink or purple), white cards #FFFFFF,
+   4:3 photo on top, bold English name, local name, 2-3 line story, View map pill #E7F0FF, heart, SOS #E53935.
+   Columns: Fold folded / phones 1, Fold open 2, PC 2 (four cards, same as the design). Every card the same width and height in a row. */
+body.bg-navy { background: radial-gradient(120% 60% at 50% 100%, #075B80 0%, rgba(7, 91, 128, 0) 70%), #0D1B38 fixed; background-color: #0D1B38; }
+.city43 { --c43-navy: #0D1B38; --c43-ocean: #075B80; color: #fff; }
+.city43-hero { position: relative; margin: 0; isolation: isolate; min-height: clamp(420px, 108vw, 560px); display: flex; flex-direction: column; }
+.city43-hero-img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+.city43-hero::after { content: ''; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(180deg, rgba(13, 27, 56, .72) 0%, rgba(13, 27, 56, .18) 26%, rgba(13, 27, 56, .12) 46%, rgba(13, 27, 56, .66) 76%, #0D1B38 100%); }
+.city43-hero .hv-header { position: relative; z-index: 2; }
+.city43-title { margin-top: auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; padding: 18px 18px 22px; }
+.city43-mark { width: 54px; height: 54px; color: #fff; stroke-width: 1.4; filter: drop-shadow(0 2px 8px rgba(0, 0, 0, .45)); }
+.city43-local { font-size: 16px; font-weight: 800; letter-spacing: .32em; padding-left: .32em; text-shadow: 0 1px 8px rgba(0, 0, 0, .6); }
+.city43-title h1 { margin: 0; font-family: var(--body); font-style: normal; font-weight: 900; font-size: clamp(52px, 15vw, 96px); line-height: 1; letter-spacing: .01em;
+  color: #fff; text-shadow: 0 3px 22px rgba(0, 0, 0, .55); }
+.city43-tagline { margin: 6px 0 0; font-size: clamp(18px, 4.8vw, 24px); font-weight: 800; line-height: 1.3; word-break: keep-all; text-shadow: 0 1px 10px rgba(0, 0, 0, .6); }
+.city43-tagline-en { margin: 2px 0 0; font-size: clamp(15px, 3.9vw, 19px); font-weight: 500; line-height: 1.3; opacity: .96; text-shadow: 0 1px 10px rgba(0, 0, 0, .6); }
+.city43-tagline-en:first-of-type { margin-top: 6px; font-size: clamp(18px, 4.8vw, 24px); font-weight: 700; }
+.city43-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin: 4px 16px 0; align-items: stretch; }
+.c43-card { min-width: 0; display: flex; flex-direction: column; background: #FFFFFF; color: var(--c43-navy); border-radius: 24px; padding: 10px 10px 16px;
+  box-shadow: 0 14px 30px -16px rgba(0, 0, 0, .7); }
+.c43-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; background: #E7F0FF; }
+.c43-photo.screen-ph { display: grid; place-items: center; color: var(--c43-ocean); }
+.c43-body { flex: 1; display: flex; flex-direction: column; padding: 14px 10px 0; }
+.c43-body h2 { margin: 0; font-size: 24px; font-weight: 900; line-height: 1.15; letter-spacing: .01em; color: var(--c43-navy); }
+.c43-local { margin: 2px 0 0; font-size: 20px; font-weight: 800; line-height: 1.25; color: var(--c43-navy); }
+.c43-line { margin: 10px 0 0; font-size: 16px; font-weight: 400; line-height: 1.55; color: #3B4763; word-break: keep-all; }
+.c43-actions { margin-top: auto; padding-top: 16px; display: flex; align-items: center; gap: 12px; }
+.c43-map { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 16px; border-radius: 999px;
+  background: #E7F0FF; color: var(--c43-navy); font-size: 18px; font-weight: 800; }
+.c43-map span { flex: 1; text-align: left; }
+.c43-map .icon { width: 24px; height: 24px; stroke-width: 2.1; }
+.c43-map .chev-right { width: 18px; height: 18px; transform: rotate(-90deg); opacity: .55; }
+.c43-heart { flex: none; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; background: #EEF1F6; color: var(--c43-navy); }
+.c43-heart .icon { width: 26px; height: 26px; stroke-width: 2; }
+.c43-heart[aria-pressed="true"] { color: #E53935; }
+.c43-heart[aria-pressed="true"] .icon { fill: currentColor; }
+.city43-maps { margin-top: 18px; }
+.city43-credits { margin: 14px 18px 0; font-size: 11px; line-height: 1.6; color: rgba(255, 255, 255, .78); }
+.city43-credits a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.city43 .mag-note { color: rgba(255, 255, 255, .8); }
+.city43 > .bottom-nav.is-fixed::before { background: linear-gradient(to bottom, rgba(13, 27, 56, 0), rgba(13, 27, 56, .9) 18px, rgba(13, 27, 56, .96)); }
+.nav-bilingual .nav-item { gap: 2px; }
+.nav-bilingual .nav-item .icon { margin-bottom: 2px; }
+.nav-bilingual .nav-local { font-weight: 800; font-size: 1.05em; }
+.nav-bilingual .nav-local + span { font-weight: 500; font-size: .92em; }
+/* View map: choose NAVER / KAKAO / GOOGLE MAPS; the place's travel tip sits on top. */
+.map-sheet { width: min(520px, calc(100vw - 24px)); max-height: calc(100dvh - 40px); margin: auto auto max(12px, env(safe-area-inset-bottom)); padding: 18px;
+  border: 0; border-radius: 26px; background: #FFFFFF; color: #0D1B38; box-shadow: 0 20px 50px -20px rgba(0, 0, 0, .8); }
+.map-sheet::backdrop { background: rgba(13, 27, 56, .62); }
+.map-sheet-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.map-sheet-head b { display: block; font-size: 22px; font-weight: 900; }
+.map-sheet-head span { font-size: 17px; font-weight: 700; }
+.map-sheet-close { flex: none; background: #EEF1F6; }
+.map-sheet-label { margin: 14px 0 8px; font-size: 14px; font-weight: 700; color: #3B4763; }
+.map-sheet-links { display: grid; gap: 8px; }
+.map-sheet-link { display: flex; align-items: center; gap: 10px; min-height: 54px; padding: 0 16px; border-radius: 16px; background: #E7F0FF; font-size: 17px; font-weight: 800; }
+.map-sheet-link span { flex: 1; }
+.map-sheet-link .icon { width: 22px; height: 22px; }
+.map-sheet-link .chev-right { transform: rotate(-90deg); width: 18px; height: 18px; }
+@media (min-width: 600px) {
+  .city43-hero { min-height: 520px; }
+  .city43-hero .hv-header, .city43-title { width: 100%; max-width: 960px; margin-inline: auto; }
+  .city43-title { margin-top: auto; }
+  .city43-grid, .city43-maps, .city43-credits { max-width: 960px; margin-inline: auto; }
+  .city43-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; padding-inline: 16px; }
+  .city43-maps { padding-inline: 16px; }
+}
+@media (min-width: 1100px) {
+  .city43-hero { min-height: 560px; }
+  .city43-grid { gap: 24px; }
+}
+/* The dock strip (::before, z -1) paints above the dock's own background inside its stacking context; on the navy city
+   screen the white pill is drawn by ::after on top of the strip so the menu stays white with navy text. */
+.city43 > .bottom-nav.is-fixed { background: transparent; }
+.city43 > .bottom-nav.is-fixed::after { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: rgba(255, 255, 255, .97); pointer-events: none; }
+.city43-grid { grid-auto-rows: 1fr; }
+.map-sheet .city-tip { background: #FFF6E0; }
+/* Bilingual dock (ROMI GYEONGJU design): icon, local name, English name stacked on every width, as in the design. */
+.nav-bilingual .nav-item { flex-direction: column; justify-content: center; }
+@media (min-width: 600px) { .nav-bilingual .nav-item { white-space: nowrap; } }
+.nav-bilingual .nav-sos { flex-direction: column; }
+@media (min-width: 1100px) { .nav-bilingual .nav-item { font-size: 15px; min-height: 84px; } }
+/* ROMI REVIEW 01 (2026.12.09): small back button before the logo; UNESCO facts restored briefly. */
+.city43-top { position: relative; z-index: 2; display: flex; align-items: center; padding-left: max(14px, env(safe-area-inset-left)); }
+.city43-top .hv-header { flex: 1; min-width: 0; padding-left: 10px; }
+.city43-back { flex: none; align-self: flex-start; margin-top: max(22px, calc(env(safe-area-inset-top) + 4px)); width: 38px; height: 38px; border-radius: 50%;
+  display: grid; place-items: center; color: #fff; background: rgba(13, 27, 56, .42); border: 1px solid rgba(255, 255, 255, .45);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.city43-back .icon { width: 20px; height: 20px; stroke-width: 2; }
+.city43-badge { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; padding: 6px 14px; border-radius: 999px; font-size: 13.5px; font-weight: 700;
+  color: #fff; background: rgba(13, 27, 56, .5); border: 1px solid rgba(255, 255, 255, .35); }
+.city43-badge .icon { width: 17px; height: 17px; }
+.c43-figure { position: relative; }
+.c43-unesco { position: absolute; left: 10px; top: 10px; display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border-radius: 999px;
+  font-size: 12.5px; font-weight: 800; color: #0D1B38; background: rgba(255, 255, 255, .92); box-shadow: 0 2px 8px rgba(0, 0, 0, .25); }
+.c43-unesco .icon { width: 15px; height: 15px; stroke-width: 2; }
+.map-sheet-unesco { display: flex; align-items: flex-start; gap: 8px; margin: 0 0 12px; font-size: 14px; line-height: 1.45; color: #3B4763; }
+.map-sheet-unesco b { color: #075B80; }
+.map-sheet-unesco .icon { flex: none; width: 18px; height: 18px; color: #075B80; margin-top: 1px; }
+@media (min-width: 600px) { .city43-top { width: 100%; max-width: 960px; margin-inline: auto; padding-left: 20px; } .city43-top .hv-header { max-width: none; } }
+@media (max-width: 480px) {
+  .city43-top { padding-left: 12px; }
+  .city43-top .hv-header { padding-left: 8px; padding-right: 12px; gap: 6px; }
+  .city43-top .logo-svg { width: clamp(104px, 29vw, 140px); }
+  .city43-back { width: 36px; height: 36px; }
+}
+
+/* ---------- DESTINATIONS (ROMI design "부산에서 만나는 한국 여행지", 2026.12.09) ----------
+   Same city43 frame (navy, hero, white 4:3 cards). Grid: phones 1, Fold open 2, PC 4. Name and local name on one line. */
+.dest-hero { min-height: clamp(400px, 100vw, 520px); }
+.dest-hero .city43-hero-img { object-position: 50% 60%; }
+.dest-mark { width: 46px; height: 46px; stroke-width: 1.6; }
+.dest-arc { display: block; width: 150px; height: 14px; margin-top: 6px; border-top: 2px solid rgba(255, 255, 255, .85); border-radius: 50% 50% 0 0 / 100% 100% 0 0; }
+.dest-grid { display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; gap: 16px; margin: 4px 16px 0; }
+.dest-card { padding: 10px 10px 14px; }
+.dest-link { display: flex; flex-direction: column; flex: 1; color: inherit; border-radius: 16px; }
+.dest-link:focus-visible { outline-offset: 4px; }
+.dest-body { padding-top: 12px; }
+.dest-body h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
+.dest-body h2 small { font-size: .78em; font-weight: 800; letter-spacing: 0; }
+.dest-body .c43-line { margin-top: 6px; }
+.dest-actions { padding: 14px 10px 0; }
+.map-sheet-group { display: block; margin: 6px 2px 0; font-size: 14px; color: #075B80; }
+.dest43 .explore-journeys { margin-top: 22px; }
+@media (min-width: 600px) {
+  .dest-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 960px; margin-inline: auto; padding-inline: 16px; }
+  .dest43 .panel { max-width: 928px; margin-inline: auto; }
+}
+@media (min-width: 1100px) {
+  .dest-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1240px; gap: 18px; }
+  .dest43 .city43-top, .dest43 .city43-credits { max-width: 1240px; }
+  .dest-body h2 { font-size: 21px; }
+  .dest-body .c43-line { font-size: 15px; }
+  .dest-card .c43-map { font-size: 16px; min-height: 46px; }
+}
+.dest-hero .city43-title h1 { font-size: min(10.6vw, 96px); letter-spacing: 0; }
+
+/* ---------- THE GREAT KOREA LOOP map (ROMI DESIGN 03, 2026.12.09) ----------
+   Midnight Navy; real coastline (Natural Earth); thin soft gold loop; clean English city names; Jeju as its own course. */
+.loop-hero { position: relative; padding-bottom: 8px; background: radial-gradient(90% 55% at 50% 45%, rgba(7, 91, 128, .38), rgba(13, 27, 56, 0) 70%); }
+.loop-title { text-align: center; padding: 10px 18px 0; }
+.loop-title h1 { margin: 0; font-family: var(--display); font-style: italic; font-weight: 700; color: #fff; letter-spacing: .02em;
+  font-size: min(8.4vw, 54px); line-height: 1.1; }
+.loop-rule { display: block; width: min(62%, 360px); height: 1px; margin: 12px auto 0; background: linear-gradient(90deg, rgba(212, 178, 106, 0), #D4B26A 50%, rgba(212, 178, 106, 0)); }
+.loop-title p { margin: 12px auto 0; max-width: 34em; font-size: 15px; line-height: 1.5; color: rgba(255, 255, 255, .86); word-break: keep-all; }
+.loop-map { margin: 6px auto 0; width: min(100%, 720px); padding: 0 6px; }
+.loop-map-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.lm-north { fill: rgba(255, 255, 255, .035); stroke: rgba(255, 255, 255, .12); stroke-width: .8; }
+.lm-south { fill: #173463; stroke: rgba(201, 214, 240, .38); stroke-width: .7; stroke-linejoin: round; }
+.lm-route { fill: none; stroke: #D4B26A; stroke-width: 1.5; stroke-linecap: round; opacity: .92; filter: drop-shadow(0 0 3px rgba(212, 178, 106, .45)); }
+.lm-arrow { fill: none; stroke: #E6CB8A; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.lm-halo { fill: rgba(212, 178, 106, .18); }
+.lm-dot { fill: #E6CB8A; stroke: #0D1B38; stroke-width: 1.6; }
+.lm-name { fill: #fff; font-family: var(--body); font-size: 15px; font-weight: 700; letter-spacing: .02em; paint-order: stroke; stroke: #0D1B38; stroke-width: 3.5px; stroke-linejoin: round; }
+.lm-sub { fill: rgba(230, 203, 138, .95); font-size: 11.5px; font-weight: 600; }
+.lm-stop { cursor: pointer; }
+.lm-stop:hover .lm-dot, .lm-stop:focus .lm-dot { fill: #fff; }
+.lm-stop:focus { outline: none; }
+.lm-stop:focus-visible .lm-halo { fill: rgba(255, 255, 255, .35); }
+.lm-jeju .lm-dot { fill: transparent; stroke: #E6CB8A; stroke-width: 1.6; stroke-dasharray: 2 2; }
+.lm-jeju .lm-halo { fill: none; }
+.loop-route { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 10px auto 0; padding: 0 14px; max-width: 760px; }
+.loop-route a { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 12px 0 6px; border-radius: 999px; color: #fff;
+  background: rgba(255, 255, 255, .06); border: 1px solid rgba(212, 178, 106, .45); font-size: 14px; font-weight: 700; }
+.loop-route b { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: #D4B26A; color: #0D1B38; font-size: 12px; }
+.loop-route small { font-weight: 500; opacity: .8; }
+.loop-jeju { display: flex; align-items: center; gap: 8px; width: fit-content; margin: 12px auto 0; min-height: 44px; padding: 0 16px; border-radius: 999px;
+  color: #fff; border: 1px dashed rgba(212, 178, 106, .7); font-size: 14px; }
+.loop-jeju .icon { width: 18px; height: 18px; color: #E6CB8A; }
+.loop-jeju .chev-right { transform: rotate(-90deg); width: 16px; height: 16px; }
+.loop-map-credit { text-align: center; margin: 10px 16px 0; font-size: 11px; color: rgba(255, 255, 255, .6); }
+.loop43 .screen-groups { margin-top: 18px; }
+@media (min-width: 600px) { .loop43 .screen-groups, .loop43 > .mag-note { max-width: 880px; margin-inline: auto; } .lm-name { font-size: 13px; } .lm-sub { font-size: 10px; } }
+
+/* ---------- STAY (ROMI design "서울 숙소 여행 가이드", 2026.12.09) ----------
+   Navy header: bed mark + English "Stay", one line, thin gold rule; chips; four equal photo cards (1 / 2 columns). */
+.stay43-hero { min-height: 0; padding-bottom: 6px; background: none; }
+.stay43-title { text-align: center; padding: 6px 18px 0; }
+.stay43-title h1 { display: inline-flex; align-items: center; gap: 14px; margin: 0; color: #fff; font-family: var(--display); font-weight: 700;
+  font-size: min(15vw, 64px); line-height: 1.05; letter-spacing: .01em; }
+.stay43-mark { width: .82em; height: .82em; color: #D4B26A; stroke-width: 1.6; }
+.stay43-title p { margin: 10px auto 0; max-width: 34em; color: rgba(255, 255, 255, .9); font-size: 15.5px; line-height: 1.5; word-break: keep-all; }
+.stay43-rule { display: block; width: 56px; height: 2px; margin: 14px auto 0; border-radius: 2px; background: #D4B26A; }
+.stay43-filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 18px auto 0; padding: 0 14px; }
+.stay43-chip { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; padding: 0 16px; border-radius: 999px; cursor: pointer;
+  color: #fff; background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .32); font: 600 15px/1 var(--body); }
+.stay43-chip .icon { width: 18px; height: 18px; color: #D4B26A; }
+.stay43-chip[aria-pressed="true"] { border-color: #D4B26A; background: rgba(212, 178, 106, .16); }
+.stay43-chip:focus-visible { outline: 2px solid #E6CB8A; outline-offset: 2px; }
+.stay43-grid { display: grid; grid-template-columns: 1fr; grid-auto-rows: 1fr; gap: 16px; margin: 18px auto 0; padding: 0 14px; max-width: 1180px; }
+.stay43-card[hidden] { display: none; }
+.stay43-body { display: flex; gap: 14px; align-items: flex-start; }
+.stay43-icon { flex: none; width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; border: 1px solid rgba(212, 178, 106, .8); color: #D4B26A; }
+.stay43-icon .icon { width: 28px; height: 28px; stroke-width: 1.5; }
+.stay43-text { min-width: 0; }
+.stay43-text h2 { margin: 0; font-size: 21px; line-height: 1.25; color: #fff; word-break: keep-all; }
+.stay43-areas { margin: 4px 0 0; color: #E6CB8A; font-weight: 700; font-size: 15px; }
+.stay43-areas a, .stay43-areas button { color: inherit; font: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-color: rgba(230, 203, 138, .45); text-underline-offset: 3px; }
+.stay43-areas a:hover, .stay43-areas button:hover { text-decoration-color: currentColor; }
+.stay43 > .city43-credits { max-width: 1180px; margin-inline: auto; }
+.stay43 > .panel, .stay43 > section.panel { max-width: 1180px; margin-left: auto; margin-right: auto; }
+@media (min-width: 600px) { .stay43-grid { grid-template-columns: 1fr 1fr; } }
+.stay43-card { background: linear-gradient(180deg, #13295A, #0F2149); color: #fff; padding: 0; overflow: hidden; border: 1px solid rgba(255, 255, 255, .2); border-radius: 20px; }
+.stay43-card .c43-photo { border-radius: 0; }
+.stay43-card .c43-body { padding: 16px 16px 0; }
+.stay43-card .c43-line { color: rgba(255, 255, 255, .86); font-size: 15px; margin-top: 6px; }
+.stay43-card .c43-actions { padding: 14px 16px 16px; }
+.stay43-card .stay43-body { flex-direction: row; align-items: center; }
+.stay43-card .c43-photo { aspect-ratio: 16 / 10; }
+.stay43-title h1 { font-style: normal; }
+@media (min-width: 600px) { .stay43-card .c43-photo { aspect-ratio: 2.3 / 1; } }
+
+/* ---------- TRANSPORT (ROMI design "한국 여행 교통 가이드", 2026.12.09) ----------
+   KTX photo hero, English "Transport" + TRAVEL IN KOREA, one white panel with five equal mode cards, routes and tiles. */
+.tr43-hero { min-height: 360px; }
+.tr43-title { position: relative; padding: 24px 22px 36px; color: #fff; text-shadow: 0 2px 12px rgba(5, 14, 36, .6); }
+.tr43-title h1 { display: flex; align-items: center; gap: 14px; margin: 0; font-family: var(--display); font-weight: 700; font-size: min(14vw, 72px); line-height: 1; }
+.tr43-badge { flex: none; width: .9em; height: .9em; border-radius: 18%; display: grid; place-items: center; background: #F7D57A; color: #0D1B38; box-shadow: 0 6px 18px rgba(0, 0, 0, .25); }
+.tr43-badge .icon { width: 60%; height: 60%; }
+.tr43-kicker { margin: 14px 0 0; font-weight: 800; letter-spacing: .32em; font-size: 15px; }
+.tr43-line { margin: 10px 0 0; max-width: 24em; font-size: 16px; line-height: 1.45; word-break: keep-all; }
+.tr43-panel { position: relative; margin: -18px 12px 0; padding: 22px 16px 18px; border-radius: 26px; background: #fff; color: var(--c43-navy, #0D1B38); box-shadow: 0 18px 40px rgba(5, 14, 36, .25); }
+.tr43-panel h2 { margin: 0; font-size: 26px; font-weight: 900; line-height: 1.15; color: #0D1B38; }
+.tr43-sub { margin: 6px 0 0; color: #33405E; font-size: 15.5px; }
+.tr43-modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 10px; margin-top: 16px; }
+.tr43-mode { display: flex; flex-direction: column; min-width: 0; padding: 0; text-align: left; cursor: pointer; border: 1px solid #E2E8F4; border-radius: 16px; overflow: hidden; background: #fff; color: inherit; box-shadow: 0 6px 16px rgba(13, 27, 56, .08); font: inherit; }
+.tr43-mode img, .tr43-ph { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #E7F0FF; }
+.tr43-mode-body { display: flex; flex-direction: column; gap: 6px; padding: 10px 10px 12px; flex: 1; }
+.tr43-mode-name { display: flex; align-items: center; gap: 8px; font-size: 19px; }
+.tr43-ic { width: 32px; height: 32px; border-radius: 9px; display: grid; place-items: center; background: #FBE7A8; color: #0D1B38; flex: none; }
+.tr43-ic .icon { width: 19px; height: 19px; }
+.tr43-mode-line { display: flex; align-items: center; justify-content: space-between; gap: 4px; color: #33405E; font-size: 13.5px; line-height: 1.35; word-break: keep-all; }
+.tr43-mode-line .chev-right { flex: none; transform: rotate(-90deg); width: 16px; height: 16px; }
+.tr43-mode:focus-visible { outline: 3px solid #2F6BFF; outline-offset: 2px; }
+.tr43-routes { margin-top: 16px; padding: 14px; border-radius: 18px; background: #EEF3FD; }
+.tr43-routes h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 19px; font-weight: 900; color: #0D1B38; }
+.tr43-routes h3 .icon { width: 24px; height: 24px; color: #2F6BFF; }
+.tr43-routes ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.tr43-routes button { width: 100%; min-height: 40px; padding: 6px 10px; border-radius: 12px; border: 1px solid #D6E0F5; background: #fff; color: #1C2B52; font: 600 14px/1.3 var(--body); text-align: left; cursor: pointer; }
+.tr43-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 10px; margin-top: 14px; }
+.tr43-tile { display: flex; flex-direction: column; border: 1px solid #E2E8F4; border-radius: 16px; background: #fff; box-shadow: 0 6px 16px rgba(13, 27, 56, .07); overflow: hidden; }
+.tr43-tile-main { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 14px 8px; text-align: center; color: #0D1B38; background: none; border: 0; font: inherit; cursor: pointer; text-decoration: none; }
+.tr43-tile-main .icon { width: 30px; height: 30px; color: #1C3F8F; }
+.tr43-tile-main b { font-size: 15.5px; font-weight: 900; }
+.tr43-tile-main span { font-size: 13.5px; color: #33405E; }
+.tr43-tile-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 0 8px 12px; }
+.tr43-tile-links a { display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px; background: #EEF3FD; color: #1C3F8F; font-size: 12.5px; font-weight: 700; }
+.tr43-tile-links .icon { width: 12px; height: 12px; }
+.tr43-credits { margin: 14px 0 0; color: #5A6684; }
+.tr43-credits a { color: inherit; }
+.tr43 > .panel, .tr43 > section.panel { max-width: 1180px; margin-left: auto; margin-right: auto; }
+@media (min-width: 600px) { .tr43-modes { grid-template-columns: repeat(3, minmax(0, 1fr)); } .tr43-routes ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } .tr43-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } .tr43-panel { margin-inline: 20px; padding: 26px 22px 20px; } }
+@media (min-width: 1100px) { .tr43-modes { grid-template-columns: repeat(5, minmax(0, 1fr)); } .tr43-panel { max-width: 1180px; margin-inline: auto; } .tr43-hero { min-height: 420px; } }
+.tr43-mode img, .tr43-mode .tr43-ph { flex: none; height: auto; max-height: none; aspect-ratio: 4 / 3; }
+
+/* ---------- FOOD & CAFÉS (ROMI design "한국 미식과 카페 여행 가이드", 2026.12.09): TRANSPORT system + map bar, region chips ---------- */
+.food43-mapbar { display: flex; align-items: center; gap: 12px; width: 100%; margin: 0 0 18px; padding: 14px; text-align: left; cursor: pointer;
+  border: 1px solid #E2E8F4; border-radius: 18px; background: #F5F8FE; color: #0D1B38; font: inherit; box-shadow: 0 6px 16px rgba(13, 27, 56, .06); }
+.food43-mapbar b { display: block; font-size: 18px; font-weight: 900; line-height: 1.2; }
+.food43-mapbar small { display: block; margin-top: 3px; font-size: 14px; color: #33405E; line-height: 1.4; }
+.food43-mapbar > span:nth-child(2) { flex: 1; min-width: 0; }
+.food43-mapbar .chev-right { flex: none; transform: rotate(-90deg); width: 20px; height: 20px; }
+.food43-mapic { flex: none; width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: #E6EDFB; color: #1C3F8F; }
+.food43-mapic .icon { width: 26px; height: 26px; }
+.food43-h3 { display: flex; align-items: center; gap: 8px; margin: 20px 0 10px; font-size: 20px; font-weight: 900; color: #0D1B38; }
+.food43-h3 .icon { width: 24px; height: 24px; color: #1C3F8F; }
+.food43-regions { display: flex; flex-wrap: wrap; gap: 8px; }
+.food43-chip { min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid #D6E0F5; background: #fff; color: #1C2B52; font: 600 14.5px/1 var(--body); cursor: pointer; }
+.food43-chip.is-all { background: #1C3F8F; border-color: #1C3F8F; color: #fff; }
+.food43 > .panel, .food43 > section.panel, .food43 > .mag-grid, .food43 > details.panel { max-width: 1180px; margin-left: auto; margin-right: auto; }
+
+/* ---------- TRANSLATION (ROMI design "한국 여행 번역 도우미 화면", 2026.12.09): TRANSPORT system ---------- */
+.tl43-situations { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 14px; }
+.tl43-sit { display: flex; align-items: center; gap: 12px; padding: 14px; text-align: left; cursor: pointer; border: 1px solid #E2E8F4; border-radius: 18px; background: #fff; color: #0D1B38; font: inherit; box-shadow: 0 6px 16px rgba(13, 27, 56, .07); }
+.tl43-ic { width: 48px; height: 48px; border-radius: 14px; }
+.tl43-ic .icon { width: 26px; height: 26px; }
+.tl43-sit-text { flex: 1; min-width: 0; }
+.tl43-sit b, .tl43-cat b { display: block; font-size: 17px; font-weight: 900; line-height: 1.25; }
+.tl43-sit small, .tl43-cat small { display: block; margin-top: 3px; font-size: 13.5px; line-height: 1.4; color: #33405E; }
+.tl43-sit > .chev-right, .tl43-cat > .chev-right { flex: none; transform: rotate(-90deg); width: 18px; height: 18px; }
+.tl43-h2 { margin-top: 22px !important; }
+.tl43-cats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 10px; margin-top: 14px; }
+.tl43-cat { display: flex; align-items: center; gap: 10px; padding: 12px; text-align: left; cursor: pointer; border: 1px solid #E2E8F4; border-radius: 16px; background: #fff; color: #0D1B38; font: inherit; box-shadow: 0 6px 16px rgba(13, 27, 56, .06); min-width: 0; }
+.tl43-cat > .icon:first-child { flex: none; width: 28px; height: 28px; color: #1C3F8F; }
+.tl43-cat > span { flex: 1; min-width: 0; }
+.tl43-cat b { font-size: 15.5px; }
+.tl43-tools { display: flex; flex-direction: column; gap: 12px; margin-top: 16px; padding: 16px; border-radius: 18px; background: #EEF3FD; }
+.tl43-tools-head { display: flex; align-items: center; gap: 12px; color: #0D1B38; }
+.tl43-tools-head > .icon { width: 30px; height: 30px; color: #2F6BFF; flex: none; }
+.tl43-tools-head b { display: block; font-size: 18px; font-weight: 900; }
+.tl43-tools-head small { display: block; font-size: 13.5px; color: #33405E; }
+.tl43-tool-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.tl43-tool { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px; background: #fff; border: 1px solid #D6E0F5; color: #0D1B38; font-size: 15px; }
+.tl43-tool .icon { width: 14px; height: 14px; }
+.tl43-sheet .tl43-cards { margin: 12px 0 0; padding: 0; }
+@media (min-width: 600px) { .tl43-situations { grid-template-columns: repeat(3, minmax(0, 1fr)); } .tl43-cats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .tl43-tools { flex-direction: row; align-items: center; justify-content: space-between; } }
+/* existing panels kept under the navy design screens use the normal ink colour (they are white cards) */
+.city43 > .panel, .city43 > section.panel, .city43 > details.panel, .city43 > .mag-grid { color: #14225F; }
+.tl43-sit .chev-right, .tl43-cat .chev-right { flex: none; transform: rotate(-90deg); width: 18px; height: 18px; }
+.city43 .panel { color: #14225F; }
+
+/* ---------- DAILY ESSENTIALS (ROMI DESIGN 08, 2026.12.09): TRANSPORT system, three featured store cards ---------- */
+.daily43-stores { display: grid; grid-template-columns: 1fr; grid-auto-rows: 1fr; gap: 12px; margin-top: 16px; }
+.daily43-store { display: flex; flex-direction: column; border: 1px solid #E2E8F4; border-radius: 18px; overflow: hidden; background: #fff; box-shadow: 0 6px 16px rgba(13, 27, 56, .07); min-width: 0; }
+.daily43-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #E7F0FF; }
+.daily43-ph { display: grid; place-items: center; align-content: center; gap: 8px; color: #1C3F8F; font-weight: 900; letter-spacing: .14em; font-size: 13px; }
+.daily43-ph .icon { width: 44px; height: 44px; }
+.daily43-body { flex: 1; display: flex; flex-direction: column; padding: 14px 14px 16px; color: #0D1B38; }
+.daily43-label { font-size: 12px; font-weight: 900; letter-spacing: .16em; color: #C2410C; }
+.daily43-body h3 { margin: 4px 0 0; font-size: 20px; font-weight: 900; line-height: 1.2; color: #1C2B6E; }
+.daily43-body h3 small { display: block; margin-top: 2px; font-size: 16px; font-weight: 800; color: #1C2B6E; }
+.daily43-line { margin: 8px 0 0; font-size: 14.5px; line-height: 1.5; color: #33405E; word-break: keep-all; }
+.daily43-items { margin-top: 10px; }
+.daily43-items b { font-size: 14px; color: #C2410C; }
+.daily43-items ul { margin: 4px 0 0; padding-left: 18px; font-size: 14px; line-height: 1.55; color: #33405E; }
+.daily43-map { margin-top: auto; }
+.daily43-body .daily43-map { margin-top: 14px; }
+@media (min-width: 600px) { .daily43-stores { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .daily43-stores { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.daily43-body .daily43-map { margin-top: auto; }
+.daily43-items, .daily43-line { margin-bottom: 14px; }
+/* AI reference image (internal BETA only): the caption sits on the image so it is never taken for a store photo */
+.daily43-ai { position: relative; margin: 0; }
+.daily43-ai figcaption { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 10px; padding: 6px 10px; background: rgba(13, 27, 56, .82); color: #fff; font-size: 12.5px; font-weight: 800; letter-spacing: .02em; }
+.daily43-body .daily43-map { flex: none; }
+@media (max-width: 599px) { .daily43-stores { grid-auto-rows: auto; } }
+
+/* ---------- TRAVEL TIPS (ROMI "한국 여행 팁 가이드 UI", 2026.12.09): clean navy header, search, photo cards, tiles ---------- */
+.tt43-hero { min-height: 0; padding-bottom: 28px; background: linear-gradient(180deg, #0F1D4A 0%, #14256A 100%); }
+.tt43-title { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; }
+.tt43-side { border-left: 2px solid rgba(255,255,255,.55); padding-left: 18px; max-width: 520px; }
+.tt43-side .tr43-kicker { margin-top: 0; }
+@media (max-width: 599px) { .tt43-side { border-left: 0; padding-left: 0; } }
+.tt43-search .tips-search { margin: 0 0 18px; max-width: none; }
+.tt43-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.tt43-head h2, .tt43-h, .tt43-before h2 { margin: 0; font-size: 21px; font-weight: 900; color: #14225F; }
+.tt43-all { display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; color: #1C2B6E; font-weight: 800; font-size: 14.5px; cursor: pointer; padding: 6px 0; }
+.tt43-all .chev-right { width: 16px; height: 16px; transform: rotate(-90deg); }
+.tt43-pops { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+@media (min-width: 840px) { .tt43-pops { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.tt43-pop { display: flex; flex-direction: column; text-align: left; padding: 0; border: 1px solid #E2E8F4; border-radius: 16px; overflow: hidden; background: #fff; color: #14225F; text-decoration: none; box-shadow: 0 6px 16px rgba(13,27,56,.07); cursor: pointer; font: inherit; min-width: 0; }
+.tt43-photo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; background: #EEF3FB; }
+.tt43-pop-text { display: flex; align-items: center; gap: 10px; padding: 12px; flex: 1; }
+.tt43-pop-text b { display: block; font-size: 15.5px; font-weight: 900; line-height: 1.25; word-break: keep-all; }
+.tt43-pop-text small { display: block; margin-top: 2px; font-size: 12.5px; color: #4A5778; }
+.tt43-ic { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: #FFF1C7; color: #14225F; }
+.tt43-ic .icon { width: 22px; height: 22px; }
+.tt43-power { margin-top: 12px; padding: 14px 16px; border-radius: 14px; background: #FFF8E1; color: #14225F; }
+.tt43-power p { display: flex; gap: 10px; margin: 0; font-size: 15px; line-height: 1.5; }
+.tt43-power p .icon { flex: none; width: 22px; height: 22px; }
+.tt43-power .source { display: inline-flex; align-items: center; gap: 4px; margin-top: 8px; font-size: 13px; color: #1C3F8F; }
+.tt43-power .source .icon { width: 14px; height: 14px; }
+.tt43-before { margin-top: 20px; padding: 16px; border-radius: 18px; background: #E9EFFC; }
+.tt43-before-row { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 12px; }
+@media (min-width: 700px) { .tt43-before-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.tt43-bfg { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 14px; background: #fff; color: #14225F; text-decoration: none; box-shadow: 0 4px 12px rgba(13,27,56,.06); min-width: 0; }
+.tt43-bfg-t { flex: 1; min-width: 0; }
+.tt43-bfg-t b { display: block; font-size: 16px; font-weight: 900; }
+.tt43-bfg-t small { display: block; font-size: 13px; color: #4A5778; }
+.tt43-bfg > .icon, .tt43-bfg > .svg-wrap .icon { width: 16px; height: 16px; flex: none; color: #4A5778; }
+.tt43-h { margin-top: 22px !important; }
+.tt43-helpful { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+@media (min-width: 1000px) { .tt43-helpful { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
+.tt43-help { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 96px; padding: 10px 6px; border: 1px solid #E2E8F4; border-radius: 14px; background: #fff; color: #14225F; text-decoration: none; text-align: center; box-shadow: 0 4px 12px rgba(13,27,56,.05); min-width: 0; }
+.tt43-help .icon { width: 28px; height: 28px; }
+.tt43-help b { font-size: 14.5px; font-weight: 900; word-break: keep-all; }
+.tt43-help span { font-size: 12.5px; line-height: 1.25; color: #33405E; word-break: keep-all; }
+.tt43-help b + span { font-size: 12px; }
+/* While typing the quick menu is static: its wide backdrop strip would then widen the page (seen with the TRAVEL TIPS search) */
+.detail:has(input:focus, select:focus, textarea:focus) .bottom-nav.is-fixed::before { display: none; }
+
+/* ---------- FESTIVALS & EVENTS (ROMI "서울 사계절 축제 가이드 UI", 2026.12.09) ---------- */
+.fes43-panel .tt43-head { align-items: flex-start; }
+.fes43-panel .tt43-head h2 { margin: 0; font-size: 22px; font-weight: 900; color: #14225F; }
+.tt43-h small, .fes43-panel h2 small { font-size: 17px; font-weight: 800; color: #14225F; }
+.fes43-highs { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 14px; }
+@media (min-width: 760px) { .fes43-highs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.fes43-high { display: flex; flex-direction: column; border: 1px solid #E2E8F4; border-radius: 18px; overflow: hidden; background: #fff; box-shadow: 0 6px 16px rgba(13,27,56,.07); min-width: 0; }
+.fes43-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.fes43-body { flex: 1; display: flex; flex-direction: column; padding: 14px; color: #14225F; }
+.fes43-chip { align-self: flex-start; display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px; background: #FDE7EF; color: #9D174D; font-size: 13px; font-weight: 800; }
+.fes43-chip .icon { width: 16px; height: 16px; }
+.fes43-chip small { font-weight: 700; color: #6B2142; }
+.fes43-body h3 { margin: 8px 0 0; font-size: 21px; font-weight: 900; line-height: 1.25; color: #14225F; }
+.fes43-body h3 small { display: block; margin-top: 2px; font-size: 15px; font-weight: 700; color: #33405E; }
+.fes43-body p { margin: 8px 0 14px; font-size: 14.5px; line-height: 1.55; color: #33405E; word-break: keep-all; }
+.fes43-body .fes43-map { flex: none; margin-top: auto; }
+.fes43-seasons { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 12px; }
+@media (min-width: 600px) { .fes43-seasons { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .fes43-seasons { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.fes43-season { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid #E2E8F4; border-radius: 16px; background: #fff; color: #14225F; text-align: left; font: inherit; cursor: pointer; box-shadow: 0 4px 12px rgba(13,27,56,.05); min-width: 0; }
+.fes43-season-t { flex: 1; min-width: 0; }
+.fes43-season-t b { display: block; font-size: 16px; font-weight: 900; }
+.fes43-season-t small { display: block; margin-top: 2px; font-size: 13px; color: #4A5778; white-space: normal; overflow-wrap: break-word; line-height: 1.3; }
+.fes43-season .chev-right { flex: none; width: 18px; height: 18px; transform: rotate(-90deg); }
+.fes43-ic { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; }
+.fes43-ic .icon { width: 24px; height: 24px; }
+.fes43-spring .fes43-ic { background: #FDE7EF; color: #BE185D; }
+.fes43-summer .fes43-ic { background: #E3F6E8; color: #15803D; }
+.fes43-autumn .fes43-ic { background: #FFEBD9; color: #C2410C; }
+.fes43-winter .fes43-ic { background: #E3EEFF; color: #1D4ED8; }
+.fes43-cats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+@media (min-width: 600px) { .fes43-cats { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .fes43-cats { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.fes43-cat { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 104px; padding: 12px 8px; border: 1px solid #E2E8F4; border-radius: 16px; background: #fff; color: #14225F; text-decoration: none; text-align: center; box-shadow: 0 4px 12px rgba(13,27,56,.05); min-width: 0; }
+.fes43-cat .icon { width: 30px; height: 30px; }
+.fes43-cat b { font-size: 15px; font-weight: 900; word-break: keep-all; }
+.fes43-cat span { font-size: 13px; line-height: 1.25; color: #33405E; word-break: keep-all; }
+.fes43-cat.is-soon { opacity: .62; box-shadow: none; }
+.fes43-soon { font-size: 11.5px; font-weight: 800; color: #6B7280; background: #F1F3F8; border-radius: 999px; padding: 2px 8px; }
+.fes43-list { scroll-margin-top: 12px; }
+@media (min-width: 760px) {
+  .fes43-high { display: grid; grid-template-columns: minmax(0, 44%) minmax(0, 1fr); }
+  .fes43-photo { height: 100%; aspect-ratio: auto; min-height: 220px; }
+}
+
+/* THE GREAT KOREA LOOP — ROMI final design image as it is (BOSS DESIGN CORRECTION 2026.12.09) */
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.loop43 .loop-hero .city43-top .logo-link { visibility: hidden; } /* the ROMI image carries the HELLO VOYAGER logo; its tap area opens home */
+.loop43 .loop-title { padding: 0; }
+.loop-romi { position: relative; width: min(100%, 760px); margin: 4px auto 0; aspect-ratio: 1199 / 1312; }
+.loop-romi img { display: block; width: 100%; height: 100%; border-radius: 18px; }
+.loop-romi-spot { position: absolute; border-radius: 14px; }
+.loop-romi-spot:focus-visible { outline: 3px solid #F2C14E; outline-offset: 2px; }
+.loop-ai-note { text-align: center; margin: 8px 16px 0; }
+.loop-line { margin: 10px auto 0; max-width: 34em; padding: 0 18px; text-align: center; font-size: 15px; line-height: 1.5; color: rgba(255, 255, 255, .86); word-break: keep-all; }
+
+/* STAY — sizes and photo ratio matched to ROMI final design "서울 숙소 여행 가이드.png" (BOSS rule 2026.12.09) */
+.stay43-title h1 { font-size: clamp(44px, 7vw, 64px); }
+.stay43-title p { font-size: clamp(16px, 2.2vw, 19px); }
+.stay43-filters { gap: 14px; margin-top: 24px; }
+.stay43-chip { min-height: 50px; padding: 0 24px; font-size: 18px; }
+.stay43-chip .icon { width: 24px; height: 24px; }
+.stay43-grid { gap: 22px; padding: 0 clamp(14px, 4vw, 56px); max-width: 1240px; }
+.stay43-card .c43-photo { aspect-ratio: 2.75 / 1; }
+.stay43-card .c43-body { padding: 18px 20px 4px; }
+.stay43-text h2 { font-size: clamp(22px, 2.6vw, 30px); }
+.stay43-areas { font-size: clamp(16px, 1.9vw, 21px); }
+.stay43-card .c43-line { font-size: clamp(15px, 1.7vw, 18px); }
+.stay43-icon { width: 64px; height: 64px; }
+.stay43-icon .icon { width: 32px; height: 32px; }
+/* STAY — ROMI AI card images (BOSS 2026.12.09), caption on the image */
+.stay43-ai { position: relative; margin: 0; }
+.stay43-ai .c43-photo { display: block; width: 100%; height: auto; object-fit: cover; }
+.stay43-ai figcaption { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 10px; padding: 5px 10px; background: rgba(13, 27, 56, .78); color: #fff; font-size: 12px; font-weight: 800; }
+
+/* TRANSPORT — layout matched to ROMI final design "한국 여행 교통 가이드.png" (BOSS rule 2026.12.09):
+   5 transport cards in one row from Fold-open width; Popular Routes as one light panel of text links */
+@media (min-width: 600px) {
+  .tr43-modes { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+  .tr43-routes { display: flex; align-items: center; gap: 18px; padding: 14px 20px; }
+  .tr43-routes h3 { flex: none; margin: 0; font-size: 22px; }
+  .tr43-routes ul { flex: 1; display: flex; flex-wrap: wrap; gap: 4px 0; }
+  .tr43-routes li { flex: 0 0 33.33%; }
+  .tr43-routes button { min-height: 36px; border: 0; background: none; padding: 4px 10px; font-size: 15px; font-weight: 500; color: #1C2B52; border-left: 1px solid #C9D5EE; border-radius: 0; }
+  .tr43-routes li:nth-child(3n+1) button { border-left: 0; }
+  .tr43-routes button:hover { text-decoration: underline; }
+}
+/* TRANSPORT — ROMI AI card images (BOSS 2026.12.09), caption on the image */
+.tr43-ai { position: relative; display: block; }
+.tr43-ai img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.tr43-ai-cap { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 6px; padding: 3px 4px; background: rgba(13, 27, 56, .75); color: #fff; font-size: 10px; font-weight: 800; line-height: 1.3; text-align: center; }
+/* TRANSPORT — ROMI KTX AI top image caption (BOSS 2026.12.09) */
+.tr43-hero-ai { position: absolute; right: 10px; bottom: 34px; z-index: 2; margin: 0; padding: 3px 9px; border-radius: 999px; background: rgba(13, 27, 56, .72); color: #fff; font-size: 11px; font-weight: 800; }
+
+/* ===== HELLO VOYAGER common design standard (BOSS approved 2026.12.09) — 9 menus, LOOP excluded =====
+   Phone: title 48px, card edge 16px, card gap 16px · Fold/PC (>=600px): title 72px, card edge 24px inside the page frame, gap 20px.
+   Full-width cards: title 22px / text 15px. Small multi-column cards: title 18px / text 14px. Photos 4:3. Buttons 52px. */
+:root { --hv-title: min(48px, 11.5vw); --hv-side: 16px; --hv-gap: 16px; }
+@media (min-width: 600px) { :root { --hv-title: 72px; --hv-side: 24px; --hv-gap: 20px; } }
+body.bg-navy .detail:not(.loop43) :is(.city43-title, .stay43-title, .tr43-title) h1 { font-size: var(--hv-title); }
+body.bg-navy .detail:not(.loop43) :is(.city43-grid, .dest-grid, .stay43-grid, .tr43-modes, .daily43-stores, .tt43-pops, .fes43-highs) { gap: var(--hv-gap); }
+body.bg-navy .detail:not(.loop43) :is(.city43-grid, .dest-grid, .stay43-grid) { padding-inline: var(--hv-side); }
+body.bg-navy .detail .tr43-panel { margin-inline: calc(var(--hv-side) - 10px); padding-inline: 10px; }
+@media (min-width: 600px) { body.bg-navy .detail .tr43-panel { margin-inline: 4px; padding-inline: 20px; } }
+body.bg-navy .detail :is(.c43-body h2, .stay43-text h2) { font-size: 22px; }
+body.bg-navy .detail :is(.c43-line, .stay43-card .c43-line) { font-size: 15px; }
+body.bg-navy .detail :is(.tr43-mode-name, .tt43-pop-text b) { font-size: 18px; }
+body.bg-navy .detail :is(.tr43-mode-line, .tt43-pop-text small) { font-size: 14px; }
+body.bg-navy .detail :is(.stay43-card .c43-photo, .stay43-ai .c43-photo, .tt43-pop img) { aspect-ratio: 4 / 3; height: auto; object-fit: cover; }
+body.bg-navy .detail :is(.c43-map, .c43-actions > a, .c43-actions > button) { min-height: 52px; }
+body.bg-navy .detail:not(.loop43) :is(.city43-grid, .dest-grid) { margin-inline: 0; }
+@media (min-width: 600px) { body.bg-navy .detail:not(.loop43) :is(.city43-grid, .dest-grid, .stay43-grid) { margin-inline: auto; max-width: 1180px; } }
+
+/* Region detail pages on the approved GYEONGJU template (ROMI QC 2026.12.09) — common classes only, no per-region CSS */
+.region43 .city43-top { position: relative; z-index: 2; }
+.region43 .city43-title { text-align: center; padding: 8px 18px 4px; }
+.region43 .city43-title h1 { margin: 0; color: #fff; font-family: var(--display); font-weight: 700; line-height: 1.05; }
+.region43 .city43-title .screen-intro { margin: 10px auto 0; max-width: 34em; color: rgba(255, 255, 255, .9); font-size: 15.5px; line-height: 1.5; }
+.region43 > .panel, .region43 .screen-groups > .panel { margin-inline: var(--hv-side); }
+.region43 .screen-group { margin-top: 22px; }
+.region43 .screen-group-title { margin: 0 var(--hv-side) 10px; font-size: 20px; text-shadow: none; }
+.region43 .screen-group-intro { margin: 0 var(--hv-side) 10px; color: rgba(255, 255, 255, .85); }
+.region43 .screen-group > .cover-card { margin: 0 var(--hv-side) 14px; }
+.region43 .mag-note { margin: 18px var(--hv-side); color: rgba(255, 255, 255, .8); }
+/* every card in a row has the same height; the map button sits at the bottom */
+.city43-grid > .c43-card .c43-body { flex: 1; display: flex; flex-direction: column; }
+.city43-grid > .c43-card .c43-actions { margin-top: auto; padding-top: 12px; }
+.region43-card .c43-figure { margin: 0; }
+.region43-card .photo-credit { margin: 6px 4px 0; color: #5B6785; font-size: 11px; }
+.region43-card .photo-credit a { color: inherit; }
+.region43-card .screen-note { margin: 10px 0 0; }
+.region43-card .screen-region, .region43-card .screen-work { margin: 4px 0 0; color: #075B80; font-weight: 700; font-size: 14px; }
+.region43-card .mag-links { margin-top: 10px; }
+
+/* TRANSPORT — ROMI final design "KTX로 떠나는 한국 교통 여행.png" (BOSS 2026.12.09): title block at the top under the
+   header, the train in the lower part of the image (not under the text), five equal cards, names never cut */
+.tr43-hero { justify-content: flex-start; }
+.tr43-hero .city43-hero-img { object-position: center 75%; }
+.tr43-hero .tr43-title { padding-top: 4px; padding-bottom: clamp(150px, 34vw, 230px); }
+.tr43-hero .tr43-title h1 { gap: 12px; }
+.tr43-modes { grid-auto-rows: 1fr; align-items: stretch; }
+.tr43-mode { height: 100%; }
+.tr43-mode-name { min-width: 0; }
+.tr43-mode-name b { min-width: 0; white-space: normal; overflow-wrap: break-word; line-height: 1.15; } /* two lines at word breaks instead of cutting the name (ROMI 2026-12-09) */
+@media (min-width: 600px) {
+  .tr43-modes .tr43-mode-name { gap: 6px; font-size: clamp(14px, 2.05vw, 18px); }
+  .tr43-modes .tr43-ic { width: 26px; height: 26px; border-radius: 7px; }
+  .tr43-modes .tr43-ic .icon { width: 16px; height: 16px; }
+  .tr43-modes .tr43-mode-body { padding: 10px 8px 12px; }
+}
+/* e-Arrival Card safety line (BOSS 2026.12.09) */
+.arrival-safe { font-weight: 700; color: #B42318; }
+.arrival-safe a { color: inherit; text-decoration: underline; white-space: nowrap; }
+.arrival-safe a .icon { width: 14px; height: 14px; vertical-align: -2px; margin-left: 2px; }
+/* STAY — Compare & Book Your Stay: four equal buttons, 2x2 (BOSS 2026.12.09) */
+.stay43-book { max-width: 1180px; margin: 26px auto 0; padding: 0 var(--hv-side); text-align: center; }
+.stay43-book h2 { margin: 0; color: #fff; font-family: var(--display); font-size: clamp(24px, 4.4vw, 34px); font-weight: 700; }
+.stay43-book-sub { margin: 6px 0 0; color: #E6CB8A; font-weight: 700; font-size: 15.5px; }
+.stay43-book-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.stay43-book-btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 60px; padding: 0 12px; border-radius: 16px;
+  border: 1px solid rgba(212, 178, 106, .75); background: linear-gradient(180deg, #13295A, #0F2149); color: #fff; text-decoration: none; }
+.stay43-book-btn b { font-size: 17px; white-space: nowrap; }
+.stay43-book-btn .icon { width: 16px; height: 16px; color: #D4B26A; flex: none; }
+.stay43-book-btn:hover, .stay43-book-btn:focus-visible { background: #1A3470; outline: 2px solid #E6CB8A; outline-offset: 2px; }
+
+/* ROMI QC 2026.12.09 — FESTIVALS highlights: photo on top at 4:3 on every width (was a tall side photo on Fold/PC) */
+@media (min-width: 760px) {
+  .fes43-high { display: flex; flex-direction: column; }
+  .fes43-photo { height: auto; min-height: 0; aspect-ratio: 4 / 3; object-fit: cover; }
+}
+.fes43-highs { grid-auto-rows: 1fr; }
+/* FOOD situation cards (magazine cards): photo on top 4:3, same height in a row */
+body.bg-navy .detail .mag-grid { grid-auto-rows: 1fr; align-items: stretch; }
+body.bg-navy .detail .mag-card .mag-photo { aspect-ratio: 4 / 3; height: auto; object-fit: cover; }
+body.bg-navy .detail .mag-card { height: 100%; }
+@media (min-width: 600px) { body.bg-navy .detail .mag-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--hv-gap); margin-inline: var(--hv-side); } }
+.daily43-official { margin-top: 10px; }
+
+/* TRANSPORT hero: white title text readable on the bright train (ROMI 2026-12-09). Only a soft navy fade behind the title block
+   and a firmer shadow; photo, sizes and layout unchanged. */
+.tr43-hero .city43-hero-img + .tr43-title, .tr43-hero .tr43-title { z-index: 1; text-shadow: 0 1px 3px rgba(5, 14, 36, .85), 0 2px 14px rgba(5, 14, 36, .7); }
+.tr43-hero .tr43-title::before { content: ''; position: absolute; left: 0; right: 0; top: -70px; height: calc(100% - 120px); min-height: 190px; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(5, 14, 36, 0) 0%, rgba(5, 14, 36, .5) 30%, rgba(5, 14, 36, .42) 62%, rgba(5, 14, 36, 0) 100%); }
+
+/* Names/lines wrap to a second line instead of being cut (ROMI 2026-12-09): sizes, photos and card heights otherwise unchanged. */
+.tt43-pop-text > * { min-width: 0; }
+.tt43-pop-text b, .tt43-pop-text small { overflow-wrap: break-word; }
+
+/* TRANSLATION hero: show the whole Gyeonghoeru roof, less pond (ROMI 2026-12-09). The shared TRANSPORT rule (75%) pushed the image
+   up on wide screens and cut the roof; only the vertical anchor changes, the photo is neither stretched nor re-cropped. */
+.tr43-hero.tl43-hero .city43-hero-img { object-position: 50% 28%; } /* tourist-info photo: both faces + phone stay in view */
+
+/* Hero anchors: the top of the main subject stays visible on wide screens (ROMI 2026-12-09). Vertical anchor only; no stretch. */
+.tr43-hero:not(.tl43-hero):not(.food43-hero):not(.fes43-hero):not(.daily43-hero):not(.tt43-hero) .city43-hero-img { object-position: 50% 75%; } /* KTX front + logo are the subject, not the tower (ROMI 2026-12-09) */
+.tr43-hero.food43-hero .city43-hero-img { object-position: 50% 55%; }
+.tr43-hero.fes43-hero .city43-hero-img { object-position: 50% 26%; }
+
+/* TRANSLATION on phones (ROMI 2026-12-09): title/subtitle sit at the bottom of the hero so both faces and the phone stay clear.
+   The photo is scaled up ~12% and lifted (no stretch: object-fit cover); hero height is unchanged. PC and Fold keep the earlier framing. */
+@media (max-width: 600px) {
+  .tr43-hero.tl43-hero .city43-hero-img { top: -50px; bottom: auto; height: 412px; object-position: 55% 0; }
+  .tr43-hero.tl43-hero .tr43-title { margin-top: auto; padding-top: 0; padding-bottom: 30px; }
+  .tr43-hero.tl43-hero .tr43-title::before { top: -20px; height: calc(100% + 20px); min-height: 0; background: linear-gradient(180deg, rgba(5, 14, 36, 0) 0%, rgba(5, 14, 36, .55) 40%, rgba(5, 14, 36, .6) 100%); }
+}
+
+/* Fold-size screens: same idea (title at the bottom, photo lifted) so the tourist's face is not under the title. */
+@media (min-width: 601px) and (max-width: 900px) {
+  .tr43-hero.tl43-hero { min-height: calc(228px + clamp(150px, 34vw, 230px)); } /* keeps the hero height it had before */
+  .tr43-hero.tl43-hero .city43-hero-img { top: -90px; bottom: auto; height: calc(100% + 90px); object-position: 50% 0; }
+  .tr43-hero.tl43-hero .tr43-title { margin-top: auto; padding-top: 0; padding-bottom: 36px; }
+  .tr43-hero.tl43-hero .tr43-title::before { top: -20px; height: calc(100% + 20px); min-height: 0; background: linear-gradient(180deg, rgba(5, 14, 36, 0) 0%, rgba(5, 14, 36, .55) 40%, rgba(5, 14, 36, .6) 100%); }
+}
+
+/* ARRIVAL IN KOREA (ROMI 2026-12-09): bright Incheon T2 photo, no heavy dark filter; only a light Midnight Navy fade behind the title for legibility.
+   The page sides are Midnight Navy like the other menus (body.bg-navy). */
+.detail-arrival .arrival-hero-text { background: linear-gradient(to bottom, rgba(13, 27, 56, .5), rgba(13, 27, 56, .22) 55%, rgba(13, 27, 56, 0)); text-shadow: 0 1px 3px rgba(5, 14, 36, .8), 0 2px 14px rgba(5, 14, 36, .55); }
+.detail-arrival .arrival-hero-img { object-position: 50% 42%; background: #0D1B38; }
+.detail-arrival .arrival-hero-text { background: linear-gradient(to bottom, rgba(13, 27, 56, .26), rgba(13, 27, 56, .1) 60%, rgba(13, 27, 56, 0)); text-shadow: 0 1px 3px rgba(5, 14, 36, .9), 0 2px 16px rgba(5, 14, 36, .6); } /* lighter overlay (ROMI 2026-12-09): the airport keeps its bright look */
+.detail-arrival .arrival-place { opacity: 1; text-shadow: 0 1px 2px rgba(5, 14, 36, .95), 0 0 10px rgba(5, 14, 36, .85); }
+.detail-arrival > .bottom-nav.is-fixed::before { background: linear-gradient(to bottom, rgba(13, 27, 56, 0), rgba(13, 27, 56, .9) 18px, rgba(13, 27, 56, .96)); } /* Midnight Navy under the dock, no pink/purple */
+.detail-arrival > .bottom-nav.is-fixed::after { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: rgba(255, 255, 255, .97); pointer-events: none; } /* same white dock as the other navy menus */
+
+/* EXPLORE KOREA / DESTINATIONS (ROMI 2026-12-09): PC 3 per row, Fold 2, phone 1; one gap for all sizes. */
+@media (min-width: 1100px) { .dest-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1240px; gap: 20px; } }
+/* PHOTO CREDITS: its own quiet area at the end of the page (licence names and links kept) */
+.dest-credits { margin: 26px 16px 0; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, .18); }
+.dest-credits h2 { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .22em; color: rgba(255, 255, 255, .8); }
+.dest-credits .city43-credits { margin: 0; max-width: none; font-size: 11px; line-height: 1.7; }
+@media (min-width: 600px) { .dest-credits { max-width: 928px; margin-inline: auto; } }
+@media (min-width: 1100px) { .dest-credits { max-width: 1240px; } }
+
+/* FOOD & CAFES hero (ROMI 2026-12-09): keep the sunset and warm restaurant light; only a thin navy fade at the top (title) and the bottom (sheet edge). */
+.food43-hero::after { background: linear-gradient(180deg, rgba(13, 27, 56, .4) 0%, rgba(13, 27, 56, 0) 36%, rgba(13, 27, 56, 0) 70%, rgba(13, 27, 56, .5) 92%, #0D1B38 100%); }
+.food43-hero .tr43-title { text-shadow: 0 1px 3px rgba(5, 14, 36, .9), 0 2px 16px rgba(5, 14, 36, .6); }
+
+/* TRAVEL TIPS hero (ROMI 2026-12-09): palace night photo, light overlay only behind the title, hero height = title block (no empty band above the search) */
+.tt43-hero { min-height: 0; padding-bottom: 20px; background: #0D1B38; }
+.tt43-hero .city43-hero-img { object-position: 60% 50%; }
+.tt43-hero::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(13, 27, 56, .35) 0%, rgba(13, 27, 56, 0) 45%, rgba(13, 27, 56, .35) 100%); }
+.tt43-hero .tr43-title { text-shadow: 0 1px 3px rgba(5, 14, 36, .9), 0 2px 16px rgba(5, 14, 36, .6); }
+.tt43-hero .tr43-title::before { background: linear-gradient(180deg, rgba(5, 14, 36, 0) 0%, rgba(5, 14, 36, .32) 100%); }

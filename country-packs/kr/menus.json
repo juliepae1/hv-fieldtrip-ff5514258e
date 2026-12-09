@@ -1,0 +1,185 @@
+{
+  "project_version": "2.1.0-mvp",
+  "data_origin": "NEWLY_AUTHORED_FROM_MASTER_V2",
+  "country_code": "kr",
+  "persistent_sos_bar": {
+    "always_accessible": true,
+    "target_menu_id": "MENU_06",
+    "route": "/kr/help-sos",
+    "quick_numbers": [
+      "112",
+      "119",
+      "1330"
+    ]
+  },
+  "menus": [
+    {
+      "menu_id": "MENU_01",
+      "order": 1,
+      "route": "/kr/first-24-hours",
+      "title_key": "menu.first_24_hours.title",
+      "subtitle_key": "menu.first_24_hours.subtitle",
+      "offline_status": {
+        "offline_required": true,
+        "offline_implemented": false,
+        "offline_tested": false
+      },
+      "linked_module_files": [
+        "before_you_go.json",
+        "first_24_hours.json"
+      ],
+      "service_ids": [
+        "KR_VISA_KETA",
+        "KR_ENTRY_ARRIVAL_CARD",
+        "KR_CONN_AIRPORT_WIFI",
+        "KR_CONN_SIM_ESIM",
+        "KR_AIRPORT_INFO_ICN",
+        "KR_AIRPORT_INFO_REGIONAL",
+        "KR_TRANSIT_TMONEY"
+      ],
+      "show_card_ids": [
+        "SC_01",
+        "SC_02",
+        "SC_03",
+        "SC_04",
+        "SC_05",
+        "SC_11",
+        "SC_14"
+      ]
+    },
+    {
+      "menu_id": "MENU_02",
+      "order": 2,
+      "route": "/kr/explore-maps",
+      "title_key": "menu.explore_maps.title",
+      "subtitle_key": "menu.explore_maps.subtitle",
+      "offline_status": {
+        "offline_required": false,
+        "offline_implemented": false,
+        "offline_tested": false
+      },
+      "gps_consent_required": true,
+      "external_gps_handoff_notice_required": true,
+      "service_ids": [
+        "KR_MAP_NAVER",
+        "KR_MAP_KAKAO"
+      ],
+      "show_card_ids": []
+    },
+    {
+      "menu_id": "MENU_03",
+      "order": 3,
+      "route": "/kr/show-go",
+      "title_key": "menu.show_go.title",
+      "subtitle_key": "menu.show_go.subtitle",
+      "offline_status": {
+        "offline_required": true,
+        "offline_implemented": false,
+        "offline_tested": false
+      },
+      "linked_module_files": [
+        "show_cards.json"
+      ],
+      "service_ids": [],
+      "show_card_ids": [
+        "SC_01",
+        "SC_02",
+        "SC_03",
+        "SC_04",
+        "SC_05",
+        "SC_06",
+        "SC_07",
+        "SC_08",
+        "SC_09",
+        "SC_10",
+        "SC_11",
+        "SC_12",
+        "SC_13",
+        "SC_14",
+        "SC_15"
+      ]
+    },
+    {
+      "menu_id": "MENU_04",
+      "order": 4,
+      "route": "/kr/transport",
+      "title_key": "menu.transport.title",
+      "subtitle_key": "menu.transport.subtitle",
+      "offline_status": {
+        "offline_required": false,
+        "offline_implemented": false,
+        "offline_tested": false
+      },
+      "service_ids": [
+        "KR_RAIL_AREX",
+        "KR_TRAIN_KORAIL",
+        "KR_TRAIN_SRT",
+        "KR_BUS_AIRPORT_LIMO",
+        "KR_BUS_KOBUS",
+        "KR_TRANSIT_TMONEY"
+      ],
+      "show_card_ids": [
+        "SC_02",
+        "SC_03",
+        "SC_04",
+        "SC_14"
+      ]
+    },
+    {
+      "menu_id": "MENU_05",
+      "order": 5,
+      "route": "/kr/daily-life",
+      "title_key": "menu.daily_life.title",
+      "subtitle_key": "menu.daily_life.subtitle",
+      "offline_status": {
+        "offline_required": false,
+        "offline_implemented": false,
+        "offline_tested": false
+      },
+      "service_ids": [
+        "KR_LIFE_PAPAGO",
+        "KR_MED_EGEN",
+        "KR_TRANSIT_TMONEY"
+      ],
+      "show_card_ids": [
+        "SC_06",
+        "SC_07",
+        "SC_08",
+        "SC_09",
+        "SC_13",
+        "SC_14"
+      ]
+    },
+    {
+      "menu_id": "MENU_06",
+      "order": 6,
+      "route": "/kr/help-sos",
+      "title_key": "menu.help_sos.title",
+      "subtitle_key": "menu.help_sos.subtitle",
+      "offline_status": {
+        "offline_required": true,
+        "offline_implemented": false,
+        "offline_tested": false
+      },
+      "free_forever_no_ads_no_paywall": true,
+      "linked_module_files": [
+        "safety.json"
+      ],
+      "service_ids": [
+        "KR_SOS_112",
+        "KR_SOS_119",
+        "KR_HELP_1330",
+        "KR_HELP_EMBASSY_DIR",
+        "KR_MED_EGEN"
+      ],
+      "show_card_ids": [
+        "SC_08",
+        "SC_09",
+        "SC_10",
+        "SC_11",
+        "SC_12",
+        "SC_15"
+      ]
+    }
+  ]
+}
