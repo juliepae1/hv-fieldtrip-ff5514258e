@@ -1555,3 +1555,13 @@ body.bg-navy .detail .mag-card { height: 100%; }
 .tt43-hero::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(13, 27, 56, .35) 0%, rgba(13, 27, 56, 0) 45%, rgba(13, 27, 56, .35) 100%); }
 .tt43-hero .tr43-title { text-shadow: 0 1px 3px rgba(5, 14, 36, .9), 0 2px 16px rgba(5, 14, 36, .6); }
 .tt43-hero .tr43-title::before { background: linear-gradient(180deg, rgba(5, 14, 36, 0) 0%, rgba(5, 14, 36, .32) 100%); }
+
+/* HELLO VOYAGER logo lockup (BOSS chose option C, 2026-12-09). The old .logo-svg width rules still set the footprint; everything inside scales with it (cqw). */
+.logo-lockup { container-type: inline-size; display: flex; align-items: center; gap: .4cqw; line-height: 1; }
+.logo-lockup .logo-mark { flex: none; width: 37cqw; height: auto; display: block; filter: drop-shadow(0 1px 3px rgba(5, 14, 36, .55)); }
+.logo-lockup .logo-word { font: 800 8.6cqw/1.08 var(--body, 'Pretendard', system-ui, sans-serif); letter-spacing: .13em; text-shadow: 0 1px 3px rgba(5, 14, 36, .6); white-space: nowrap; }
+
+/* BOSS 2026-12-09: logo is the mark only (no HELLO VOYAGER text). The name stays in aria-label and the page title. */
+.logo-lockup .logo-word { display: none; }
+.logo-lockup { gap: 0; }
+.logo-lockup .logo-mark { width: min(62cqw, 96px); }

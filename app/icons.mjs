@@ -70,3 +70,6 @@ export const swooshSvg = `<svg class="swoosh" viewBox="0 0 220 18" aria-hidden="
   <defs><linearGradient id="hv-swoosh" x1="0" x2="1"><stop offset="0" stop-color="#E0263A"/><stop offset=".55" stop-color="#C2264F"/><stop offset="1" stop-color="#1D3FB8"/></linearGradient></defs>
   <path d="M2 15C60 3 150 0 218 5 150 4 78 9 6 18z" fill="url(#hv-swoosh)"/>
 </svg>`;
+
+// New HELLO VOYAGER lockup (BOSS chose option C, 2026-12-09): globe + plane mark and the name on one line. The old logoSvg stays for rollback.
+export const logoLockup = `<span class="logo-svg logo-lockup" role="img" aria-label="HELLO VOYAGER"><img class="logo-mark" src="./assets/brand/logo-mark.png" alt="" width="460" height="250" decoding="async"><span class="logo-word" aria-hidden="true">HELLO<br>VOYAGER</span></span>`;

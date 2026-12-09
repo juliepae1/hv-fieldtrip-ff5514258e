@@ -2,7 +2,7 @@
 import { createBrowserJsonReader } from '../adapters/browser-json-reader.mjs';
 import { loadCountryData } from '../core/country-pack.mjs';
 import { MAIN_MENUS, BOTTOM_MENUS, ALL_MENUS, PENDING_SERVICES, findMenu } from './menu-map.mjs';
-import { icon, logoSvg, swooshSvg } from './icons.mjs';
+import { icon, logoLockup, swooshSvg } from './icons.mjs';
 import { MAP_VIEWBOX, MAP_SOUTH, MAP_NORTH, MAP_CITIES } from './korea-map.mjs';
 import { TIPS_PATH, normalizeTips, searchTips, STATUS } from './tips.mjs';
 import { mapLinks, MAP_QUICK, QUICK_PLACES } from './maps.mjs';
@@ -94,7 +94,7 @@ function header({ home = false } = {}) {
     );
   }
   return el('header', { class: 'hv-header' },
-    el('a', { class: 'logo-link', href: '#/', html: logoSvg }),
+    el('a', { class: 'logo-link', href: '#/', html: logoLockup }),
     actions,
   );
 }
