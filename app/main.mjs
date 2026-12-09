@@ -1731,12 +1731,13 @@ function renderRegion(id, group = null) {
    Navy header with the bed mark and English "Stay", a line in the chosen language, filter chips (All / Hanok / Hotels /
    Resorts) and four equal photo cards (editorial stay_types). Each card: icon, name, areas (linked to existing content
    where the app has it), one line, and one View map button. WHERE TO STAY IN SEOUL with its named hotels stays below. */
-const STAY_FILTERS = [['all', 'grid', 'stayAll'], ['hanok', 'hanok', 'stayHanok'], ['hotel', 'building', 'stayHotel'], ['resort', 'palm', 'stayResort']];
-function stayArea(a) {
+const STAY_FILTERS = [['all', 'grid', 'stayAll'], ['hotel', 'building', 'stayHotel'], ['hanok', 'hanok', 'stayHanok'], ['resort', 'palm', 'stayResort'], ['boutique', 'star', 'stayBoutique']];
+function stayArea(a, c) {
   const name = pick(a, lang);
   if (a.href?.startsWith('#/')) return el('a', { href: a.href }, name);
   if (a.href === '#stay-areas') return el('button', { type: 'button', onclick: () => document.getElementById('stay-areas')?.scrollIntoView({ behavior: 'smooth', block: 'start' }) }, name);
-  return el('span', {}, name);
+  // every neighbourhood tag is tappable: tags without an in-app page open a map search for that area
+  return el('button', { type: 'button', onclick: () => mapSheet({ ...c, maps: [{ label: a, query: `${a.ko} 숙소` }] }) }, name);
 }
 function stayTypeCard(c) {
   const photo = card43Photo(c.id, photos);
@@ -1750,7 +1751,7 @@ function stayTypeCard(c) {
       el('span', { class: 'stay43-icon', 'aria-hidden': 'true' }, svg(c.icon)),
       el('div', { class: 'stay43-text' },
         el('h2', {}, pick(c.name, lang)),
-        el('p', { class: 'stay43-areas' }, ...c.areas.flatMap((a, i) => [i ? el('span', { class: 'stay43-dot', 'aria-hidden': 'true' }, ' · ') : null, stayArea(a)]).filter(Boolean)),
+        el('p', { class: 'stay43-areas' }, ...c.areas.flatMap((a, i) => [i ? el('span', { class: 'stay43-dot', 'aria-hidden': 'true' }, ' · ') : null, stayArea(a, c)]).filter(Boolean)),
         el('p', { class: 'c43-line' }, pick(c.line, lang)))),
     el('div', { class: 'c43-actions' },
       el('button', { class: 'c43-map', type: 'button', onclick: () => mapSheet(c) }, svg('mappin'), el('span', {}, t().mapView), svg('chevron', 'chev-right'))));

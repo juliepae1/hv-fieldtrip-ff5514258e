@@ -9075,7 +9075,7 @@
       },
       {
         "id": "STAY_BOUTIQUE",
-        "type": "hotel",
+        "type": "boutique",
         "icon": "suitcase",
         "name": {
           "ko": "부티크 & 감성 숙소",
