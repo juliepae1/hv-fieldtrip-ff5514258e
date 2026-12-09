@@ -1069,8 +1069,9 @@ function dailyStore(f) {
 }
 function dailyHero() {
   const hero = heroPhoto('daily', photos); const d = editorial.daily_design;
+  const ai = photos?.beta_ai?.DAILY_HERO; // ROMI final handover 2026.12.09: internal BETA, no on-screen credit
   return el('header', { class: 'city43-hero tr43-hero daily43-hero' },
-    hero ? el('img', { class: 'city43-hero-img', src: hero.src, alt: '', decoding: 'async', width: '1280', height: '960' }) : null,
+    hero || ai?.file ? el('img', { class: 'city43-hero-img', src: ai?.file ?? hero.src, alt: '', decoding: 'async', width: '1280', height: '960' }) : null,
     el('div', { class: 'city43-top' },
       el('a', { class: 'city43-back', href: '#/home', 'aria-label': t().back }, svg('back')),
       header({ home: true })),
@@ -1088,7 +1089,7 @@ function dailyDesign() {
     node?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
   const shots = d.featured.map((f) => [pick((editorial?.shopping_cards?.items ?? []).find((x) => x.id === f.store_ref)?.place ?? {}, 'en'), card43Photo(f.photo_ref, photos)]).filter(([, p]) => p);
-  const hero = heroPhoto('daily', photos);
+  const hero = photos?.beta_ai?.DAILY_HERO ? null : heroPhoto('daily', photos);
   return el('section', { class: 'tr43-panel daily43-panel' },
     el('h2', { lang: 'en' }, 'K-Shopping & K-Beauty'),
     el('p', { class: 'tr43-sub' }, t().shopNote),
@@ -1391,8 +1392,9 @@ const creditLink = (c) => [el('a', { href: c.sourceUrl, target: '_blank', rel: '
   c.licenseUrl ? el('a', { href: c.licenseUrl, target: '_blank', rel: 'noopener noreferrer license' }, c.license) : c.license];
 function destHero() {
   const hero = heroPhoto('destinations', photos); const d = editorial.destinations;
+  const ai = photos?.beta_ai?.DESTINATIONS_HERO; // ROMI final handover 2026.12.09: internal BETA, no on-screen credit
   return el('header', { class: 'city43-hero dest-hero' },
-    hero ? el('img', { class: 'city43-hero-img', src: hero.src, alt: '', decoding: 'async', width: '1280', height: '960' }) : null,
+    hero || ai?.file ? el('img', { class: 'city43-hero-img', src: ai?.file ?? hero.src, alt: '', decoding: 'async', width: '1280', height: '960' }) : null,
     el('div', { class: 'city43-top' },
       el('a', { class: 'city43-back', href: '#/home', 'aria-label': t().back }, svg('back')),
       header({ home: true })),
@@ -1404,7 +1406,7 @@ function destHero() {
       el('span', { class: 'dest-arc', 'aria-hidden': 'true' })));
 }
 function destCredits() {
-  const hero = heroPhoto('destinations', photos);
+  const hero = photos?.beta_ai?.DESTINATIONS_HERO ? null : heroPhoto('destinations', photos);
   const shots = (editorial?.destinations?.items ?? []).map((d) => [headline(d.name), card43Photo(d.id, photos)]).filter(([, p]) => p);
   const all = [...(hero ? [['DESTINATIONS', hero]] : []), ...shots];
   return el('details', { class: 'dest-credits' }, el('summary', { lang: 'en' }, 'PHOTO CREDITS'),
