@@ -1407,7 +1407,7 @@ function destCredits() {
   const hero = heroPhoto('destinations', photos);
   const shots = (editorial?.destinations?.items ?? []).map((d) => [headline(d.name), card43Photo(d.id, photos)]).filter(([, p]) => p);
   const all = [...(hero ? [['DESTINATIONS', hero]] : []), ...shots];
-  return el('section', { class: 'dest-credits', 'aria-label': 'PHOTO CREDITS' }, el('h2', { lang: 'en' }, 'PHOTO CREDITS'),
+  return el('details', { class: 'dest-credits' }, el('summary', { lang: 'en' }, 'PHOTO CREDITS'),
     el('p', { class: 'photo-credit city43-credits' },
       ...all.flatMap(([label, p], i) => [i ? ' / ' : null, el('span', {}, `${label} `, ...creditLink(p.credit))]).filter(Boolean)));
 }
