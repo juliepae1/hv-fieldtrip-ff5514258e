@@ -5384,7 +5384,7 @@
             },
             "note": {
               "ko": "좁은 계단과 경사가 많아요. 주민이 사는 곳이니 조용히 걸어 주세요.",
-              "en": "There are many narrow stairs and slopes. People live here, so please walk quietly."
+              "en": "Expect narrow stairs and steep slopes. This is a residential neighborhood, so please keep noise to a minimum."
             }
           },
           {
@@ -5404,7 +5404,7 @@
             },
             "note": {
               "ko": "계단이 많은 길이에요. 편한 신발을 신으세요.",
-              "en": "The way has many stairs. Wear comfortable shoes."
+              "en": "Expect many stairs. Wear comfortable shoes."
             }
           },
           {
@@ -8657,6 +8657,10 @@
       },
       {
         "id": "EXT_ULLEUNG",
+        "photos": [
+          { "id": "EXT_ULLEUNG", "label": { "ko": "울릉도", "en": "Ulleungdo" } },
+          { "id": "EXT_DOKDO", "label": { "ko": "독도", "en": "Dokdo" } }
+        ],
         "title": {
           "ko": "울릉도 · 독도 확장",
           "en": "Ulleungdo & Dokdo Extension"

@@ -2893,6 +2893,28 @@
       "source_file": "Jagalchi-style fish market 1448x1086 (ROMI final handover 2026-12-09; original PNG in BOSS_PHOTOS/FINAL_HANDOVER_20261209)",
       "decision": "ROMI final handover 2026-12-09: replaces the Jagalchi photo (merchant faces); licensed photo kept in items.BUSAN_05. AI market scene, not the real Jagalchi."
     },
+    "EXT_ULLEUNG": {
+      "file": "assets/photos/beta-ai/ulleung-ai.webp",
+      "kind": "AI_GENERATED",
+      "made_by": "ROMI",
+      "use": "INTERNAL_BETA_ONLY",
+      "replace_before_release": true,
+      "adaptation": "Centre crop to 4:3 (1255x941 of 1672x941), resized to 1200x900, WebP q92 (CLO, 2026-12-10).",
+      "source_file": "붉은 등대와 푸른 해안 풍경-2.png 1672x941 (Downloads 2026-12-10; original in BOSS_PHOTOS/ULLEUNG_DOKDO_20261210/ulleung_red_lighthouse_ai.png)",
+      "decision": "ROMI 2026-12-10: Ulleungdo representative image in THE GREAT KOREA LOOP island extension. Not a photo of a specific port or sight.",
+      "on_screen": "No AI wording and no per-image note on screen (ROMI final decision 2026-12-10)."
+    },
+    "EXT_DOKDO": {
+      "file": "assets/photos/beta-ai/dokdo-ai.webp",
+      "kind": "AI_GENERATED",
+      "made_by": "ROMI",
+      "use": "INTERNAL_BETA_ONLY",
+      "replace_before_release": true,
+      "adaptation": "Centre crop to 4:3 (1255x941 of 1672x941), resized to 1200x900, WebP q92 (CLO, 2026-12-10).",
+      "source_file": "절벽과 등대가 어우러진 푸른 해안 풍경-1.png 1672x941 (Downloads 2026-12-10; original in BOSS_PHOTOS/ULLEUNG_DOKDO_20261210/dokdo_cliff_lighthouse_ai.png)",
+      "decision": "ROMI 2026-12-10: Dokdo representative image in THE GREAT KOREA LOOP island extension. Not a photo of the real islets.",
+      "on_screen": "No AI wording and no per-image note on screen (ROMI final decision 2026-12-10)."
+    },
     "BUSAN_08@explore": {
       "file": "assets/photos/beta-ai/busan-jeonpo-ai.webp",
       "kind": "AI_GENERATED",

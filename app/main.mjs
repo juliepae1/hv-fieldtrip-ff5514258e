@@ -1274,6 +1274,16 @@ function loopHero(loop) {
     el('a', { class: 'loop-jeju', href: LOOP_JEJU.href }, svg('pin'), el('span', {}, el('b', { lang: 'en' }, 'Jeju'), ' · ', t().loopJeju), svg('chevron', 'chev-right')));
 }
 
+// Island extension pictures (ROMI 2026.12.10): one representative image each for Ulleungdo and Dokdo, no per-image note on
+// screen (ROMI final decision). Source record stays in photos.json beta_ai.
+function loopExtPhotos(x) {
+  const shots = (x.photos ?? []).map((p) => [p, photos?.beta_ai?.[p.id]]).filter(([, a]) => a?.file);
+  if (!shots.length) return [];
+  return [el('div', { class: 'loop-ext-photos' }, ...shots.map(([p, a]) => el('figure', {},
+      el('img', { class: 'c43-photo', src: a.file, alt: '', loading: 'lazy', decoding: 'async', width: '1200', height: '900' }),
+      el('figcaption', { lang: 'en' }, pick(p.label, 'en')))))];
+}
+
 function renderLoop() {
   const title = el('h1', {});
   const intro = el('p', { class: 'mag-note screen-intro' });
@@ -1292,7 +1302,9 @@ function renderLoop() {
       el('ul', { class: 'region-food-list' }, loop.options.map((o) => el('li', {}, el('b', {}, pick(o.title, lang)), el('span', {}, pick(o.line, lang))))),
       loop.optionsNote ? el('p', { class: 'note' }, pick(loop.optionsNote, lang)) : null) : null;
     const extensions = loop.extensions.map((x) => el('section', { class: 'panel region-transport loop-extension' },
-      el('h2', {}, pick(x.title, lang)), el('p', {}, pick(x.line, lang)),
+      el('h2', {}, pick(x.title, lang)),
+      ...loopExtPhotos(x),
+      el('p', {}, pick(x.line, lang)),
       x.region ? el('a', { class: 'screen-cross', href: `#/region/${x.region}` }, t().loopOpenRegion, ' →') : null));
     body.replaceChildren(...segments, ...(options ? [options] : []), ...extensions, ...loop.guides.map((g) => linesPanel(g.title, g.lines)));
     if (loop.note) body.append(el('p', { class: 'mag-note' }, pick(loop.note, lang)));

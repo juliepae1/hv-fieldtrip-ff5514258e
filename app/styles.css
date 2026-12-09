@@ -1113,6 +1113,9 @@ body.bg-navy { background: radial-gradient(120% 60% at 50% 100%, #075B80 0%, rgb
   color: #fff; border: 1px dashed rgba(212, 178, 106, .7); font-size: 14px; }
 .loop-jeju .icon { width: 18px; height: 18px; color: #E6CB8A; }
 .loop-jeju .chev-right { transform: rotate(-90deg); width: 16px; height: 16px; }
+.loop-ext-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0 4px; }
+.loop-ext-photos figure { margin: 0; }
+.loop-ext-photos figcaption { margin-top: 6px; font-size: 13px; font-weight: 700; text-align: center; }
 .loop-map-credit { text-align: center; margin: 10px 16px 0; font-size: 11px; color: rgba(255, 255, 255, .6); }
 .loop43 .screen-groups { margin-top: 18px; }
 @media (min-width: 600px) { .loop43 .screen-groups, .loop43 > .mag-note { max-width: 880px; margin-inline: auto; } .lm-name { font-size: 13px; } .lm-sub { font-size: 10px; } }
