@@ -73,7 +73,7 @@ export function mapLinks(placeOrQuery, country = 'kr') {
 
 // Quick searches per screen (labels in each language; the query stays Korean for Korean maps).
 export const MAP_QUICK = {
-  maps: ['attraction', 'restaurant', 'cafe', 'subway', 'pharmacy', 'hospital'],
+  maps: ['incheonAirport', 'seoulStation', 'myeongdong', 'hongdae', 'busanStation', 'attraction', 'restaurant', 'cafe', 'subway', 'pharmacy', 'hospital'],
   explore: ['attraction', 'museum', 'observatory'],
   stay: ['hotel', 'guesthouse', 'convenience'],
   food_cafe: ['restaurant', 'cafe', 'vegan'],
@@ -82,6 +82,11 @@ export const MAP_QUICK = {
   help_sos: ['pharmacy', 'emergencyRoom', 'police'],
 };
 export const QUICK_PLACES = {
+  incheonAirport: { query: '인천공항', label: { en: 'Incheon Airport', ko: '인천공항' } },
+  seoulStation: { query: '서울역', label: { en: 'Seoul Station', ko: '서울역' } },
+  myeongdong: { query: '명동', label: { en: 'Myeongdong', ko: '명동' } },
+  hongdae: { query: '홍대입구역', label: { en: 'Hongik Univ. Station', ko: '홍대입구역' } },
+  busanStation: { query: '부산역', label: { en: 'Busan Station', ko: '부산역' } },
   attraction: { query: '관광지', label: { en: 'Attractions', ko: '관광지' } },
   museum: { query: '박물관', label: { en: 'Museums', ko: '박물관' } },
   observatory: { query: '전망대', label: { en: 'Viewpoints', ko: '전망대' } },

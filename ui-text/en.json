@@ -16,7 +16,7 @@
     "alerts": "No alerts right now.",
     "saved": "You haven't saved anything yet.",
     "mapsTitle": "Find it on a map",
-    "mapsNote": "Type a place or address, or tap a quick search. A free map opens in a new tab.",
+    "mapsNote": "Type a place or address, or tap a quick search. A free map opens in a new tab. In Korea, Naver Map and KakaoMap are the most accurate for walking and transit directions.",
     "mapsSearchPh": "Place or address (e.g. 명동, Seoul Station)",
     "mapsSearch": "Search the map",
     "mapsQuick": "Quick search",
@@ -260,6 +260,11 @@
     }
   },
   "quickPlaces": {
+    "incheonAirport": "Incheon Airport",
+    "seoulStation": "Seoul Station",
+    "myeongdong": "Myeongdong",
+    "hongdae": "Hongik Univ. Station",
+    "busanStation": "Busan Station",
     "attraction": "Attractions",
     "museum": "Museums",
     "observatory": "Viewpoints",
