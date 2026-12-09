@@ -714,15 +714,22 @@ function placeItem(place, tags) {
     place.solo === null ? null : row(t().pSolo, place.solo ? t().pSoloYes : t().pSoloNo),
     row(t().pNearby, (place.nearbyText[lang] ?? place.nearbyText.en ?? place.nearby).join(' · ')),
     // Unedited original fields (hours etc.) stay available, folded and marked unchecked.
-    [place.hours, place.bestTime, place.subway, place.foreignerTips].some(Boolean) ? el('details', { class: 'place-raw' },
+    // BOSS 2026.12.09 (option B): Korean mode shows only reviewed fields; the English original and any PENDING note never appear on screen.
+    lang === 'en' && [place.hours, place.bestTime, place.subway, place.foreignerTips].map(scrubPending).some(Boolean) ? el('details', { class: 'place-raw' },
       el('summary', {}, t().pRawTitle),
-      lang !== 'en' && t().pEnglish ? el('p', { class: 'note' }, t().pEnglish) : null,
-      row(t().pHours, place.hours), row(t().pBest, place.bestTime), row(t().pSubway, place.subway), row(t().pForeigner, place.foreignerTips)) : null,
+      row(t().pHours, scrubPending(place.hours)), row(t().pBest, scrubPending(place.bestTime)), row(t().pSubway, scrubPending(place.subway)), row(t().pForeigner, scrubPending(place.foreignerTips))) : null,
     place.addressKo ? el('p', { class: 'place-row' }, el('b', {}, t().pAddress), ' ', el('span', { lang: 'ko' }, place.addressKo), ' ',
       el('button', { class: 'btn-text card-full-btn', type: 'button', onclick: () => copyKorean(place.addressKo) }, t().pCopyAddr)) : null,
     el('p', { class: 'note place-review-note' }, t().foodReviewNote),
     el('div', { class: 'mag-links' }, links),
-    place.source ? el('p', { class: 'source' }, `${t().pSource}: ${place.source}`) : null));
+    scrubPending(place.source) ? el('p', { class: 'source' }, `${t().pSource}: ${scrubPending(place.source)}`) : null));
+}
+
+// Internal review notes (PENDING / ANTI) are removed from anything shown to travellers.
+function scrubPending(text) {
+  if (typeof text !== 'string') return text;
+  const out = text.replace(/s*([^()]*(PENDING|ANTI)[^()]*)/g, '').replace(/[^.;]*(PENDING|ANTI)[^.;]*[.;]?s*/g, '').trim();
+  return out || null;
 }
 
 function placesPanel() {

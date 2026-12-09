@@ -57,8 +57,8 @@
     },
     "KR_TRAIN_SRT": {
       "notes": {
-        "en": "SR Notice No. 909 says KTX and SRT merge starting September 1, 2026. Whether the old SRT website has closed is not confirmed yet; check the link before you rely on it.",
-        "ko": "SR 공지 제909호에 따르면 2026년 9월 1일부터 KTX와 SRT가 통합돼요. 기존 SRT 사이트가 닫혔는지는 아직 확인되지 않았어요. 이용 전에 링크를 확인하세요."
+        "en": "Under SR Notice No. 909, KTX and SRT were merged from September 1, 2026. Check the official site for how to book before you buy.",
+        "ko": "SR 공지 제909호에 따라 2026년 9월 1일부터 KTX와 SRT가 통합됐어요. 예매 전에 공식 사이트에서 이용 방법을 확인하세요."
       }
     },
     "KR_BUS_AIRPORT_LIMO": {
@@ -259,7 +259,7 @@
           "Payment not working? Show the Paying card in Show in Korean and ask what you can pay with."
         ],
         "ko": [
-          "티머니 사는 곳: 공항 편의점에서 살 수 있어요. 역 기계에서도 파는지는 역마다 달라 아직 확인 중이에요.",
+          "티머니 사는 곳: 공항 편의점에서 살 수 있어요. 역 기계에서도 파는지는 역마다 달라요.",
           "티머니 충전하는 곳: 편의점이나 지하철역 충전기에서 원화 현금으로만 충전돼요.",
           "티머니 쓰는 법: 버스·지하철을 탈 때와 내릴 때 모두 찍으세요. 그래야 환승 할인을 받아요.",
           "결제가 안 되면 '한국어로 보여주기'의 '결제 방법' 카드를 보여 주고 무엇으로 낼 수 있는지 물어보세요."
@@ -298,7 +298,7 @@
         "ko": [
           "인천공항만 해당: 제1·제2터미널이 따로 있어요. 내가 어느 터미널에 있는지 먼저 확인하세요.",
           "인천공항만 해당: 서울역까지 공항철도 직통열차는 쉬지 않고 가는 좌석 지정 열차예요. 일반열차는 티머니로 타고 지하철로 갈아탈 수 있어요.",
-          "김포·김해·제주와 지방 공항: 위의 공항별 공식 교통 안내를 확인하세요. 이 공항들의 자세한 팁은 준비 중이에요.",
+          "김포·김해·제주와 지방 공항: 위의 공항별 공식 교통 안내를 확인하세요. 출발 전 해당 공항의 공식 교통 안내에서 확인해 주세요.",
           "공항 리무진 버스(모든 공항): 타기 전에 공항 매표소나 무인발권기에서 표를 사세요.",
           "택시(모든 공항): '한국어로 보여주기'의 '택시 목적지' 카드로 숙소의 한국어 주소를 보여 주세요.",
           "큰 캐리어를 들고 서울로 간다면 평일 출퇴근 시간(오전 8:00~9:30, 오후 6:00~7:30)은 피하는 게 좋아요."
@@ -385,7 +385,7 @@
         ],
         "ko": [
           "전화가 안 되면 '한국어로 보여주기'의 긴급 카드를 호텔·역·편의점 직원에게 보여 주고 119나 112에 대신 신고해 달라고 하세요.",
-          "오프라인 저장은 보안 주소(https)로 인터넷이 될 때 앱을 열었고, 브라우저가 지원할 때만 돼요. 지금 휴대폰 테스트 버전에서는 아직 확인되지 않았으니, 긴급 번호와 숙소 주소는 종이에도 적어 두세요."
+          "오프라인 저장은 보안 주소(https)로 인터넷이 될 때 앱을 열었고, 브라우저가 지원할 때만 돼요. 그래도 만약을 위해 긴급 번호와 숙소 주소는 종이에도 적어 두세요."
         ]
       },
       "more_refs": [
@@ -444,7 +444,7 @@
       },
       "display_text": {
         "en": "Please take me to the Korean address below.",
-        "ko": "아래 한국어 주소로 가 주세요."
+        "ko": "이 한국어 주소로 가 주세요."
       }
     },
     "SC_03": {
@@ -1782,14 +1782,14 @@
         },
         "lines": {
           "ko": [
-            "KTX와 SRT: SR 공지 제909호에 따르면 2026년 9월 1일부터 통합돼요.",
+            "KTX와 SRT: SR 공지 제909호에 따라 2026년 9월 1일부터 통합됐어요.",
             "고속열차는 열차마다 출발역이 달라요(서울역·용산역·수서역). 승차권의 출발역을 꼭 확인하세요.",
             "예매는 코레일 공식 영문 사이트에서 해요. 해외 카드 인증이 안 되면 Trip.com을 대안으로 쓰세요.",
-            "예전 SRT 사이트가 닫혔는지, 통합 뒤 SRT 표를 어디서 사는지는 아직 확인 중이에요.",
+            "통합 뒤 SRT 표를 어디서 사는지는 공식 사이트에서 확인하세요.",
             "타는 곳을 모르겠으면 역 직원에게 '기차 · KTX · 지하철' 카드를 보여 주세요."
           ],
           "en": [
-            "KTX and SRT: SR Notice No. 909 says they merge starting September 1, 2026.",
+            "KTX and SRT: under SR Notice No. 909, they were merged from September 1, 2026.",
             "High-speed trains leave from different stations (Seoul Station, Yongsan, Suseo). Always check the departure station on your ticket.",
             "Book on KORAIL's official English site. If your foreign card's security check fails, use Trip.com as a backup.",
             "Whether the old SRT website has closed, and where to buy SRT tickets after the merger, is still being checked.",

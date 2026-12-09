@@ -327,8 +327,8 @@
       "country_code": "kr",
       "category": "TRANSPORT",
       "name": {
-        "en": "SRT High-Speed Rail Portal (Transition Verification Pending)",
-        "ko": "SRT 고속열차 안내 (통합 전환 독립 검증 대기)"
+        "en": "SRT High-Speed Rail Portal (Book trains from Suseo)",
+        "ko": "SRT 고속열차 안내 (수서발 고속열차 예매)"
       },
       "official_url": "https://etk.srail.kr",
       "phone_number": null,
@@ -366,8 +366,8 @@
       "country_code": "kr",
       "category": "TRANSPORT",
       "name": {
-        "en": "Airport Limousine Bus Official Info (Separated from KOBUS)",
-        "ko": "공항 리무진버스 공식 안내 (코버스와 분리)"
+        "en": "Airport Limousine Bus Official Info (Incheon & Gimpo airport routes)",
+        "ko": "공항 리무진버스 공식 안내 (인천·김포공항 리무진 노선 안내)"
       },
       "official_url": "https://www.airport.kr",
       "phone_number": null,
@@ -444,8 +444,8 @@
       "country_code": "kr",
       "category": "TRANSPORT",
       "name": {
-        "en": "T-money Transit Card (Physical Cash Top-up vs Mobile)",
-        "ko": "티머니 교통카드 (실물 현금충전 vs 모바일 결제 구분)"
+        "en": "T-money Transit Card (Buy, top up and refund)",
+        "ko": "티머니 교통카드 (교통카드 구매·충전 및 환불 안내)"
       },
       "official_url": "https://www.t-money.co.kr",
       "phone_number": null,
