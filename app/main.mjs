@@ -976,7 +976,7 @@ function festivalDesign() {
       el('span', { class: 'fes43-season-t' }, el('b', {}, lang === 'en' ? null : `${x.ko} `, el('span', { lang: 'en' }, x.title)), el('small', {}, spots(x.group))),
       svg('chevron', 'chev-right')))),
     el('h2', { class: 'tt43-h' }, el('span', { lang: 'en' }, 'Event Categories'), lang === 'en' ? null : el('small', {}, ` | ${t().fesCategories}`)),
-    el('div', { class: 'fes43-cats' }, ...d.categories.map((x) => {
+    el('div', { class: 'fes43-cats' }, ...d.categories.filter((x) => x.href).map((x) => { // only active categories; no "coming soon" badges (재미 2026-12-09)
       const inner = [svg(x.icon), lang === 'en' ? null : el('b', {}, x.ko), el('span', { lang: 'en' }, x.title), x.href ? null : el('small', { class: 'fes43-soon' }, t().fesSoon)];
       return x.href ? el('a', { class: 'fes43-cat', href: x.href }, ...inner) : el('div', { class: 'fes43-cat is-soon', 'aria-disabled': 'true' }, ...inner);
     })),
