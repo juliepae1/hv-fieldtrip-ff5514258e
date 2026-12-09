@@ -1580,3 +1580,6 @@ details.dest-credits > summary::after { content: '▾'; margin-left: 8px; letter
 details.dest-credits[open] > summary::after { content: '▴'; }
 /* Home credit: dark translucent badge so the line reads on any photo */
 .home-credit { display: block; width: fit-content; max-width: calc(100% - 36px); margin: 10px auto 0; padding: 5px 12px; border-radius: 999px; background: rgba(13, 27, 56, .62); color: #fff; }
+
+/* Official-link names: break between words, never inside a Korean word (재미 2026-12-09) */
+.service b { word-break: keep-all; overflow-wrap: break-word; }

@@ -4869,17 +4869,17 @@
         }
       },
       {
-        "id": "SEOUL_EYE_03",
+        "id": "SCREEN_SEOUL_04",
         "group": "PICK_THEME_01",
         "place": {
-          "ko": "더현대 서울",
-          "en": "The Hyundai Seoul"
+          "ko": "익선동 한옥거리",
+          "en": "Ikseon-dong Hanok Street"
         },
         "line": {
-          "ko": "실내 정원과 식품관, 한국 패션·뷰티로 지금의 서울을 느낄 수 있어요.",
-          "en": "An indoor garden, food halls, and Korean fashion and beauty show today's Seoul."
+          "ko": "좁은 골목의 한옥 사이로 카페와 가게를 천천히 걸으며 오래된 서울의 분위기를 느낄 수 있어요.",
+          "en": "Stroll narrow hanok alleys lined with cafés and small shops for a taste of old Seoul."
         },
-        "map_query": "더현대 서울",
+        "map_query": "익선동 한옥거리",
         "official": {
           "verified": false
         }
