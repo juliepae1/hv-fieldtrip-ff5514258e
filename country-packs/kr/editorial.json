@@ -194,12 +194,12 @@
         "en": [
           "Connect to the official airport Wi-Fi, or set up a SIM or eSIM at a roaming counter in arrivals.",
           "Check whether your eSIM is data-only. If it is, you can't make regular calls to 112, 119 or 1330.",
-          "Strongly recommended (optional): keep a backup phone that can make calls. Keep it charged, locked, and apart from your main phone."
+          "For the backup phone, see Before You Go in Travel Tips."
         ],
         "ko": [
           "공항 공식 Wi-Fi에 연결하거나, 도착층 로밍 카운터에서 유심·eSIM을 개통하세요.",
           "eSIM이 데이터 전용인지 확인하세요. 데이터 전용이면 112·119·1330에 일반 전화를 걸 수 없어요.",
-          "적극 권장 (선택): 전화가 되는 예비 휴대폰을 충전하고 잠근 뒤, 주 휴대폰과 따로 보관하세요."
+          "예비 휴대폰은 여행 팁의 출발 전 준비 안내를 확인하세요."
         ]
       },
       "lead": {
@@ -421,8 +421,8 @@
         "ko": "예비 휴대폰과 종이 비상 메모"
       },
       "rule_summary": {
-        "en": "Strongly recommended (you don't need it to use the app): bring a charged backup phone, your stay's Korean address on paper, and the emergency numbers 112, 119 and 1330.",
-        "ko": "적극 권장 (앱을 쓰는 데 꼭 필요하지는 않아요): 충전된 예비 휴대폰, 숙소의 한국어 주소를 적은 종이, 긴급 번호(112·119·1330)를 챙기세요."
+        "en": "Strongly recommended (you don't need it to use the app): carry a charged, locked backup phone apart from your main phone. Keep your stay's Korean address and the emergency numbers (112, 119, 1330) on paper too, and store passport copies and 2FA recovery codes separately. A data-only eSIM may not make regular calls, so check that your plan supports voice. If you can't make a call, ask hotel staff, convenience store or station staff, or people nearby for help.",
+        "ko": "적극 권장 (앱을 쓰는 데 꼭 필요하지는 않아요): 충전해서 잠근 예비 휴대폰을 주 휴대폰과 따로 가지고 다니세요. 숙소의 한국어 주소와 긴급 번호(112·119·1330)는 종이에도 적어 두고, 여권 사본과 2단계 인증 복구 코드도 따로 보관하세요. eSIM이 데이터 전용이면 일반 전화가 안 될 수 있으니 통화 가능 여부를 확인하세요. 전화를 걸 수 없을 때는 숙소 직원, 편의점·역 직원, 주변 사람에게 도움을 요청하세요."
       }
     }
   },
@@ -5042,17 +5042,35 @@
         }
       },
       {
-        "id": "SEOUL_EYE_03",
+        "id": "SEOUL_NAMSANGOL_01",
+        "own": true,
         "group": "PICK_THEME_05",
         "place": {
-          "ko": "더현대 서울",
-          "en": "The Hyundai Seoul"
+          "ko": "남산골한옥마을",
+          "en": "Namsangol Hanok Village"
         },
         "line": {
-          "ko": "실내 정원과 식품관이 한 건물에 있어 날씨와 상관없이 가족과 함께 둘러보기 좋아요.",
-          "en": "With an indoor garden and food halls under one roof, it is easy to enjoy with family in any weather."
+          "ko": "전통 한옥과 정자, 산책길이 있어 가족과 천천히 걸으며 한국의 옛 모습을 살펴보기 좋아요.",
+          "en": "Traditional hanok houses, pavilions and walking paths make it easy for a family to stroll and see old Korea."
         },
-        "map_query": "더현대 서울",
+        "map_query": "남산골한옥마을",
+        "official": {
+          "verified": false
+        }
+      },
+      {
+        "id": "SEOUL_NATIONAL_MUSEUM_01",
+        "own": true,
+        "group": "PICK_THEME_05",
+        "place": {
+          "ko": "국립중앙박물관",
+          "en": "National Museum of Korea"
+        },
+        "line": {
+          "ko": "한국의 역사와 문화를 한곳에서 볼 수 있고, 실내라서 날씨와 상관없이 가족과 둘러보기 좋아요.",
+          "en": "See Korean history and culture in one place; it is indoors, so it suits families in any weather."
+        },
+        "map_query": "국립중앙박물관",
         "official": {
           "verified": false
         }
@@ -9968,24 +9986,7 @@
       "ko": "봄·여름·가을·겨울, 계절마다 가 볼 서울 명소를 모았어요.",
       "en": "Seoul's seasonal highlights for spring, summer, autumn and winter."
     },
-    "highlights": [
-      {
-        "season_ref": "SEASON_KR_01",
-        "photo_ref": "FES_SEOKCHON",
-        "title": {
-          "en": "Seokchon Lake Cherry Blossoms",
-          "ko": "석촌호수 벚꽃"
-        }
-      },
-      {
-        "season_ref": "SEASON_KR_02",
-        "photo_ref": "FES_EUNGBONGSAN",
-        "title": {
-          "en": "Eungbongsan Forsythia",
-          "ko": "응봉산 개나리"
-        }
-      }
-    ],
+    "highlights": [],
     "seasons": [
       {
         "group": "SPRING",
@@ -10048,6 +10049,10 @@
         "ko": "마켓·팝업",
         "href": "#/menu/daily_life"
       }
-    ]
+    ],
+    "season_photos": {
+      "SEASON_KR_01": "FES_SEOKCHON",
+      "SEASON_KR_02": "FES_EUNGBONGSAN"
+    }
   }
 }

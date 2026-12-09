@@ -349,12 +349,14 @@ function menuCard(menu) {
 }
 
 // bilingual (ROMI GYEONGJU design 2026.12.09): local name on top, English below; SOS stays one word.
-function bottomNav(fixed = false, { bilingual = false } = {}) {
+// ROMI 2026.12.09: one bottom menu on every page (Korean + English labels, full-width bar). The English label of the events tab is shortened so it never wraps to a third line.
+const NAV_EN_SHORT = { events_festivals: 'Festivals' };
+function bottomNav(fixed = false, { bilingual = true } = {}) {
   const local = (menu) => (bilingual && !menu.sos ? localName(menu) : null);
   return el('nav', { class: `bottom-nav${fixed ? ' is-fixed' : ''}${bilingual ? ' nav-bilingual' : ''}`, 'aria-label': t().quickMenu },
     BOTTOM_MENUS.map((menu) => el('a', { class: `nav-item${menu.sos ? ' nav-sos' : ''}`, href: `#/menu/${menu.id}` }, svg(menu.icon),
       local(menu) && local(menu) !== label(menu) ? el('span', { class: 'nav-local' }, local(menu)) : null,
-      el('span', bilingual ? { lang: 'en' } : {}, label(menu)))),
+      el('span', bilingual ? { lang: 'en' } : {}, bilingual && NAV_EN_SHORT[menu.id] && lang !== 'en' ? NAV_EN_SHORT[menu.id] : label(menu)))),
   );
 }
 
@@ -467,7 +469,8 @@ function tipsPanel(menuLabel = null, { searchHost = null } = {}) {
   const section = panel(t().tipsTitle, el('p', { class: 'note' }, '…'));
   if (!menuLabel) section.id = 'tips-list';
   loadTips().then((allTips) => {
-    const tips = (menuLabel ? allTips.filter((tip) => tip.category === menuLabel) : allTips).map(tipInLang);
+    // ROMI 2026.12.09: the backup-phone advice lives once, in the pre-departure card (BYG_03); the tip VT_KR_048 and the backup panel no longer repeat it.
+    const tips = (menuLabel ? allTips.filter((tip) => tip.category === menuLabel) : allTips).filter((tip) => tip.id !== 'VT_KR_048').map(tipInLang);
     if (menuLabel && !tips.length) { section.remove(); return; }
     if (!tips.length) { section.replaceChildren(el('h2', {}, t().tipsTitle), el('p', { class: 'plan-timing' }, t().tipsPending)); return; }
     const fill = () => {
@@ -908,7 +911,7 @@ function screenGroupOld(g, menu) {
 function renderScreen(menu, badge, cfg = CARD_SCREENS.screen) {
   const body = el('div', { class: 'screen-groups' });
   loadScreen(cfg).then((groups) => body.replaceChildren(...groups.map((g) => screenGroup(g, menu))));
-  if (cfg === CARD_SCREENS.seasons && editorial?.festival_design?.highlights?.length) { // FESTIVALS & EVENTS design (2026.12.09)
+  if (cfg === CARD_SCREENS.seasons && editorial?.festival_design) { // FESTIVALS & EVENTS design (2026.12.09)
     body.id = 'season-list';
     main.replaceChildren(el('section', { class: 'detail city43 tr43 fes43' }, festivalHero(), festivalDesign(),
       el('section', { class: 'panel fes43-list' }, el('h2', {}, t().fesBySeason), el('p', { class: 'note' }, t()[cfg.intro]), body, el('p', { class: 'note' }, t()[cfg.note])),
@@ -966,9 +969,10 @@ function festivalDesign() {
   const hero = heroPhoto('festivals', photos);
   const shots = d.highlights.map((h) => [h.title.en, card43Photo(h.photo_ref, photos)]).filter(([, p]) => p);
   return el('section', { class: 'tr43-panel fes43-panel' },
-    el('div', { class: 'tt43-head' }, el('div', {}, el('h2', { lang: 'en' }, 'Season Highlights'), el('p', { class: 'tr43-sub' }, t().fesHighSub)),
-      el('button', { class: 'tt43-all', type: 'button', onclick: () => go(document.getElementById('season-list')) }, t().fesSeeAll, svg('chevron', 'chev-right'))),
-    el('div', { class: 'fes43-highs' }, ...d.highlights.map(high).filter(Boolean)),
+    // Season Highlights only when there are highlights; the spring spots now live once, in the By Season list (ROMI 2026.12.09)
+    d.highlights.length ? el('div', { class: 'tt43-head' }, el('div', {}, el('h2', { lang: 'en' }, 'Season Highlights'), el('p', { class: 'tr43-sub' }, t().fesHighSub)),
+      el('button', { class: 'tt43-all', type: 'button', onclick: () => go(document.getElementById('season-list')) }, t().fesSeeAll, svg('chevron', 'chev-right'))) : null,
+    d.highlights.length ? el('div', { class: 'fes43-highs' }, ...d.highlights.map(high).filter(Boolean)) : null,
     el('h2', { class: 'tt43-h' }, el('span', { lang: 'en' }, 'By Season'), lang === 'en' ? null : el('small', {}, ` | ${t().fesBySeason}`)),
     el('div', { class: 'fes43-seasons' }, ...d.seasons.map((x) => el('button', { class: `fes43-season fes43-${x.group.toLowerCase()}`, type: 'button',
       onclick: () => go(document.querySelector(`#season-list [data-group="${x.group}"]`)) },
@@ -1034,7 +1038,8 @@ function shoppingPanel(menu) {
   const body = el('div', { class: 'screen-groups' });
   const section = panel(t().shopTitle, el('p', { class: 'note' }, t().shopNote), body,
     tax ? el('div', { class: 'screen-note shop-tax' }, el('b', {}, t().shopTaxTitle), ' ', pick(tax.body, lang)) : null);
-  loadScreen(cfg).then((groups) => { if (!groups.length) section.remove(); else body.replaceChildren(...groups.map((g) => screenGroup(g, menu))); });
+  const featured = new Set((editorial?.daily_design?.featured ?? []).map((f) => f.store_ref).filter(Boolean)); // already shown above with photo: one card per store
+  loadScreen(cfg).then((groups) => { if (!groups.length) section.remove(); else body.replaceChildren(...groups.map((g) => screenGroup({ ...g, cards: g.cards.filter((c) => !featured.has(c.id)) }, menu)).filter((s, i) => groups[i].cards.some((c) => !featured.has(c.id)))); });
   section.id = 'shop-list';
   return section;
 }
@@ -1053,6 +1058,11 @@ function dailyStore(f) {
   const ai = !photo ? photos?.beta_ai?.[f.photo_ref] : null;
   const name = f.name ?? c.place;
   const items = c.items?.[lang] ?? c.items?.en ?? [];
+  const officialSlot = el('div', { class: 'mag-links daily43-official', hidden: true });
+  if (!DAILY_OFFICIAL[f.official_ref] && f.store_ref) loadScreen(CARD_SCREENS.shopping).then((groups) => { // the verified link of the list card moves here (ROMI 2026.12.09: one card per store)
+    const hit = groups.flatMap((g) => g.cards).find((x) => x.id === f.store_ref);
+    if (typeof hit?.official === 'string') { officialSlot.append(el('a', { class: 'mag-link', href: hit.official, target: '_blank', rel: 'noopener noreferrer' }, t().screenOfficial, svg('external'))); officialSlot.hidden = false; }
+  }).catch(() => {});
   return el('article', { class: 'daily43-store' },
     photo ? el('img', { class: 'daily43-photo', src: photo.src, alt: '', loading: 'lazy', decoding: 'async', width: '800', height: '600' })
       : ai?.file ? el('figure', { class: 'daily43-ai' },
@@ -1063,6 +1073,7 @@ function dailyStore(f) {
       el('h3', {}, el('span', { lang: 'en' }, pick(name, 'en')), lang === 'en' ? null : el('small', {}, pick(name, lang))),
       el('p', { class: 'daily43-line' }, pick(c.line, lang)),
       items.length ? el('div', { class: 'daily43-items' }, el('b', {}, t().dailyItems), el('ul', {}, ...items.map((x) => el('li', {}, x)))) : null,
+      officialSlot,
       DAILY_OFFICIAL[f.official_ref] ? el('div', { class: 'mag-links daily43-official' }, el('a', { class: 'mag-link', href: DAILY_OFFICIAL[f.official_ref], target: '_blank', rel: 'noopener noreferrer' }, t().screenOfficial, svg('external'))) : null,
       el('button', { class: 'c43-map daily43-map', type: 'button', onclick: () => mapSheet({ id: c.id, name: c.place, maps: [{ query: c.map_query ?? pick(c.place, 'ko') }] }) },
         svg('mappin'), el('span', {}, t().mapView), svg('chevron', 'chev-right'))));
@@ -1558,17 +1569,20 @@ function translationHero() {
       el('p', { class: 'tr43-kicker', lang: 'en' }, 'TRAVEL IN KOREA'),
       el('p', { class: 'tr43-line' }, pick(d.tagline, lang))));
 }
+let tl43Guide = null; // the situation guide, shown once inside the translation design panel
 function translationDesign() {
   const d = editorial.translation_design;
+  const guideList = tl43Guide?.querySelector('ul.list'); tl43Guide = null;
   const tools = d.tools.items.map((x) => { const sv = x.service_ref ? byId(data.services?.services ?? [], 'service_id', x.service_ref) : null;
     const url = sv?.official_url ?? TRANSLATE_PROVIDERS[x.provider]; return url ? el('a', { class: 'tl43-tool', href: url, target: '_blank', rel: 'noopener noreferrer' }, el('b', {}, x.name), svg('external')) : null; }).filter(Boolean);
   const hero = photos?.beta_ai?.TRANSLATION_HERO ? null : heroPhoto('translation', photos);
   return el('section', { class: 'tr43-panel tl43-panel' },
     el('h2', { lang: 'en' }, d.help.title),
     el('p', { class: 'tr43-sub' }, pick(d.help.line, lang)),
-    el('div', { class: 'tl43-situations' }, ...d.situations.map((x) => el('button', { type: 'button', class: 'tl43-sit', onclick: () => openSituation(x.guide, '#speak-guide') },
-      el('span', { class: 'tr43-ic tl43-ic', 'aria-hidden': 'true' }, svg(x.icon)),
-      el('span', { class: 'tl43-sit-text' }, el('b', { lang: 'en' }, x.title), el('small', {}, pick(x.line, lang))), svg('chevron', 'chev-right')))),
+    guideList ? el('div', { id: 'speak-guide', class: 'tl43-guide' }, guideList)
+      : el('div', { class: 'tl43-situations' }, ...d.situations.map((x) => el('button', { type: 'button', class: 'tl43-sit', onclick: () => openSituation(x.guide, '#speak-guide') },
+        el('span', { class: 'tr43-ic tl43-ic', 'aria-hidden': 'true' }, svg(x.icon)),
+        el('span', { class: 'tl43-sit-text' }, el('b', { lang: 'en' }, x.title), el('small', {}, pick(x.line, lang))), svg('chevron', 'chev-right')))),
     el('h2', { lang: 'en', class: 'tl43-h2' }, d.quick.title),
     el('p', { class: 'tr43-sub' }, pick(d.quick.line, lang)),
     el('div', { class: 'tl43-cats' }, ...d.categories.map((c) => el('button', { type: 'button', class: 'tl43-cat', onclick: () => phraseSheet(c) },
@@ -1649,16 +1663,17 @@ function renderCity(id) {
 /* Region detail pages use the approved GYEONGJU template (ROMI QC 2026.12.09): Midnight Navy, 4:3 photo cards
    (c43-card), one "View map" button that opens the map choice sheet (every map link kept there). Notes, prices,
    items, official links and photo credits stay on the card. */
+const seasonPhoto = (id) => { const ref = editorial?.festival_design?.season_photos?.[id]; return ref ? card43Photo(ref, photos) : null; };
 function regionCard(card, menu) {
   const place = pick(card.place, lang);
   const title = card.title ? card.title : card.place;
-  const aiMenu = photos?.beta_ai?.[`${card.id}@${menu?.id}`]; // set on purpose for this menu: wins over the card's own photo (ROMI Christmas images, 2026-12-09)
-  const c = card.photo && !aiMenu ? card.photoCredit : null;
-  // ROMI AI image (internal record only, no notice). "ID@menu" first: one place card can show a different ROMI image per menu (ROMI 30 list, 2026.12.09).
+  const aiMenu = photos?.beta_ai?.[`${card.id}@${menu?.id}`]; // per-menu image wins
+  const spPhoto = aiMenu ? null : seasonPhoto(card.id);
+  const c = spPhoto ? spPhoto.credit : card.photo && !aiMenu ? card.photoCredit : null;
   const ai = aiMenu ?? (!card.photo ? photos?.beta_ai?.[card.id] : null);
   return el('article', { class: 'c43-card region43-card' },
     el('figure', { class: 'c43-figure' },
-      card.photo && !aiMenu ? el('img', { class: 'c43-photo', src: card.photo, alt: place, loading: 'lazy', decoding: 'async', width: '800', height: '600' })
+      spPhoto || (card.photo && !aiMenu) ? el('img', { class: 'c43-photo', src: spPhoto?.src ?? card.photo, alt: place, loading: 'lazy', decoding: 'async', width: '800', height: '600' })
       : ai?.file ? el('img', { class: 'c43-photo', src: ai.file, alt: place, loading: 'lazy', decoding: 'async', width: '800', height: '600' })
         : el('div', { class: 'c43-photo screen-ph', role: 'img', 'aria-label': `${place} · ${t().screenPhotoSoon}` }, svg(menu.icon)),
       c ? el('figcaption', { class: 'photo-credit' },
@@ -1832,12 +1847,12 @@ function renderDetail(id) {
     if (modules.includes('shopping')) sections.push(shoppingPanel(menu)); // K-SHOPPING & K-BEAUTY first (MISSION 05)
     const dest43 = menu.id === 'explore' && editorial?.destinations?.items?.length; // ROMI DESTINATIONS design 2026.12.09: one grid holds every region
     if (modules.includes('regions')) sections.push(...(dest43 ? [destGrid(), journeysPanel()] : [journeysPanel(), regionsPanel()])); // DISCOVER KOREA regions (MISSION 08)
-    { const g = menuGuidePanel(menu.id); if (g) sections.push(g); } // Daily Life, Stay, Speak & Translate situations first
+    { const g = menuGuidePanel(menu.id); if (g && menu.id === 'speak_translate' && editorial?.translation_design) tl43Guide = g; else if (g) sections.push(g); } // Daily Life, Stay situations first; Speak & Translate shows them inside the one "When You Can't Communicate" block (ROMI 2026.12.09)
     if (menu.id !== 'maps' && MAP_QUICK[menu.id]) sections.push(mapPanel(menu)); // place screens: open a place in a map
     if (modules.includes('tips')) sections.push(tipsPanel(null, { searchHost: ttSearch }));
     if (modules.includes('first24Hours')) sections.push(stepsPanel());
     if (modules.includes('beforeYouGo')) sections.push(beforePanel());
-    if (modules.includes('safetyGuideline')) sections.push(backupPanel());
+    // (backupPanel removed from Travel Tips, ROMI 2026.12.09: merged into the pre-departure card BYG_03)
     if (!modules.includes('tips')) sections.push(tipsPanel(menu.label.en)); // VOYAGER Tips for this menu (GEMINI menu_target)
     const services = servicesFor(menu);
     if (services.length) sections.push(panel(t().services, el('ul', { class: 'list' }, services.map(serviceItem))));

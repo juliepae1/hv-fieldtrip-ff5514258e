@@ -1583,3 +1583,10 @@ details.dest-credits[open] > summary::after { content: '▴'; }
 
 /* Official-link names: break between words, never inside a Korean word (재미 2026-12-09) */
 .service b { word-break: keep-all; overflow-wrap: break-word; }
+
+/* TRANSLATION: the situation guide sits inside the single "When You Can't Communicate" block */
+.tl43-guide { margin-top: 12px; }
+.tl43-guide .list { margin: 0; }
+
+/* Unified bottom menu (ROMI 2026-12-09): English labels a touch smaller so "Recommended" never touches the bar edge */
+@media (max-width: 480px) { .nav-bilingual .nav-item span[lang="en"] { font-size: 10.5px; letter-spacing: -.02em; } }
