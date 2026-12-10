@@ -8556,15 +8556,15 @@
           "ko": [
             "울릉도는 동해안 여객선터미널에서 배를 타고 가요.",
             "독도는 울릉도에서 출발하는 배로만 갈 수 있어요.",
-            "배를 탈 때 여권 실물을 꼭 챙기세요. 사진이나 복사본으로는 탈 수 없어요.",
-            "바다 날씨로 배가 자주 멈춰요. 귀국 비행기 전에 하루 이틀 여유를 두세요.",
+            "배를 타기 전에 필요한 신분증과 서류를 공식 예매 사이트에서 확인하세요.",
+            "바다 날씨에 따라 배가 뜨지 않을 수 있어요. 귀국 비행기 전에 하루 이틀 여유를 두세요.",
             "출발 항구와 운항 시간, 요금은 독도 카드의 공식 예매 사이트에서 확인하세요."
           ],
           "en": [
             "Ulleungdo is reached by ferry from East Coast passenger terminals.",
             "Dokdo is reached only by boat from Ulleungdo.",
-            "Bring your physical passport to board. Photos or copies are not accepted.",
-            "Sea weather often stops ferries. Keep one or two spare days before your flight home.",
+            "Check which ID and documents you need on the official booking site before you board.",
+            "Ferries may be cancelled in rough sea weather. Keep one or two spare days before your flight home.",
             "Check ports, sailing times and fares on the official booking site in the Dokdo card."
           ]
         }
@@ -8596,8 +8596,8 @@
               "en": "Seonginbong Peak · Nari Basin"
             },
             "line": {
-              "ko": "울릉도에서 가장 높은 봉우리와, 옛 화산 분화구 안에 생긴 평평한 들판이에요. 나리분지에서 원시림 숲길을 따라 성인봉으로 오를 수 있어요.",
-              "en": "The island's highest peak and a flat plain inside the old volcanic crater. Forest trails climb from Nari Basin up to Seonginbong."
+              "ko": "울릉도에서 가장 높은 봉우리와, 화산 지형 속 평평한 분지예요. 나리분지에서 원시림 숲길을 따라 성인봉으로 오를 수 있어요.",
+              "en": "The island's highest peak and a flat basin in volcanic terrain. Forest trails climb from Nari Basin up to Seonginbong."
             },
             "maps": [
               {
@@ -8754,8 +8754,8 @@
               }
             ],
             "note": {
-              "ko": "낙석과 파도로 통제되는 날이 많아요. 걷기 전에 열린 구간을 확인하세요.",
-              "en": "Rockfalls and waves often close sections. Check which parts are open before you go."
+              "ko": "낙석이나 파도 위험으로 통제될 수 있어요. 걷기 전에 열린 구간을 확인하세요.",
+              "en": "Sections may close because of rockfalls or high waves. Check which parts are open before you go."
             }
           },
           {
@@ -8844,7 +8844,7 @@
               "en": "Dokdo · Dongdo Pier"
             },
             "line": {
-              "ko": "대한민국 가장 동쪽의 섬으로, 동도와 서도 두 섬과 바위들로 이루어져 있어요. 여행객은 배가 동도 선착장에 닿았을 때만 내려서 짧게 둘러볼 수 있어요.",
+              "ko": "대한민국 가장 동쪽에 있는 섬들로, 동도와 서도 두 섬과 여러 바위로 이루어져 있어요. 여행객은 배가 동도 선착장에 닿았을 때만 내려서 짧게 둘러볼 수 있어요.",
               "en": "Korea's easternmost islands: the two islets of Dongdo and Seodo and many rocks. Visitors may step off only at the Dongdo pier, and only when the boat can dock."
             },
             "maps": [
