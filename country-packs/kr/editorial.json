@@ -8574,6 +8574,8 @@
         "groups": [
           {
             "id": "ULLEUNG",
+            "hide_empty_photo": true,
+            "photo": { "id": "EXT_ULLEUNG", "label": { "ko": "울릉도", "en": "Ulleungdo" } },
             "title": {
               "ko": "울릉도",
               "en": "Ulleungdo"
@@ -8581,6 +8583,8 @@
           },
           {
             "id": "DOKDO",
+            "hide_empty_photo": true,
+            "photo": { "id": "EXT_DOKDO", "label": { "ko": "독도", "en": "Dokdo" } },
             "title": {
               "ko": "독도 · 울릉도에서 배로",
               "en": "Dokdo · By Boat from Ulleungdo"
@@ -9084,8 +9088,8 @@
           "en": "Ulleungdo & Dokdo Extension"
         },
         "line": {
-          "ko": "동해의 섬으로 따로 떠나는 확장 여행이에요. 바다 날씨로 배가 자주 끊기니 여유 일정을 두세요.",
-          "en": "A separate add-on to the East Sea islands. Sea weather often cancels ferries, so keep spare days."
+          "ko": "동해의 섬으로 따로 떠나는 확장 여행이에요. 바다 날씨에 따라 배가 뜨지 않을 수 있으니 여유 일정을 두세요.",
+          "en": "A separate add-on to the East Sea islands. Ferries may be cancelled in rough sea weather, so keep spare days."
         }
       }
     ],

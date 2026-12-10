@@ -1710,11 +1710,26 @@ function regionCard(card, menu) {
       card.officials?.length ? el('div', { class: 'mag-links screen-links' }, card.officials.map((o) => el('a', { class: 'mag-link', href: o.url, target: '_blank', rel: 'noopener noreferrer' },
         o.label ? `${t().screenOfficial} · ${pick(o.label, lang)}` : t().screenOfficial, svg('external')))) : null));
 }
+// One island-wide picture above a group (JULIE field check 2026-12-10: Ulleungdo & Dokdo screen had no picture).
+// Same two images as the LOOP island panel; shown for the island, never on a single place card.
+function groupIslandPhoto(g) {
+  const a = g.photo?.id ? photos?.beta_ai?.[g.photo.id] : null;
+  if (!a?.file) return [];
+  return [el('figure', { class: 'region-island-photo' },
+    el('img', { class: 'c43-photo', src: a.file, alt: pick(g.photo.label, 'en'), loading: 'lazy', decoding: 'async', width: '1200', height: '900' }),
+    el('figcaption', { lang: 'en' }, pick(g.photo.label, 'en')))];
+}
+// No grey photo box on a card without a real photo, for groups that ask for it (ROMI 2026-12-10, Ulleungdo & Dokdo).
+function withoutEmptyPhoto(card, hide) {
+  if (hide) card.querySelector('.screen-ph')?.closest('.c43-figure')?.remove();
+  return card;
+}
 function regionGroup(g, menu) {
   return el('section', { class: 'screen-group', 'data-group': g.id ?? '' },
     el('h2', { class: 'screen-group-title' }, pick(g.title, lang)),
     g.intro ? el('p', { class: 'screen-group-intro' }, pick(g.intro, lang)) : null,
-    el('div', { class: 'city43-grid' }, g.cards.map((card) => regionCard(card, menu))),
+    ...groupIslandPhoto(g),
+    el('div', { class: 'city43-grid' }, g.cards.map((card) => withoutEmptyPhoto(regionCard(card, menu), g.hide_empty_photo === true))),
     g.cross && findMenu(g.cross.menu) ? el('a', { class: 'screen-cross', href: `#/menu/${g.cross.menu}` }, pick(g.cross.text, lang), ' →') : null);
 }
 function renderRegion(id, group = null) {

@@ -1115,6 +1115,9 @@ body.bg-navy { background: radial-gradient(120% 60% at 50% 100%, #075B80 0%, rgb
 .loop-jeju .chev-right { transform: rotate(-90deg); width: 16px; height: 16px; }
 .loop-ext-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0 4px; }
 .loop-ext-photos figure { margin: 0; }
+.region-island-photo { margin: 6px 16px 14px; }
+.region-island-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; }
+.region-island-photo figcaption { margin-top: 6px; font-size: 13px; font-weight: 700; text-align: center; }
 .loop-ext-photos figcaption { margin-top: 6px; font-size: 13px; font-weight: 700; text-align: center; }
 .loop-map-credit { text-align: center; margin: 10px 16px 0; font-size: 11px; color: rgba(255, 255, 255, .6); }
 .loop43 .screen-groups { margin-top: 18px; }
