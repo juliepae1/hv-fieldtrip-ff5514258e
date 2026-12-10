@@ -17,6 +17,7 @@
  "./app/tips.mjs",
  "./app/trip-plan.mjs",
  "./assets/brand/logo-mark.png",
+ "./assets/brand/share-qr.svg",
  "./assets/icons/apple-touch-icon.png",
  "./assets/icons/icon-192.png",
  "./assets/icons/icon-512.png",

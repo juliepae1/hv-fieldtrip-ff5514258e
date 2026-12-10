@@ -1601,3 +1601,15 @@ details.dest-credits[open] > summary::after { content: '▴'; }
 
 /* Unified bottom menu (ROMI 2026-12-09): English labels a touch smaller so "Recommended" never touches the bar edge */
 @media (max-width: 480px) { .nav-bilingual .nav-item span[lang="en"] { font-size: 10.5px; letter-spacing: -.02em; } }
+
+/* Share sheet (JULIE 2026-12-10): reuses the map sheet look; QR on white for easy scanning. */
+.share-option { min-height: 64px; text-align: left; width: 100%; border: 0; font: inherit; color: inherit; cursor: pointer; }
+.share-option span { display: grid; gap: 2px; }
+.share-option b { font-size: 17px; font-weight: 800; }
+.share-option small { font-size: 13px; font-weight: 600; color: #4A5784; overflow-wrap: anywhere; }
+.share-qr { display: grid; justify-items: center; gap: 8px; padding: 6px 0 2px; text-align: center; }
+.share-qr img { width: min(240px, 66vw); height: auto; padding: 10px; background: #fff; border-radius: 16px; border: 2px solid #D4B26A; }
+.share-qr-url { margin: 4px 0 0; font-size: 18px; font-weight: 800; color: var(--navy); }
+.share-qr-hint { margin: 0; font-size: 14px; color: #3B4763; }
+.share-btn { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; touch-action: manipulation; }
+.share-sheet .map-sheet-links { margin-top: 12px; }

@@ -83,7 +83,7 @@ function toast(message) {
   toast.timer = setTimeout(() => toastEl.classList.remove('show'), 2800);
 }
 
-function header({ home = false } = {}) {
+function header({ home = false, share = false } = {}) {
   const actions = el('div', { class: 'header-actions' },
     langPill(),
   );
@@ -93,10 +93,63 @@ function header({ home = false } = {}) {
       el('button', { class: 'round-btn', type: 'button', 'aria-label': t().heart, onclick: showSaved }, svg('heart')),
     );
   }
+  if (share) actions.append(shareButton());
   return el('header', { class: 'hv-header' },
     el('a', { class: 'logo-link', href: '#/', html: logoLockup }),
     actions,
   );
+}
+
+/* ---------- Share (JULIE 2026-12-10): one tap to pass the app on ----------
+   Share App = the phone's own share menu (KakaoTalk, WhatsApp, ...); QR Code = a static QR of the short address, shipped as a file so it works offline;
+   Copy Link = the short address. Nothing is sent anywhere by the app itself. */
+const SHARE_URL = 'https://go.blueoceank.com';
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch { /* older browsers below */ }
+  try {
+    const ta = el('textarea', { readonly: 'true', style: 'position:fixed;opacity:0;left:-9999px' }); ta.value = text;
+    document.body.append(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return ok;
+  } catch { return false; }
+}
+async function copyShareLink() {
+  toast((await copyText(SHARE_URL) ? t().shareCopied : t().shareCopyFail).replace('{url}', SHARE_URL));
+}
+// One tap = the phone's own share window (Android and iPhone, also inside the installed app, which has no address bar).
+// Where there is no share window (some desktop browsers) or it fails, the QR + Copy Link panel opens instead.
+// Press and hold the icon to show the QR to someone in front of you.
+async function shareNow() {
+  if (navigator.share) {
+    try { await navigator.share({ title: 'ONE CLICK KOREA', text: t().shareText, url: SHARE_URL }); return; }
+    catch (e) { if (e?.name === 'AbortError') return; /* closed by the user */ }
+  }
+  qrSheet();
+}
+function qrSheet() {
+  const close = () => { dlg.close(); dlg.remove(); };
+  const dlg = el('dialog', { class: 'map-sheet share-sheet', 'aria-label': t().shareTitle },
+    el('div', { class: 'map-sheet-head' },
+      el('div', {}, el('b', { lang: 'en' }, 'ONE CLICK KOREA'), el('span', { lang: 'en' }, t().shareSlogan)),
+      el('button', { class: 'round-btn map-sheet-close', type: 'button', 'aria-label': t().close, onclick: close }, svg('close'))),
+    el('div', { class: 'share-qr' },
+      el('img', { src: './assets/brand/share-qr.svg', alt: `QR · ${SHARE_URL}`, width: 240, height: 240 }),
+      el('p', { class: 'share-qr-url', lang: 'en' }, 'go.blueoceank.com'),
+      el('p', { class: 'share-qr-hint' }, t().shareQrHint)),
+    el('div', { class: 'map-sheet-links' },
+      el('button', { class: 'map-sheet-link share-option', type: 'button', onclick: async () => { await copyShareLink(); close(); } }, svg('copy'),
+        el('span', {}, el('b', {}, t().shareCopy), el('small', {}, SHARE_URL)))));
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) close(); });
+  dlg.addEventListener('close', () => dlg.remove());
+  document.body.append(dlg);
+  dlg.showModal();
+}
+function shareButton() {
+  let timer = null, held = false;
+  const start = () => { held = false; clearTimeout(timer); timer = setTimeout(() => { held = true; qrSheet(); }, 550); };
+  const stop = () => clearTimeout(timer);
+  return el('button', { class: 'round-btn share-btn', type: 'button', 'aria-label': t().share,
+    onpointerdown: start, onpointerup: stop, onpointerleave: stop, onpointercancel: stop,
+    oncontextmenu: (e) => e.preventDefault(),
+    onclick: () => { if (held) { held = false; return; } shareNow(); } }, svg('share'));
 }
 
 function displayTitle(text, cls) {
@@ -109,7 +162,7 @@ function displayTitle(text, cls) {
 // The two journey cards open the real screens: THE GREAT KOREA LOOP (#/loop) and THE HEART OF KOREA (#/region/heart).
 function renderWelcome() {
   const view = el('section', { class: 'welcome welcome-premium' },
-    header(),
+    header({ share: true }),
     el('div', { class: 'hero-copy' },
       el('p', { class: 'hero-brand' }, 'HELLO VOYAGER', el('span', {}, 'GLOBAL')),
       el('p', { class: 'hero-welcome' }, 'WELCOME TO'),
