@@ -11,8 +11,8 @@
     },
     "KR_ENTRY_ARRIVAL_CARD": {
       "notes": {
-        "en": "You need this if you don't have a valid K-ETA or Korean residence card (ARC). It also depends on your nationality and entry status.",
-        "ko": "유효한 K-ETA나 한국 외국인등록증이 없는 외국인 여행자라면 필요해요. 국적과 입국 자격에 따라 달라질 수 있어요."
+        "en": "You need this if you don't have a valid K-ETA or Korean residence card (ARC). It also depends on your nationality and entry status. Submit it within 3 days before you arrive.",
+        "ko": "유효한 K-ETA나 한국 외국인등록증이 없는 외국인 여행자라면 필요해요. 국적과 입국 자격에 따라 달라질 수 있어요. 도착 3일 전부터 작성할 수 있어요."
       }
     },
     "KR_CONN_AIRPORT_WIFI": {
@@ -62,9 +62,13 @@
       }
     },
     "KR_BUS_AIRPORT_LIMO": {
+      "name": {
+        "en": "Airport Limousine Bus Official Info (Incheon Airport)",
+        "ko": "공항 리무진버스 공식 안내 (인천공항)"
+      },
       "notes": {
-        "en": "Depending on the route, buy your ticket at the airport counter or kiosk, or pay with T-money. Airport limousine buses are separate from KOBUS express bus terminals.",
-        "ko": "노선에 따라 공항 매표소·무인발권기에서 표를 사거나 티머니로 타요. 공항 리무진 버스는 고속버스(KOBUS) 터미널과 따로 운영돼요."
+        "en": "Depending on the route, buy your ticket at the airport counter or kiosk, or pay with T-money. Airport limousine buses are separate from KOBUS express bus terminals. For Gimpo and other airports, see Korea Airports Corporation.",
+        "ko": "노선에 따라 공항 매표소·무인발권기에서 표를 사거나 티머니로 타요. 공항 리무진 버스는 고속버스(KOBUS) 터미널과 따로 운영돼요. 김포 등 다른 공항은 한국공항공사 안내를 보세요."
       }
     },
     "KR_BUS_KOBUS": {
@@ -411,8 +415,8 @@
         "ko": "입국신고서 (전자입국신고서 또는 기내 종이 신고서)"
       },
       "rule_summary": {
-        "en": "Foreign visitors without a valid K-ETA or Korean residence card (ARC) need one. It also depends on your nationality and entry status.",
-        "ko": "유효한 K-ETA나 한국 외국인등록증이 없는 외국인 여행자는 작성해야 해요. 국적과 입국 자격에 따라 달라질 수 있어요."
+        "en": "Foreign visitors without a valid K-ETA or Korean residence card (ARC) need one. It also depends on your nationality and entry status. The online card can be submitted within 3 days before you arrive.",
+        "ko": "유효한 K-ETA나 한국 외국인등록증이 없는 외국인 여행자는 작성해야 해요. 국적과 입국 자격에 따라 달라질 수 있어요. 전자입국신고서는 도착 3일 전부터 작성할 수 있어요."
       }
     },
     "BYG_03": {

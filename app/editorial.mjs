@@ -39,6 +39,8 @@ export function applyEditorial(data, tipsRaw, editorial) {
   for (const s of out?.services?.services ?? []) {
     const e = ed.services?.[s.service_id];
     if (!e) continue;
+    // Display name only (GEMINI-002, 2026-12-10): the link and the original file stay as they are.
+    if (e.name && s.name && typeof s.name === 'object') for (const l of Object.keys(e.name)) if (isText(e.name[l])) s.name[l] = e.name[l];
     if (e.notes) {
       if (isText(e.notes.en) && s.access_conditions) s.access_conditions.notes = e.notes.en;
       for (const l of langsOf(e.notes)) extra(l, ['services', s.service_id, 'notes'], e.notes[l]);

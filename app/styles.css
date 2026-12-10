@@ -1107,6 +1107,7 @@ body.bg-navy { background: radial-gradient(120% 60% at 50% 100%, #075B80 0%, rgb
 .loop-route { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 10px auto 0; padding: 0 14px; max-width: 760px; }
 .loop-route a { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 12px 0 6px; border-radius: 999px; color: #fff;
   background: rgba(255, 255, 255, .06); border: 1px solid rgba(212, 178, 106, .45); font-size: 14px; font-weight: 700; }
+.loop-route .loop-route-pin { width: 16px; height: 16px; margin-left: 4px; color: #D4B26A; flex: none; }
 .loop-route b { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: #D4B26A; color: #0D1B38; font-size: 12px; }
 .loop-route small { font-weight: 500; opacity: .8; }
 .loop-jeju { display: flex; align-items: center; gap: 8px; width: fit-content; margin: 12px auto 0; min-height: 44px; padding: 0 16px; border-radius: 999px;
@@ -1116,6 +1117,8 @@ body.bg-navy { background: radial-gradient(120% 60% at 50% 100%, #075B80 0%, rgb
 .loop-ext-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0 4px; }
 .loop-ext-photos figure { margin: 0; }
 .region-island-photo { margin: 6px 16px 14px; }
+/* A place card without a real photo shows no grey photo box (ROMI × GEMINI 2026-12-10: Namsangol, National Museum, Homigot, Boriam). */
+.region43-card > .c43-figure:has(> .screen-ph) { display: none; }
 .region-island-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; }
 .region-island-photo figcaption { margin-top: 6px; font-size: 13px; font-weight: 700; text-align: center; }
 .loop-ext-photos figcaption { margin-top: 6px; font-size: 13px; font-weight: 700; text-align: center; }
@@ -1276,6 +1279,8 @@ body.bg-navy { background: radial-gradient(120% 60% at 50% 100%, #075B80 0%, rgb
 .daily43-ai figcaption { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 10px; padding: 6px 10px; background: rgba(13, 27, 56, .82); color: #fff; font-size: 12.5px; font-weight: 800; letter-spacing: .02em; }
 .daily43-body .daily43-map { flex: none; }
 @media (max-width: 599px) { .daily43-stores { grid-auto-rows: auto; } }
+/* One column on phones: each card keeps its own height, so a card without a photo has no tall empty gap (ROMI × GEMINI 2026-12-10). */
+@media (max-width: 599px) { .city43-grid, .stay43-grid { grid-auto-rows: auto; } }
 
 /* ---------- TRAVEL TIPS (ROMI "한국 여행 팁 가이드 UI", 2026.12.09): clean navy header, search, photo cards, tiles ---------- */
 .tt43-hero { min-height: 0; padding-bottom: 28px; background: linear-gradient(180deg, #0F1D4A 0%, #14256A 100%); }

@@ -1260,8 +1260,9 @@ function loopMapSvg() {
 }
 
 function loopHero(loop) {
-  const chips = el('ol', { class: 'loop-route' }, ...LOOP_STOPS.map((c, i) => el('li', {},
-    el('a', { href: c.href }, el('b', {}, String(i + 1)), el('span', { lang: 'en' }, c.en), lang === 'en' ? null : el('small', {}, c.ko)))));
+  // No numbers on the city chips: only the map's 1–4 areas are numbered (ROMI 2026-12-10). Order and links stay.
+  const chips = el('ol', { class: 'loop-route' }, ...LOOP_STOPS.map((c) => el('li', {},
+    el('a', { href: c.href }, svg('pin', 'loop-route-pin'), el('span', { lang: 'en' }, c.en), lang === 'en' ? null : el('small', {}, c.ko)))));
   return el('header', { class: 'loop-hero' },
     el('div', { class: 'city43-top' },
       el('a', { class: 'city43-back', href: '#/menu/explore', 'aria-label': t().back }, svg('back')),
