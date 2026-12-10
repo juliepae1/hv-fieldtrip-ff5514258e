@@ -31,7 +31,7 @@ export function loadLoop(original, edits, index = new Map()) {
     optionsNote: edits.options_note ?? null,
     extensions: (edits.extensions ?? []).map((e) => {
       const x = exts.find((y) => y.island_id === e.id);
-      return x ? { id: e.id, title: e.title, line: e.line, region: e.region ?? null, photos: Array.isArray(e.photos) ? e.photos : [], places: resolve(x.reused_spot_ids) } : null;
+      return x ? { id: e.id, title: e.title, line: e.line, region: e.region ?? null, open: e.open ?? null, photos: Array.isArray(e.photos) ? e.photos : [], places: resolve(x.reused_spot_ids) } : null;
     }).filter(Boolean),
     guides: Array.isArray(edits.guides) ? edits.guides.filter((g) => g?.title && g?.lines) : [],
     note: edits.note ?? null,

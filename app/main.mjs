@@ -1195,29 +1195,30 @@ const placeLinks = (places) => places.length ? el('ul', { class: 'loop-places' }
    Midnight Navy, real coastline (Natural Earth), thin soft gold loop drawn clockwise through the real city positions:
    Seoul → Gangneung (Gangwon) → Pohang → Busan → Namhae → Mokpo → Gunsan → Seoul. Jeju is its own course (not on the loop).
    Every city opens the travel content the app already has. Map markup is built only from the constants below. */
-const LOOP_STOPS = [
-  { id: 'seoul', en: 'Seoul', ko: '서울', href: '#/home', label: [-14, -14, 'end'] },
+const LOOP_STOPS = [ // starts at Gangneung like the ROMI final map (2026-12-10); same clockwise direction
   { id: 'gangneung', en: 'Gangneung', ko: '강릉', sub: 'Gangwon', subKo: '강원', href: '#/region/gangwon', label: [14, -10, 'start'] },
   { id: 'pohang', en: 'Pohang', ko: '포항', href: '#/region/pohang', label: [14, 4, 'start'] },
   { id: 'busan', en: 'Busan', ko: '부산', href: '#/region/busan', label: [14, 16, 'start'] },
   { id: 'namhae', en: 'Namhae', ko: '남해', href: '#/region/coast_road/NAMHAE', label: [0, 30, 'middle'] },
   { id: 'mokpo', en: 'Mokpo', ko: '목포', href: '#/region/coast_road/MOKPO', label: [-14, 14, 'end'] },
   { id: 'gunsan', en: 'Gunsan', ko: '군산', href: '#/region/coast_road/GUNSAN', label: [-14, 4, 'end'] },
+  { id: 'seoul', en: 'Seoul', ko: '서울', href: '#/home', label: [-14, -14, 'end'] },
 ];
 const LOOP_JEJU = { id: 'jeju', en: 'Jeju', ko: '제주', href: '#/region/jeju', label: [16, 4, 'start'] };
+const LOOP_ULLEUNG = { href: '#/region/ulleung', en: 'Ulleungdo · Dokdo' }; // island course like Jeju (ROMI 2026-12-10), not on the loop
 // ROMI final LOOP design image (BOSS DESIGN CORRECTION 2026.12.09): shown as it is, 1199x1312. Tap areas sit over the pins the
 // image draws (box in % of the image: left, top, width, height) and open the same screens as before. The image has no Pohang or
 // Gunsan pin, so those two (and the full order) stay in the numbered route below; nothing is drawn onto the image.
-const LOOP_ROMI_MAP = { file: 'assets/photos/beta-ai/loop-map-romi.webp', w: 1199, h: 1312 };
+const LOOP_ROMI_MAP = { file: 'assets/photos/beta-ai/loop-map-romi-v101.webp', w: 1199, h: 1312 }; // ROMI final map 2026-12-10 (no blossom, 1 Gangneung → 2 Busan → 3 Mokpo → 4 Incheon·Seoul, Namhae, Jeju, Ulleungdo, Dokdo)
 const LOOP_ROMI_SPOTS = [
-  { stop: 'seoul', box: [27, 26, 14, 9] }, { stop: 'gangneung', box: [66, 27, 19, 9] }, { stop: 'busan', box: [69, 63, 16, 9] },
-  { stop: 'namhae', box: [42, 72, 15, 9] }, { stop: 'mokpo', box: [10, 65, 16, 9] }, { stop: 'jeju', box: [13, 86, 26, 9] },
-  { stop: 'home', box: [2, 1.5, 22, 6] },
+  { stop: 'seoul', box: [6, 19, 33, 13] }, { stop: 'gangneung', box: [59, 19, 32, 12] }, { stop: 'busan', box: [65, 56, 28, 9] },
+  { stop: 'namhae', box: [42, 72, 13, 6] }, { stop: 'mokpo', box: [6, 58, 22, 10] }, { stop: 'jeju', box: [5, 82, 33, 16] },
+  { stop: 'ulleung', box: [77, 36, 21, 17] }, { stop: 'home', box: [2, 1.5, 22, 6] },
 ];
 function loopRomiMap() {
-  const byId = Object.fromEntries([...LOOP_STOPS, LOOP_JEJU].map((c) => [c.id, c]));
+  const byId = Object.fromEntries([...LOOP_STOPS, LOOP_JEJU, { id: 'ulleung', ...LOOP_ULLEUNG, ko: '울릉도 · 독도' }].map((c) => [c.id, c]));
   return el('div', { class: 'loop-romi' },
-    el('img', { src: LOOP_ROMI_MAP.file, alt: 'THE GREAT KOREA LOOP — Seoul, Gangwon, Busan, Namhae, Mokpo, Jeju', width: String(LOOP_ROMI_MAP.w), height: String(LOOP_ROMI_MAP.h), decoding: 'async' }),
+    el('img', { src: LOOP_ROMI_MAP.file, alt: 'THE GREAT KOREA LOOP — Gangneung, Busan, Mokpo, Incheon and Seoul, Namhae, Jeju, Ulleungdo, Dokdo', width: String(LOOP_ROMI_MAP.w), height: String(LOOP_ROMI_MAP.h), decoding: 'async' }),
     ...LOOP_ROMI_SPOTS.map(({ stop, box: [x, y, w, h] }) => {
       const c = byId[stop];
       return el('a', { class: 'loop-romi-spot', href: c ? c.href : '#/home', 'aria-label': c ? `${c.en}${lang === 'en' ? '' : ` ${c.ko}`}` : 'HELLO VOYAGER',
@@ -1251,7 +1252,7 @@ function loopMapSvg() {
     const a = Math.atan2(q[1] - p[1], q[0] - p[0]) * 180 / Math.PI;
     return `<path class="lm-arrow" d="M-3.5 -3 L2 0 L-3.5 3" transform="translate(${mx.toFixed(1)} ${my.toFixed(1)}) rotate(${a.toFixed(0)})"/>`;
   }).join('');
-  return `<svg class="loop-map-svg" viewBox="${MAP_VIEWBOX}" role="img" aria-label="THE GREAT KOREA LOOP: Seoul, Gangneung, Pohang, Busan, Namhae, Mokpo, Gunsan, Seoul. Jeju: separate course.">`
+  return `<svg class="loop-map-svg" viewBox="${MAP_VIEWBOX}" role="img" aria-label="THE GREAT KOREA LOOP: Gangneung, Pohang, Busan, Namhae, Mokpo, Gunsan, Seoul. Jeju: separate course.">`
     + `<path class="lm-north" d="${MAP_NORTH}"/><path class="lm-south" d="${MAP_SOUTH}"/>`
     + `<path class="lm-route" d="${loopPath(pts)}"/>${arrows}`
     + LOOP_STOPS.map((c, i) => marker(c, i + 1)).join('')
@@ -1271,7 +1272,8 @@ function loopHero(loop) {
     loopRomiMap(),
     loop?.line ? el('p', { class: 'loop-line' }, pick(loop.line, lang)) : null,
     chips,
-    el('a', { class: 'loop-jeju', href: LOOP_JEJU.href }, svg('pin'), el('span', {}, el('b', { lang: 'en' }, 'Jeju'), ' · ', t().loopJeju), svg('chevron', 'chev-right')));
+    el('a', { class: 'loop-jeju', href: LOOP_JEJU.href }, svg('pin'), el('span', {}, el('b', { lang: 'en' }, 'Jeju'), ' · ', t().loopJeju), svg('chevron', 'chev-right')),
+    el('a', { class: 'loop-jeju', href: LOOP_ULLEUNG.href }, svg('pin'), el('span', {}, el('b', { lang: 'en' }, LOOP_ULLEUNG.en), ' · ', t().loopJeju), svg('chevron', 'chev-right')));
 }
 
 // Island extension pictures (ROMI 2026.12.10): one representative image each for Ulleungdo and Dokdo, no per-image note on
@@ -1305,7 +1307,7 @@ function renderLoop() {
       el('h2', {}, pick(x.title, lang)),
       ...loopExtPhotos(x),
       el('p', {}, pick(x.line, lang)),
-      x.region ? el('a', { class: 'screen-cross', href: `#/region/${x.region}` }, t().loopOpenRegion, ' →') : null));
+      x.region ? el('a', { class: 'screen-cross', href: `#/region/${x.region}` }, x.open ? pick(x.open, lang) : t().loopOpenRegion, ' →') : null));
     body.replaceChildren(...segments, ...(options ? [options] : []), ...extensions, ...loop.guides.map((g) => linesPanel(g.title, g.lines)));
     if (loop.note) body.append(el('p', { class: 'mag-note' }, pick(loop.note, lang)));
   });

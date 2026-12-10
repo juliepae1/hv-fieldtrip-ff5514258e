@@ -8528,7 +8528,408 @@
         }
       }
     },
-    "_cover_lines": "HELLO VOYAGER GLOBAL rule (BOSS × ROMI 2026.12.08): ENGLISH HEADLINES, LOCAL LANGUAGE STORIES. Explore cards and region/journey titles show the English name; cover_line is the short card story in the chosen language. KO lines for loop, heart, busan, jeju, gangwon, pohang from BOSS × ROMI; others and all EN lines drafted by CLO for ROMI review."
+    "_cover_lines": "HELLO VOYAGER GLOBAL rule (BOSS × ROMI 2026.12.08): ENGLISH HEADLINES, LOCAL LANGUAGE STORIES. Explore cards and region/journey titles show the English name; cover_line is the short card story in the chosen language. KO lines for loop, heart, busan, jeju, gangwon, pohang from BOSS × ROMI; others and all EN lines drafted by CLO for ROMI review.",
+    "ulleung": {
+      "_source": "GEMINI research via ROMI 2026-12-10 (C:/TRIPLE_BRAIN/GEMINI_ULLEUNGDO_DOKDO_POHANG_20261210_ORIGINAL.md, unchanged) + ROMI place list; CLO build country-packs/kr/places/ulleung_dokdo_clo_build_20261210.json",
+      "_hidden": [
+        "ferry timetables, fares, durations, operators, port names",
+        "Dokdo season dates, refund rules",
+        "cancellation statistics",
+        "booking ID rules, OTA names",
+        "restaurant minimum order",
+        "history dates, distances, heights"
+      ],
+      "name": {
+        "ko": "울릉도 · 독도",
+        "en": "Ulleungdo & Dokdo"
+      },
+      "line": {
+        "ko": "동해의 화산섬 울릉도와, 울릉도에서 배로 가는 독도예요.",
+        "en": "Ulleungdo, a volcanic island in the East Sea, and Dokdo, reached by boat from Ulleungdo."
+      },
+      "transport": {
+        "title": {
+          "ko": "울릉도 · 독도 가는 법",
+          "en": "How to Get There"
+        },
+        "lines": {
+          "ko": [
+            "울릉도는 동해안 여객선터미널에서 배를 타고 가요.",
+            "독도는 울릉도에서 출발하는 배로만 갈 수 있어요.",
+            "배를 탈 때 여권 실물을 꼭 챙기세요. 사진이나 복사본으로는 탈 수 없어요.",
+            "바다 날씨로 배가 자주 멈춰요. 귀국 비행기 전에 하루 이틀 여유를 두세요.",
+            "출발 항구와 운항 시간, 요금은 독도 카드의 공식 예매 사이트에서 확인하세요."
+          ],
+          "en": [
+            "Ulleungdo is reached by ferry from East Coast passenger terminals.",
+            "Dokdo is reached only by boat from Ulleungdo.",
+            "Bring your physical passport to board. Photos or copies are not accepted.",
+            "Sea weather often stops ferries. Keep one or two spare days before your flight home.",
+            "Check ports, sailing times and fares on the official booking site in the Dokdo card."
+          ]
+        }
+      },
+      "cards": {
+        "show_pending": false,
+        "groups": [
+          {
+            "id": "ULLEUNG",
+            "title": {
+              "ko": "울릉도",
+              "en": "Ulleungdo"
+            }
+          },
+          {
+            "id": "DOKDO",
+            "title": {
+              "ko": "독도 · 울릉도에서 배로",
+              "en": "Dokdo · By Boat from Ulleungdo"
+            }
+          }
+        ],
+        "items": [
+          {
+            "id": "ULLEUNG_01",
+            "group": "ULLEUNG",
+            "place": {
+              "ko": "성인봉 · 나리분지",
+              "en": "Seonginbong Peak · Nari Basin"
+            },
+            "line": {
+              "ko": "울릉도에서 가장 높은 봉우리와, 옛 화산 분화구 안에 생긴 평평한 들판이에요. 나리분지에서 원시림 숲길을 따라 성인봉으로 오를 수 있어요.",
+              "en": "The island's highest peak and a flat plain inside the old volcanic crater. Forest trails climb from Nari Basin up to Seonginbong."
+            },
+            "maps": [
+              {
+                "label": {
+                  "ko": "나리분지",
+                  "en": "Nari Basin"
+                },
+                "query": "나리분지"
+              },
+              {
+                "label": {
+                  "ko": "성인봉",
+                  "en": "Seonginbong Peak"
+                },
+                "query": "성인봉"
+              }
+            ],
+            "map_query": "나리분지",
+            "official": {
+              "verified": false
+            },
+            "officials": [
+              {
+                "source_name": "울릉군 문화관광 (Ulleung Tourism)",
+                "label": {
+                  "ko": "울릉군 문화관광",
+                  "en": "Ulleung Tourism"
+                },
+                "verified": true
+              }
+            ],
+            "note": {
+              "ko": "정해진 등산로로만 다니세요. 봄·가을 산불 조심 기간엔 일부 구간이 통제될 수 있어요.",
+              "en": "Stay on marked trails. Some sections may close in the spring and autumn fire-prevention seasons."
+            }
+          },
+          {
+            "id": "ULLEUNG_02",
+            "group": "ULLEUNG",
+            "place": {
+              "ko": "관음도",
+              "en": "Gwaneumdo Island"
+            },
+            "line": {
+              "ko": "울릉도 북동쪽 끝의 작은 섬으로, 보행 다리를 건너 걸어서 들어가요. 섬 안 산책로에서 절벽과 바다를 가까이 볼 수 있어요.",
+              "en": "A small island off Ulleungdo's northeast tip, reached on foot over a bridge. A path on the island brings you close to cliffs and sea."
+            },
+            "maps": [
+              {
+                "label": {
+                  "ko": "관음도",
+                  "en": "Gwaneumdo Island"
+                },
+                "query": "관음도"
+              }
+            ],
+            "map_query": "관음도",
+            "official": {
+              "verified": false
+            },
+            "officials": [
+              {
+                "source_name": "울릉군 문화관광 (Ulleung Tourism)",
+                "label": {
+                  "ko": "울릉군 문화관광",
+                  "en": "Ulleung Tourism"
+                },
+                "verified": true
+              }
+            ],
+            "note": {
+              "ko": "바람이 강한 날엔 다리 출입이 통제될 수 있어요.",
+              "en": "The bridge may close on very windy days."
+            }
+          },
+          {
+            "id": "ULLEUNG_03",
+            "group": "ULLEUNG",
+            "place": {
+              "ko": "삼선암 · 코끼리바위",
+              "en": "Samseonam Rocks · Elephant Rock"
+            },
+            "line": {
+              "ko": "바다 위에 솟은 세 개의 바위와, 코끼리가 코를 물에 담근 모양의 바위예요. 섬 둘레 해안도로나 유람선에서 바라보는 풍경이에요.",
+              "en": "Three rock pillars rising from the sea, and a rock shaped like an elephant dipping its trunk. You see them from the coastal road or a sightseeing boat."
+            },
+            "maps": [
+              {
+                "label": {
+                  "ko": "삼선암",
+                  "en": "Samseonam Rocks"
+                },
+                "query": "삼선암"
+              },
+              {
+                "label": {
+                  "ko": "코끼리바위",
+                  "en": "Elephant Rock"
+                },
+                "query": "코끼리바위"
+              }
+            ],
+            "map_query": "삼선암",
+            "official": {
+              "verified": false
+            },
+            "officials": [
+              {
+                "source_name": "울릉군 문화관광 (Ulleung Tourism)",
+                "label": {
+                  "ko": "울릉군 문화관광",
+                  "en": "Ulleung Tourism"
+                },
+                "verified": true
+              }
+            ],
+            "note": {
+              "ko": "바위까지 걸어갈 수는 없어요. 차는 안전한 곳에만 세우세요.",
+              "en": "You cannot walk out to the rocks. Pull over only where it is safe."
+            }
+          },
+          {
+            "id": "ULLEUNG_04",
+            "group": "ULLEUNG",
+            "place": {
+              "ko": "행남해안산책로",
+              "en": "Haengnam Coastal Trail"
+            },
+            "line": {
+              "ko": "도동항에서 시작해 화산 절벽과 바다 동굴을 따라 걷는 해안 산책로예요.",
+              "en": "A coastal trail from Dodong Harbor along volcanic cliffs and sea caves."
+            },
+            "maps": [
+              {
+                "label": {
+                  "ko": "행남해안산책로",
+                  "en": "Haengnam Coastal Trail"
+                },
+                "query": "행남해안산책로"
+              }
+            ],
+            "map_query": "행남해안산책로",
+            "official": {
+              "verified": false
+            },
+            "officials": [
+              {
+                "source_name": "울릉군 문화관광 (Ulleung Tourism)",
+                "label": {
+                  "ko": "울릉군 문화관광",
+                  "en": "Ulleung Tourism"
+                },
+                "verified": true
+              }
+            ],
+            "note": {
+              "ko": "낙석과 파도로 통제되는 날이 많아요. 걷기 전에 열린 구간을 확인하세요.",
+              "en": "Rockfalls and waves often close sections. Check which parts are open before you go."
+            }
+          },
+          {
+            "id": "ULLEUNG_05",
+            "group": "ULLEUNG",
+            "place": {
+              "ko": "독도전망대 케이블카",
+              "en": "Dokdo Observatory Cable Car"
+            },
+            "line": {
+              "ko": "도동에서 케이블카를 타고 망향봉 위 전망대에 올라요. 아주 맑은 날엔 멀리 독도가 보이기도 해요.",
+              "en": "Ride the cable car from Dodong up to the viewpoint on Manghyangbong. On very clear days you may even spot Dokdo."
+            },
+            "maps": [
+              {
+                "label": {
+                  "ko": "독도전망대 케이블카",
+                  "en": "Dokdo Observatory Cable Car"
+                },
+                "query": "독도전망대 케이블카"
+              }
+            ],
+            "map_query": "독도전망대 케이블카",
+            "official": {
+              "verified": false
+            },
+            "officials": [
+              {
+                "source_name": "울릉군 문화관광 (Ulleung Tourism)",
+                "label": {
+                  "ko": "울릉군 문화관광",
+                  "en": "Ulleung Tourism"
+                },
+                "verified": true
+              }
+            ],
+            "note": {
+              "ko": "바람이 세면 케이블카가 멈출 수 있어요.",
+              "en": "The cable car may stop in strong wind."
+            }
+          },
+          {
+            "id": "ULLEUNG_06",
+            "group": "ULLEUNG",
+            "place": {
+              "ko": "독도박물관",
+              "en": "Dokdo Museum"
+            },
+            "line": {
+              "ko": "독도의 역사와 자연을 보여 주는 박물관이에요. 독도에 가기 전이나 다녀온 뒤에 들르기 좋아요.",
+              "en": "A museum on Dokdo's history and nature. A good stop before or after your boat trip."
+            },
+            "maps": [
+              {
+                "label": {
+                  "ko": "독도박물관",
+                  "en": "Dokdo Museum"
+                },
+                "query": "독도박물관"
+              }
+            ],
+            "map_query": "독도박물관",
+            "official": {
+              "verified": false
+            },
+            "officials": [
+              {
+                "source_name": "울릉군 문화관광 (Ulleung Tourism)",
+                "label": {
+                  "ko": "울릉군 문화관광",
+                  "en": "Ulleung Tourism"
+                },
+                "verified": true
+              }
+            ],
+            "note": {
+              "ko": "쉬는 날과 관람 시간은 방문 전에 확인하세요.",
+              "en": "Check opening days and hours before you go."
+            }
+          },
+          {
+            "id": "DOKDO_01",
+            "group": "DOKDO",
+            "place": {
+              "ko": "독도 · 동도 선착장",
+              "en": "Dokdo · Dongdo Pier"
+            },
+            "line": {
+              "ko": "대한민국 가장 동쪽의 섬으로, 동도와 서도 두 섬과 바위들로 이루어져 있어요. 여행객은 배가 동도 선착장에 닿았을 때만 내려서 짧게 둘러볼 수 있어요.",
+              "en": "Korea's easternmost islands: the two islets of Dongdo and Seodo and many rocks. Visitors may step off only at the Dongdo pier, and only when the boat can dock."
+            },
+            "maps": [
+              {
+                "label": {
+                  "ko": "독도",
+                  "en": "Dokdo"
+                },
+                "query": "독도"
+              }
+            ],
+            "map_query": "독도",
+            "official": {
+              "verified": false
+            },
+            "officials": [
+              {
+                "source_name": "외교부 독도 (MOFA Dokdo)",
+                "label": {
+                  "ko": "외교부 독도",
+                  "en": "MOFA Dokdo"
+                },
+                "verified": true
+              },
+              {
+                "source_name": "여객선 예매 (가보고싶은섬)",
+                "label": {
+                  "ko": "여객선 예매",
+                  "en": "Ferry booking"
+                },
+                "verified": true
+              }
+            ],
+            "note": {
+              "ko": "파도가 높으면 배를 대지 못하고 섬 주위만 돌아봐요. 겨울에는 배가 다니지 않을 수 있으니 예매 사이트에서 확인하세요.",
+              "en": "In high waves the boat cannot dock and circles the islands instead. Boats may not run in winter, so check the booking site."
+            }
+          },
+          {
+            "id": "DOKDO_02",
+            "group": "DOKDO",
+            "place": {
+              "ko": "독립문바위 · 삼형제굴바위",
+              "en": "Dongnimmun Rock · Samhyeongje Cave Rocks"
+            },
+            "line": {
+              "ko": "독도를 대표하는 바위들로, 배 위에서 바라보는 풍경이에요.",
+              "en": "Dokdo's best-known rock formations, seen from the deck of the boat."
+            },
+            "maps": [
+              {
+                "label": {
+                  "ko": "독도",
+                  "en": "Dokdo"
+                },
+                "query": "독도"
+              }
+            ],
+            "map_query": "독도",
+            "official": {
+              "verified": false
+            },
+            "officials": [
+              {
+                "source_name": "외교부 독도 (MOFA Dokdo)",
+                "label": {
+                  "ko": "외교부 독도",
+                  "en": "MOFA Dokdo"
+                },
+                "verified": true
+              }
+            ],
+            "note": {
+              "ko": "여행객은 바위 가까이 갈 수 없어요.",
+              "en": "Visitors cannot go near the rocks."
+            }
+          }
+        ]
+      },
+      "_official_link_check": "2026-12-10 CLO: ulleung.go.kr/tour, dokdo.mofa.go.kr, island.theksa.co.kr returned HTTP 200 (connection check only)",
+      "cover_line": {
+        "ko": "동해의 섬, 울릉도와 독도.",
+        "en": "The East Sea islands of Ulleungdo and Dokdo."
+      }
+    }
   },
   "loop": {
     "_source": "MISSION_11_THE_GREAT_KOREA_LOOP.json (Drive 1y_lvR2VMGl1lqMSqjHduWA11FqBBcn-1), ROMI_CONDITIONAL_IMPLEMENTATION_REVIEW, ROMI EXECUTION ORDER 2026.12.08",
@@ -8657,9 +9058,26 @@
       },
       {
         "id": "EXT_ULLEUNG",
+        "region": "ulleung",
+        "open": {
+          "ko": "울릉도 · 독도 카드 보기",
+          "en": "See the Ulleungdo & Dokdo cards"
+        },
         "photos": [
-          { "id": "EXT_ULLEUNG", "label": { "ko": "울릉도", "en": "Ulleungdo" } },
-          { "id": "EXT_DOKDO", "label": { "ko": "독도", "en": "Dokdo" } }
+          {
+            "id": "EXT_ULLEUNG",
+            "label": {
+              "ko": "울릉도",
+              "en": "Ulleungdo"
+            }
+          },
+          {
+            "id": "EXT_DOKDO",
+            "label": {
+              "ko": "독도",
+              "en": "Dokdo"
+            }
+          }
         ],
         "title": {
           "ko": "울릉도 · 독도 확장",

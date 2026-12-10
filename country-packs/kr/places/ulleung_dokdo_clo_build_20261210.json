@@ -1,0 +1,125 @@
+{
+  "_about": "CLO build of the Ulleungdo & Dokdo region (2026-12-10). Records here are the IDs, names, visit type and official links the app may show. Nothing else is taken as fact.",
+  "_gemini_original": "C:/TRIPLE_BRAIN/GEMINI_ULLEUNGDO_DOKDO_POHANG_20261210_ORIGINAL.md (sha256 0818c9966f098a2abb21099f148a82ff26d75d22bce39f18a78c7984c22934a4), kept unchanged",
+  "_romi_place_list": "ROMI 2026-12-10: Ulleungdo 8 (관음도, 나리분지, 성인봉, 행남해안산책로, 독도전망대, 삼선암, 코끼리바위, 독도박물관) + Dokdo 4 (전경, 동도 선착장, 독립문바위, 삼형제굴바위)",
+  "_held_unverified": [
+    "ferry timetables, fares, durations, operators and port names (ROMI rule: official sources first)",
+    "Dokdo boat season dates and refund rules",
+    "cancellation statistics",
+    "booking-site ID rules and OTA names",
+    "restaurant minimum-order claim",
+    "history dates and distances (not core travel info)",
+    "Haengnam trail open sections (rockfall closures in 2026)"
+  ],
+  "_status_check_2026_12_10": "CLO web check (news, not official): Haengnam trail often closed by rockfall; Dokdo Observatory cable car back in service 2026-05-29; Gwaneumdo open via footbridge; Dokdo visitors may stand only at the Dongdo pier, docking depends on sea; Seonginbong trails may close in spring/autumn fire season.",
+  "spots": [
+    {
+      "id": "ULLEUNG_01",
+      "name_ko": "성인봉 · 나리분지",
+      "name_en": "Seonginbong Peak · Nari Basin",
+      "visit": "walk",
+      "gemini_ref": "[1] 대표 명소 울릉도",
+      "official_sources": [
+        {
+          "name": "울릉군 문화관광 (Ulleung Tourism)",
+          "url": "https://www.ulleung.go.kr/tour/"
+        }
+      ]
+    },
+    {
+      "id": "ULLEUNG_02",
+      "name_ko": "관음도",
+      "name_en": "Gwaneumdo Island",
+      "visit": "walk",
+      "gemini_ref": "ROMI list",
+      "official_sources": [
+        {
+          "name": "울릉군 문화관광 (Ulleung Tourism)",
+          "url": "https://www.ulleung.go.kr/tour/"
+        }
+      ]
+    },
+    {
+      "id": "ULLEUNG_03",
+      "name_ko": "삼선암 · 코끼리바위",
+      "name_en": "Samseonam Rocks · Elephant Rock",
+      "visit": "view",
+      "gemini_ref": "[1] 대표 명소 울릉도",
+      "official_sources": [
+        {
+          "name": "울릉군 문화관광 (Ulleung Tourism)",
+          "url": "https://www.ulleung.go.kr/tour/"
+        }
+      ]
+    },
+    {
+      "id": "ULLEUNG_04",
+      "name_ko": "행남해안산책로",
+      "name_en": "Haengnam Coastal Trail",
+      "visit": "walk",
+      "gemini_ref": "[1] 대표 명소 울릉도",
+      "official_sources": [
+        {
+          "name": "울릉군 문화관광 (Ulleung Tourism)",
+          "url": "https://www.ulleung.go.kr/tour/"
+        }
+      ]
+    },
+    {
+      "id": "ULLEUNG_05",
+      "name_ko": "독도전망대 케이블카",
+      "name_en": "Dokdo Observatory Cable Car",
+      "visit": "walk",
+      "gemini_ref": "[1] 대표 명소 울릉도",
+      "official_sources": [
+        {
+          "name": "울릉군 문화관광 (Ulleung Tourism)",
+          "url": "https://www.ulleung.go.kr/tour/"
+        }
+      ]
+    },
+    {
+      "id": "ULLEUNG_06",
+      "name_ko": "독도박물관",
+      "name_en": "Dokdo Museum",
+      "visit": "walk",
+      "gemini_ref": "[1] 대표 명소 울릉도",
+      "official_sources": [
+        {
+          "name": "울릉군 문화관광 (Ulleung Tourism)",
+          "url": "https://www.ulleung.go.kr/tour/"
+        }
+      ]
+    },
+    {
+      "id": "DOKDO_01",
+      "name_ko": "독도 · 동도 선착장",
+      "name_en": "Dokdo · Dongdo Pier",
+      "visit": "land_if_docking",
+      "gemini_ref": "[1] 대표 명소 독도",
+      "official_sources": [
+        {
+          "name": "외교부 독도 (MOFA Dokdo)",
+          "url": "https://dokdo.mofa.go.kr/"
+        },
+        {
+          "name": "여객선 예매 (가보고싶은섬)",
+          "url": "https://island.theksa.co.kr/"
+        }
+      ]
+    },
+    {
+      "id": "DOKDO_02",
+      "name_ko": "독립문바위 · 삼형제굴바위",
+      "name_en": "Dongnimmun Rock · Samhyeongje Cave Rocks",
+      "visit": "view_from_boat",
+      "gemini_ref": "ROMI list",
+      "official_sources": [
+        {
+          "name": "외교부 독도 (MOFA Dokdo)",
+          "url": "https://dokdo.mofa.go.kr/"
+        }
+      ]
+    }
+  ]
+}

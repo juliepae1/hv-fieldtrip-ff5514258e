@@ -18,6 +18,8 @@ export const REGIONS = [
   { id: 'ulsan', path: 'country-packs/kr/places/mission_09_field_test_cities.json', city: 'ULSAN' },
   // MISSION 10 SOUTH & WEST COAST ROAD: one route screen, 10 stops in route order (IDs kept for THE GREAT KOREA LOOP)
   { id: 'coast_road', path: 'country-packs/kr/places/mission_10_south_west_coast_road.json' },
+  // ULLEUNGDO & DOKDO (GEMINI research via ROMI, 2026-12-10): CLO build file with IDs, names and official links only
+  { id: 'ulleung', path: 'country-packs/kr/places/ulleung_dokdo_clo_build_20261210.json', loopOnly: true }, // opened from THE GREAT KOREA LOOP island course, no DESTINATIONS card (no licensed 4:3 photo)
   // MISSION 12 THE HEART OF KOREA: inland journey, 8 areas. journey: listed under "two ways to travel", not in the region list.
   { id: 'heart', path: 'country-packs/kr/places/mission_12_the_heart_of_korea.json', journey: true },
 ];
